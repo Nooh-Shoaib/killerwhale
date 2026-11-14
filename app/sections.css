@@ -1,0 +1,128 @@
+/* ===== content sections (original killerwhale.fun text) ===== */
+.card > svg { color: var(--gold); margin-bottom: 12px; filter: drop-shadow(0 0 8px rgba(255,198,41,.6)); }
+.card p { line-height: 1.7; font-size: 16px; }
+.card p b { color: var(--gold); display: block; margin-bottom: 6px; font-family: var(--font-head); font-size: 19px; }
+.trio { margin-top: 30px; }
+
+.movement-banner {
+  position: relative; overflow: hidden; text-align: center; padding: 60px 24px; margin-bottom: 10px; border-radius: 24px;
+  border: 2px solid var(--gold);
+  background: linear-gradient(180deg, rgba(0, 20, 60, .45), rgba(0, 0, 0, .85)), url(/kw/hero-bg2.png) center 35% / cover;
+  box-shadow: 0 0 40px rgba(255, 198, 41, .25);
+}
+.movement-banner p { font-family: var(--font-head); font-weight: 700; font-size: clamp(18px, 2.3vw, 30px); max-width: 900px; margin: 0 auto 12px; text-shadow: 0 3px 8px #000; }
+.movement-banner strong { font-family: var(--font-display); font-weight: 900; font-style: italic; font-size: clamp(26px, 4vw, 52px); }
+.welcome { text-align: center; margin-top: 50px; font-family: var(--font-display); font-weight: 900; font-size: clamp(22px, 3vw, 38px); line-height: 1.3; }
+
+.split-bg {
+  background:
+    linear-gradient(180deg, rgba(2,6,18,.92), rgba(2,6,18,.8) 50%, rgba(2,6,18,.95)),
+    url(/kw/mobile-bg2.png) center / cover fixed;
+}
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+.panel {
+  position: relative; overflow: hidden; padding: 30px; border-radius: 20px; backdrop-filter: blur(8px);
+  background: linear-gradient(160deg, rgba(255, 198, 41, .08), rgba(0, 0, 0, .55));
+  border: 1px solid rgba(255, 198, 41, .55);
+  transition: transform .25s ease-out, box-shadow .3s, opacity .8s;
+}
+.panel:hover { box-shadow: 0 0 34px rgba(255, 198, 41, .3); }
+.panel::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px; background: linear-gradient(var(--gold-2), var(--gold-3)); }
+.panel p { line-height: 1.75; font-size: 16.5px; margin-bottom: 14px; }
+.panel p:last-child { margin-bottom: 0; }
+.panel b { color: var(--gold); }
+.panel h3 { display: flex; gap: 10px; align-items: center; font-family: var(--font-head); color: var(--gold); font-size: 22px; margin-bottom: 14px; }
+.quote { font-family: var(--font-display); font-style: italic; font-size: 19px !important; color: var(--gold-2); border-left: 3px solid var(--gold); padding-left: 14px; }
+
+.kicker { text-align: center; font-family: var(--font-head); font-weight: 700; letter-spacing: 2px; color: var(--gold); font-size: clamp(14px, 1.6vw, 19px); margin-bottom: 18px; }
+.liquidity { position: relative; background: radial-gradient(ellipse at 50% 0%, rgba(30, 90, 220, .35), transparent 60%), var(--navy); overflow: hidden; }
+.liquidity::before {
+  content: ""; position: absolute; inset: 0; opacity: .12; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M0 60 Q150 0 300 60 T600 60 T900 60 T1200 60' stroke='%23ffc629' stroke-width='2' fill='none'/%3E%3C/svg%3E") repeat 0 0 / 600px 80px;
+  animation: drift 20s linear infinite;
+}
+@keyframes drift { to { background-position: 600px 0; } }
+.liq-grid { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.liq {
+  position: relative; overflow: hidden; padding: 28px 22px; border-radius: 18px; background: rgba(0, 0, 0, .55);
+  border: 1px solid rgba(255, 198, 41, .45); transition: transform .25s ease-out, box-shadow .3s, opacity .8s;
+}
+.liq:hover { box-shadow: 0 0 30px rgba(255, 198, 41, .3); }
+.liq .num { font-family: var(--font-display); font-weight: 900; font-size: 46px; color: transparent; -webkit-text-stroke: 1.5px var(--gold); display: block; margin-bottom: 8px; }
+.liq p { line-height: 1.65; }
+.king { position: relative; text-align: center; margin-top: 46px; }
+.king p { font-size: clamp(16px, 1.8vw, 22px); margin-bottom: 10px; }
+.king b { color: var(--gold); }
+.big { font-family: var(--font-display); font-weight: 900; font-size: clamp(22px, 3vw, 36px) !important; line-height: 1.3; }
+
+.mission { background: radial-gradient(ellipse at 50% 50%, rgba(255, 170, 0, .12), transparent 60%), linear-gradient(180deg, var(--navy), var(--navy-2)); }
+.mission-card {
+  position: relative; max-width: 900px; margin: 70px auto 0; padding: 80px 40px 40px; text-align: center; border-radius: 26px;
+  background: rgba(0, 0, 0, .6); border: 2px solid var(--gold); box-shadow: 0 0 50px rgba(255, 198, 41, .2);
+  transition: transform .25s ease-out, opacity .8s;
+}
+.mission-card p { font-size: 17px; line-height: 1.75; margin-bottom: 14px; }
+.mission-card b { color: var(--gold); }
+.mission-coin { position: absolute; top: -55px; left: 50%; margin-left: -55px; animation: flip 4s ease-in-out infinite; }
+.big-p { font-family: var(--font-head); font-weight: 700; font-size: clamp(19px, 2.2vw, 26px) !important; }
+
+.eco { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.eco-item {
+  position: relative; overflow: hidden; text-align: center; padding: 22px; border-radius: 22px;
+  background: rgba(0, 0, 0, .55); border: 2px solid rgba(255, 198, 41, .6);
+  transition: transform .25s ease-out, box-shadow .3s, opacity .8s;
+}
+.eco-item:hover { box-shadow: 0 0 36px rgba(255, 198, 41, .4); }
+.eco-img { aspect-ratio: 1; border-radius: 16px; overflow: hidden; margin-bottom: 16px; background: #000; }
+.eco-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
+.eco-item:hover .eco-img img { transform: scale(1.08); }
+.eco-name { display: block; font-family: var(--font-display); font-weight: 900; font-size: 30px; }
+.eco-links { display: flex; justify-content: center; gap: 16px; margin-top: 10px; font-family: var(--font-head); color: var(--gold-2); }
+.eco-links a:hover { color: #fff; text-decoration: underline; }
+
+.step-ic { display: grid; place-items: center; width: 54px; height: 54px; margin-top: 16px; border-radius: 14px; color: #1a0f00; background: linear-gradient(180deg, var(--gold-2), var(--gold)); box-shadow: 0 0 18px rgba(255,198,41,.5); }
+.phase h3 { font-family: var(--font-head); font-size: 20px; }
+#how-to-buy .ca { margin: 50px auto 0; width: fit-content; }
+
+.burn { position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 110%, rgba(255, 90, 0, .35), transparent 60%), #05060c; }
+.embers i {
+  position: absolute; bottom: -10px; width: 6px; height: 6px; border-radius: 50%;
+  background: #ffb347; box-shadow: 0 0 12px #ff6a00, 0 0 24px #ff6a00;
+  animation: ember 4.5s ease-in infinite; opacity: 0;
+}
+@keyframes ember { 0% { transform: translate(0,0) scale(1); opacity: 0; } 10% { opacity: 1; } 100% { transform: translate(30px,-70vh) scale(.3); opacity: 0; } }
+.burn-card {
+  position: relative; max-width: 900px; margin: 0 auto; text-align: center; padding: 40px; border-radius: 26px;
+  background: rgba(0, 0, 0, .65); border: 2px solid #ff9a2a; box-shadow: 0 0 50px rgba(255, 110, 0, .3);
+  transition: transform .25s ease-out, opacity .8s;
+}
+.burn-card p { font-size: 18px; line-height: 1.75; margin-bottom: 14px; }
+.burn-ic { display: inline-grid; place-items: center; width: 100px; height: 100px; border-radius: 50%; margin-bottom: 18px; color: #ffcf6b; background: radial-gradient(circle, #5a1e00, #000); box-shadow: 0 0 40px #ff6a00; animation: flicker 1.8s ease-in-out infinite; }
+@keyframes flicker { 0%,100% { transform: scale(1); box-shadow: 0 0 40px #ff6a00; } 50% { transform: scale(1.08); box-shadow: 0 0 70px #ff8c00; } }
+
+.supply { text-align: center; margin-bottom: 26px; }
+.supply b { display: block; font-family: var(--font-display); font-weight: 900; font-size: clamp(40px, 8vw, 100px); line-height: 1.1; }
+.supply span { font-family: var(--font-head); letter-spacing: 6px; color: var(--gold-2); }
+.stat h3 { line-height: 1.4; }
+.stat > span { line-height: 1.65; opacity: .92; }
+
+.riches { background: linear-gradient(180deg, rgba(2,6,18,.75), rgba(2,6,18,.92)), url(/kw/hero-bg.png) center / cover fixed; }
+.riches-card {
+  max-width: 900px; margin: 0 auto; padding: 40px; text-align: center; border-radius: 26px;
+  background: rgba(0,0,0,.55); border: 2px solid var(--gold); backdrop-filter: blur(6px);
+  transition: transform .25s ease-out, opacity .8s;
+}
+.riches-card p { font-size: 19px; line-height: 1.8; margin-bottom: 14px; }
+.riches-card b { color: var(--gold); }
+.disc p { margin-bottom: 8px; }
+
+@media (max-width: 1024px) {
+  .two, .eco { grid-template-columns: 1fr; }
+  .liq-grid { grid-template-columns: 1fr 1fr; }
+  .split-bg, .riches { background-attachment: scroll; }
+}
+@media (max-width: 700px) {
+  .liq-grid { grid-template-columns: 1fr; }
+  .mission-card, .burn-card, .riches-card { padding-left: 20px; padding-right: 20px; }
+  .panel { padding: 22px; }
+}
