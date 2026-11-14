@@ -33,7 +33,7 @@ img { max-width: 100%; display: block; }
   display: inline-block;
   flex: none;
   border-radius: 50%;
-  background: url(/kw/hero-bg.png) 67.8% 14.7% / 489% auto no-repeat;
+  background: url(/kw/coin.webp) center / cover no-repeat;
   box-shadow: 0 0 0 2px #ffd85a, 0 0 22px rgba(255, 198, 41, 0.7);
 }
 
@@ -111,7 +111,7 @@ img { max-width: 100%; display: block; }
 }
 .hero-bg {
   position: absolute; inset: -3%;
-  background: url(/kw/hero-bg.png) center 20% / cover no-repeat;
+  background: url(/kw/hero-bg.webp) center 20% / cover no-repeat;
   animation: kenburns 22s ease-in-out infinite alternate;
 }
 .hero-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(2,6,18,0) 30%, rgba(2,6,18,0.35) 60%, rgba(2,6,18,0.85) 100%); }
@@ -243,7 +243,7 @@ strong { color: var(--gold); font-size: 1.3em; }
 .checks svg { flex: none; padding: 3px; width: 22px; height: 22px; border-radius: 50%; background: var(--gold); color: #000; }
 .movement {
   display: flex; flex-direction: column; justify-content: center; text-align: center; gap: 10px;
-  background: linear-gradient(180deg, rgba(0,20,60,.5), rgba(0,0,0,.85)), url(/kw/hero-bg2.png) center 30% / cover;
+  background: linear-gradient(180deg, rgba(0,20,60,.5), rgba(0,0,0,.85)), url(/kw/hero-bg2.webp) center 30% / cover;
 }
 .movement p { font-family: var(--font-head); font-weight: 700; font-size: clamp(18px, 2vw, 26px); }
 .movement strong { font-family: var(--font-display); font-weight: 900; font-style: italic; font-size: clamp(22px, 2.6vw, 34px); }
@@ -321,7 +321,7 @@ strong { color: var(--gold); font-size: 1.3em; }
   :root { --hdr: 70px; }
   .brand b { font-size: 18px; } .brand small { font-size: 10px; }
   .brand .coin { width: 46px !important; height: 46px !important; }
-  .hero-bg { background-image: url(/kw/mobile-bg.png); background-position: center 30%; }
+  .hero-bg { background-image: url(/kw/mobile-bg.webp); background-position: center 30%; }
   .hero-row { gap: 14px; }
   .feats { gap: 16px; }
   .feat { font-size: 12px; } .feat-ic { width: 56px; height: 56px; }

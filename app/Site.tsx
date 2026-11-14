@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState, type ReactNode } from "react";
+import Image from "next/image";
 
 const CONTRACT = "0x4583cE1d1C832dE46bC89869C16F73B49eF50F82";
 const BUY_URL = "https://app.uniswap.org/swap";
@@ -105,7 +106,6 @@ function Intro({ done }: { done: boolean }) {
 
 export default function Site() {
   const [introDone, setIntroDone] = useState(false);
-  const [menu, setMenu] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -195,18 +195,20 @@ export default function Site() {
 
       {/* HEADER */}
       <header className={`hdr ${scrolled ? "hdr-solid" : ""}`}>
-        <a href="#home" className="brand" onClick={() => setMenu(false)}>
+        <a href="#home" className="brand">
           <Coin size={58} />
           <span><b>KILLERWHALE.FUN</b><small>HOME OF THE WHALES</small></span>
         </a>
-        <nav className={`nav ${menu ? "nav-open" : ""}`}>
-          {NAV.map((n) => (
-            <a key={n.id} href={`#${n.id}`} onClick={() => setMenu(false)}><Icon name={n.icon} /> {n.label}</a>
-          ))}
-        </nav>
-        <button className={`burger ${menu ? "x" : ""}`} aria-label="Menu" onClick={() => setMenu(!menu)}>
-          <span /><span /><span />
-        </button>
+        <div className="hdr-cta">
+          <Ext className="btn-buy" href={BUY_URL}>
+            <Icon name="cart" size={26} />
+            <span><b>BUY</b><small>KILLERWHALE</small></span>
+          </Ext>
+          <Ext className="btn-dex" href={DEX_URL}>
+            <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden><path fill="#19c3ff" d="M12 2l8.66 5v10L12 22l-8.66-5V7z" opacity=".25" /><path fill="none" stroke="#19c3ff" strokeWidth="2.2" d="M7 8l10 8M17 8L7 16M12 4v16" /></svg>
+            <span><b>DEXTOOLS</b><small>TRACK · ANALYZE · TRADE</small></span>
+          </Ext>
+        </div>
       </header>
 
       <main>
@@ -219,22 +221,12 @@ export default function Site() {
           </div>
           <div className="hero-inner">
             <h1 className="sr-only">Welcome to KILLERWHALE.FUN – Home of the Whales</h1>
-            <img className="hero-title" src="/kw/title.png" alt="Welcome to KILLERWHALE.FUN – Home of the Whales" />
+            <Image className="hero-title" src="/kw/title.webp" alt="Welcome to KILLERWHALE.FUN – Home of the Whales" width={1800} height={563} sizes="(max-width: 960px) 96vw, 920px" preload />
             <p className="hero-tag"><span>ACCUMULATE</span>|<span>HOLD</span>|<span>GROW</span>|<span>PROSPER</span></p>
             <div className="hero-row">
               <div className="feats left">
                 <div className="feat"><span className="feat-ic"><Icon name="chart" size={30} /></span>DEEP<br />LIQUIDITY</div>
                 <div className="feat"><span className="feat-ic"><Icon name="shield" size={30} /></span>TRUE<br />BURN (1%)</div>
-              </div>
-              <div className="cta">
-                <Ext className="btn-buy" href={BUY_URL}>
-                  <Icon name="cart" size={36} />
-                  <span><b>BUY</b><small>KILLERWHALE</small></span>
-                </Ext>
-                <Ext className="btn-dex" href={DEX_URL}>
-                  <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden><path fill="#19c3ff" d="M12 2l8.66 5v10L12 22l-8.66-5V7z" opacity=".25" /><path fill="none" stroke="#19c3ff" strokeWidth="2.2" d="M7 8l10 8M17 8L7 16M12 4v16" /></svg>
-                  <span><b>DEX TOOLS</b><small>TRACK · ANALYZE · TRADE</small></span>
-                </Ext>
               </div>
               <div className="feats right">
                 <div className="feat"><span className="feat-ic"><Icon name="users" size={30} /></span>STRONG<br />COMMUNITY</div>
@@ -271,7 +263,7 @@ export default function Site() {
             <SecHead title="KILLERWHALE.FUN" sub="THE FIRST FULLY DEDICATED TOKEN FOR CRYPTO WHALES" />
             <div className="about-grid">
               <div className="about-art reveal tilt">
-                <img src="/kw/mobile-bg.png" alt="KillerWhale breaching beside the $KLW coin" />
+                <Image src="/kw/mobile-bg.webp" alt="KillerWhale breaching beside the $KLW coin" fill sizes="(max-width: 1024px) 100vw, 560px" />
                 <Coin size={120} className="about-coin" />
               </div>
               <div className="about-copy reveal">
@@ -442,12 +434,12 @@ export default function Site() {
             </p>
             <div className="eco">
               {[
-                { name: "KILLER WHALE", img: "/images/wha.gif", site: "https://killerwhale.fun/", tg: TG_URL, x: X_URL },
-                { name: "BULLRUN", img: "/images/bull.gif", site: "https://bullrun.life/", tg: "https://t.me/BullrunLife", x: "https://twitter.com/BullrunLife/" },
-                { name: "SURVIVOR", img: "/images/surv.gif", site: "http://Survivor.ws", tg: "", x: "https://twitter.com/SURVIVOR_ws/" },
+                { name: "KILLER WHALE", img: "/images/wha.webp", site: "https://killerwhale.fun/", tg: TG_URL, x: X_URL },
+                { name: "BULLRUN", img: "/images/bull.webp", site: "https://bullrun.life/", tg: "https://t.me/BullrunLife", x: "https://twitter.com/BullrunLife/" },
+                { name: "SURVIVOR", img: "/images/surv.webp", site: "http://Survivor.ws", tg: "", x: "https://twitter.com/SURVIVOR_ws/" },
               ].map((e, i) => (
                 <div className="eco-item reveal tilt" key={e.name} style={{ transitionDelay: `${i * 0.12}s` }}>
-                  <div className="eco-img"><img src={e.img} alt={e.name} /></div>
+                  <div className="eco-img"><Image src={e.img} alt={e.name} width={420} height={420} unoptimized loading="lazy" /></div>
                   <Ext href={e.site} className="eco-name gold-text">{e.name}</Ext>
                   <div className="eco-links">
                     {e.tg && <Ext href={e.tg}>Telegram</Ext>}
@@ -512,9 +504,34 @@ export default function Site() {
         <section id="tokenomics" className="block">
           <div className="wrap">
             <SecHead title="TOKENOMICS" sub="TOTAL SUPPLY" />
-            <div className="supply reveal">
-              <b className="gold-text" data-count="44440000000">0</b>
-              <span>TOTAL SUPPLY</span>
+            <div className="tok reveal">
+              <div className="donut">
+                <svg viewBox="0 0 220 220" role="img" aria-label="Token allocation: 100% liquidity pool. 1% true burn on every buy and sell.">
+                  <defs>
+                    <linearGradient id="gGold" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stopColor="#fff3a8" /><stop offset=".5" stopColor="#ffc629" /><stop offset="1" stopColor="#b8860b" />
+                    </linearGradient>
+                    <linearGradient id="gFire" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stopColor="#ffd36b" /><stop offset="1" stopColor="#ff5a00" />
+                    </linearGradient>
+                  </defs>
+                  <circle className="d-track" cx="110" cy="110" r="96" />
+                  <circle className="d-ring d-lp" cx="110" cy="110" r="96" pathLength="100" />
+                  <circle className="d-track" cx="110" cy="110" r="72" />
+                  <circle className="d-ring d-hold" cx="110" cy="110" r="72" pathLength="100" />
+                  <circle className="d-ring d-burn" cx="110" cy="110" r="72" pathLength="100" />
+                </svg>
+                <div className="donut-center">
+                  <b className="gold-text" data-count="44440000000">0</b>
+                  <span>TOTAL SUPPLY</span>
+                </div>
+              </div>
+              <ul className="legend">
+                <li><i style={{ background: "linear-gradient(135deg,#fff3a8,#ffc629,#b8860b)" }} /><b data-count="100" data-suffix="%">0%</b><span>Token supply in the Liquidity Pool</span></li>
+                <li><i style={{ background: "linear-gradient(135deg,#ffd36b,#ff5a00)" }} /><b data-count="1" data-suffix="%">0%</b><span>True Burn on every buy &amp; sell</span></li>
+                <li><i className="hollow" /><b>0%</b><span>Team tokens · Presale · White list</span></li>
+                <li><i style={{ background: "#2a5bd7" }} /><b>100Y</b><span>LP locked for 100 years</span></li>
+              </ul>
             </div>
             <p className="lead reveal">The Tax Wallet Has Been Blacklisted, And The Contract Has Been Renounced. Preventing anyone From Rescuing the tax wallet From the Blacklist.</p>
             <div className="stats">
