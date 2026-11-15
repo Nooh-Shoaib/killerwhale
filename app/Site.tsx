@@ -1,7 +1,9 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
+import Lenis from "lenis";
+import "lenis/dist/lenis.css";
 
 const CONTRACT = "0x4583cE1d1C832dE46bC89869C16F73B49eF50F82";
 const BUY_URL = "https://app.uniswap.org/swap";
@@ -46,6 +48,74 @@ function Icon({ name, size = 20 }: { name: IconName; size?: number }) {
   }
 }
 
+// Plays the client's rotating-coin video on a canvas and keys out the black
+// background per frame, so the coin stays fully opaque on any backdrop.
+function Logo({ size = 64, className = "" }: { size?: number; className?: string }) {
+  const videoRef = useRef<HTMLVideoElement>(null);
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    const canvas = canvasRef.current;
+    if (!video || !canvas) return;
+    const ctx = canvas.getContext("2d", { willReadFrequently: true });
+    if (!ctx) return;
+    const px = Math.round(size * Math.min(window.devicePixelRatio || 1, 1.5));
+    canvas.width = canvas.height = px;
+    let raf = 0;
+    let last = 0;
+    let visible = true;
+    const ZOOM = 1.15; // crop away empty black margins
+    const FRAME_MS = 1000 / 24; // video is ~24-30fps; no need to key at 60/120Hz
+
+    // only work while the logo is actually on screen (and not inside the faded-out intro)
+    const vio = new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting;
+      if (visible) video.play().catch(() => {});
+      else video.pause();
+    });
+    vio.observe(canvas);
+
+    const draw = (now: number) => {
+      raf = requestAnimationFrame(draw);
+      if (!visible || document.hidden || now - last < FRAME_MS) return;
+      if (canvas.closest(".intro-out")) {
+        video.pause();
+        cancelAnimationFrame(raf);
+        return;
+      }
+      last = now;
+      if (video.readyState >= 2 && video.videoWidth) {
+        const vw = video.videoWidth, vh = video.videoHeight;
+        const side = Math.min(vw, vh) / ZOOM;
+        ctx.clearRect(0, 0, px, px);
+        ctx.drawImage(video, (vw - side) / 2, (vh - side) / 2, side, side, 0, 0, px, px);
+        const img = ctx.getImageData(0, 0, px, px);
+        const d = img.data;
+        for (let i = 0; i < d.length; i += 4) {
+          const m = Math.max(d[i], d[i + 1], d[i + 2]);
+          // pure black -> transparent, soft edge up to ~m=40
+          if (m < 40) d[i + 3] = m < 14 ? 0 : Math.round(((m - 14) / 26) * 255);
+        }
+        ctx.putImageData(img, 0, 0);
+      }
+    };
+    video.play().catch(() => {});
+    raf = requestAnimationFrame(draw);
+    return () => {
+      cancelAnimationFrame(raf);
+      vio.disconnect();
+    };
+  }, [size]);
+
+  return (
+    <span className={`logo-vid ${className}`} style={{ width: size, height: size }} aria-hidden>
+      <video ref={videoRef} src="/kw/logo.mp4" autoPlay muted loop playsInline preload="auto" />
+      <canvas ref={canvasRef} />
+    </span>
+  );
+}
+
 function Coin({ size = 64, className = "" }: { size?: number; className?: string }) {
   return <span className={`coin ${className}`} style={{ width: size, height: size }} aria-hidden />;
 }
@@ -63,7 +133,7 @@ function Ext({ href, children, className = "" }: { href: string; children: React
   return <a href={href} target="_blank" rel="noopener noreferrer" className={className}>{children}</a>;
 }
 
-function CopyBox({ label = "KILLERWHALE CONTRACT ADDRESS" }: { label?: string }) {
+function CopyBox({ label = "KILLERWHALE BUY CONTRACT ADDRESS:" }: { label?: string }) {
   const [copied, setCopied] = useState(false);
   const copy = async () => {
     try {
@@ -86,7 +156,7 @@ function CopyBox({ label = "KILLERWHALE CONTRACT ADDRESS" }: { label?: string })
         <code>{CONTRACT}</code>
       </div>
       <button className="ca-btn" onClick={copy}>
-        <Icon name={copied ? "check" : "copy"} size={18} /> {copied ? "Copied" : "Copy"}
+        <Icon name={copied ? "check" : "copy"} size={18} /> {copied ? "COPIED" : "COPY"}
       </button>
     </div>
   );
@@ -96,7 +166,7 @@ function Intro({ done }: { done: boolean }) {
   return (
     <div className={`intro ${done ? "intro-out" : ""}`} aria-hidden={done}>
       <div className="intro-rays" />
-      <Coin size={170} className="intro-coin" />
+      <Logo size={180} className="intro-logo" />
       <div className="intro-title">KILLERWHALE.FUN</div>
       <div className="intro-sub">HOME OF THE WHALES</div>
       <div className="intro-bar"><span /></div>
@@ -107,6 +177,60 @@ function Intro({ done }: { done: boolean }) {
 export default function Site() {
   const [introDone, setIntroDone] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [menu, setMenu] = useState(false);
+  const [active, setActive] = useState("home");
+
+  const lenisRef = useRef<Lenis | null>(null);
+
+  useEffect(() => {
+    document.documentElement.classList.toggle("menu-lock", menu);
+    if (menu) lenisRef.current?.stop();
+    else if (introDone) lenisRef.current?.start();
+  }, [menu, introDone]);
+
+  // buttery smooth scrolling (Lenis) + smooth anchor jumps under the fixed header
+  useEffect(() => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const lenis = new Lenis({ lerp: 0.085, wheelMultiplier: 1, smoothWheel: true, anchors: false });
+    lenisRef.current = lenis;
+    lenis.stop(); // stay locked during the intro
+    let raf = requestAnimationFrame(function loop(t) {
+      lenis.raf(t);
+      raf = requestAnimationFrame(loop);
+    });
+    const onClick = (e: MouseEvent) => {
+      const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="#"]');
+      if (!a) return;
+      const id = a.getAttribute("href")!;
+      const el = id === "#" ? null : document.querySelector<HTMLElement>(id);
+      if (!el) return;
+      e.preventDefault();
+      const hdr = parseInt(getComputedStyle(document.documentElement).getPropertyValue("--hdr")) || 90;
+      lenis.start();
+      lenis.scrollTo(el, { offset: id === "#home" ? 0 : -hdr, duration: 1.4 });
+    };
+    document.addEventListener("click", onClick);
+    return () => {
+      cancelAnimationFrame(raf);
+      document.removeEventListener("click", onClick);
+      lenis.destroy();
+      lenisRef.current = null;
+    };
+  }, []);
+
+  // highlight the nav item for the section in view
+  useEffect(() => {
+    const ids = NAV.map((n) => n.id);
+    const so = new IntersectionObserver(
+      (entries) => entries.forEach((e) => e.isIntersecting && setActive(e.target.id)),
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    ids.forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) so.observe(el);
+    });
+    return () => so.disconnect();
+  }, []);
 
   useEffect(() => {
     const t = setTimeout(() => setIntroDone(true), 2800);
@@ -114,11 +238,19 @@ export default function Site() {
     const t2 = setTimeout(() => (document.body.style.overflow = ""), 2800);
 
     const bar = document.querySelector<HTMLElement>(".progress");
+    const heroEl = document.getElementById("home");
+    let ticking = false;
     const onScroll = () => {
-      setScrolled(window.scrollY > 30);
-      const h = document.documentElement.scrollHeight - innerHeight;
-      if (bar) bar.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
-      document.documentElement.style.setProperty("--sy", String(Math.min(scrollY, 1200)));
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(() => {
+        ticking = false;
+        setScrolled(window.scrollY > 30);
+        const h = document.documentElement.scrollHeight - innerHeight;
+        if (bar) bar.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`;
+        // scoped to the hero (not :root) so the whole page isn't restyled on every scroll
+        if (heroEl && scrollY < innerHeight * 1.2) heroEl.style.setProperty("--sy", String(Math.round(scrollY)));
+      });
     };
     window.addEventListener("scroll", onScroll, { passive: true });
 
@@ -129,10 +261,18 @@ export default function Site() {
     document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
     const glow = document.querySelector<HTMLElement>(".cursor-glow");
+    let mt = false;
     const onMove = (e: PointerEvent) => {
-      document.documentElement.style.setProperty("--mx", (e.clientX / innerWidth - 0.5).toFixed(3));
-      document.documentElement.style.setProperty("--my", (e.clientY / innerHeight - 0.5).toFixed(3));
-      if (glow) glow.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+      if (mt) return;
+      mt = true;
+      requestAnimationFrame(() => {
+        mt = false;
+        if (heroEl && scrollY < innerHeight) {
+          heroEl.style.setProperty("--mx", (e.clientX / innerWidth - 0.5).toFixed(2));
+          heroEl.style.setProperty("--my", (e.clientY / innerHeight - 0.5).toFixed(2));
+        }
+        if (glow) glow.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+      });
     };
     window.addEventListener("pointermove", onMove, { passive: true });
 
@@ -195,19 +335,26 @@ export default function Site() {
 
       {/* HEADER */}
       <header className={`hdr ${scrolled ? "hdr-solid" : ""}`}>
-        <a href="#home" className="brand">
-          <Coin size={58} />
+        <a href="#home" className="brand" onClick={() => setMenu(false)}>
+          <Logo size={96} />
           <span><b>KILLERWHALE.FUN</b><small>HOME OF THE WHALES</small></span>
         </a>
-        <div className="hdr-cta">
-          <Ext className="btn-buy" href={BUY_URL}>
-            <Icon name="cart" size={26} />
-            <span><b>BUY</b><small>KILLERWHALE</small></span>
-          </Ext>
-          <Ext className="btn-dex" href={DEX_URL}>
-            <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden><path fill="#19c3ff" d="M12 2l8.66 5v10L12 22l-8.66-5V7z" opacity=".25" /><path fill="none" stroke="#19c3ff" strokeWidth="2.2" d="M7 8l10 8M17 8L7 16M12 4v16" /></svg>
-            <span><b>DEXTOOLS</b><small>TRACK · ANALYZE · TRADE</small></span>
-          </Ext>
+        <nav className="mnav" aria-label="Main">
+          {NAV.map((n) => (
+            <a key={n.id} href={`#${n.id}`} className={active === n.id ? "on" : ""}>{n.label}</a>
+          ))}
+        </nav>
+        <button className={`mburger ${menu ? "x" : ""}`} aria-label={menu ? "Close menu" : "Open menu"} aria-expanded={menu} onClick={() => setMenu(!menu)}>
+          <span /><span />
+        </button>
+        <div className={`moverlay ${menu ? "open" : ""}`} onClick={() => setMenu(false)}>
+          <nav aria-label="Mobile">
+            {NAV.map((n, i) => (
+              <a key={n.id} href={`#${n.id}`} className={active === n.id ? "on" : ""} style={{ transitionDelay: menu ? `${0.08 + i * 0.05}s` : "0s" }}>
+                <em>0{i + 1}</em>{n.label}
+              </a>
+            ))}
+          </nav>
         </div>
       </header>
 
@@ -225,17 +372,27 @@ export default function Site() {
             <p className="hero-tag"><span>ACCUMULATE</span>|<span>HOLD</span>|<span>GROW</span>|<span>PROSPER</span></p>
             <div className="hero-row">
               <div className="feats left">
-                <div className="feat"><span className="feat-ic"><Icon name="chart" size={30} /></span>DEEP<br />LIQUIDITY</div>
-                <div className="feat"><span className="feat-ic"><Icon name="shield" size={30} /></span>TRUE<br />BURN (1%)</div>
+                <div className="feat"><span className="feat-ic"><Icon name="chart" size={30} /></span>DEEP{" "}LIQUIDITY</div>
+                <div className="feat"><span className="feat-ic"><Icon name="shield" size={30} /></span>TRUE{" "}BURN (1%)</div>
+              </div>
+              <div className="cta">
+                <Ext className="btn-buy" href={BUY_URL}>
+                  <Icon name="cart" size={32} />
+                  <span><b>BUY</b><small>KILLERWHALE</small></span>
+                </Ext>
+                <Ext className="btn-dex" href={DEX_URL}>
+                  <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden><path fill="#19c3ff" d="M12 2l8.66 5v10L12 22l-8.66-5V7z" opacity=".25" /><path fill="none" stroke="#19c3ff" strokeWidth="2.2" d="M7 8l10 8M17 8L7 16M12 4v16" /></svg>
+                  <span><b>DEXTOOLS</b><small>TRACK · ANALYZE · TRADE</small></span>
+                </Ext>
               </div>
               <div className="feats right">
-                <div className="feat"><span className="feat-ic"><Icon name="users" size={30} /></span>STRONG<br />COMMUNITY</div>
-                <div className="feat"><span className="feat-ic"><Icon name="diamond" size={30} /></span>LONG-TERM<br />WEALTH</div>
+                <div className="feat"><span className="feat-ic"><Icon name="users" size={30} /></span>STRONG{" "}COMMUNITY</div>
+                <div className="feat"><span className="feat-ic"><Icon name="diamond" size={30} /></span>LONG-TERM{" "}WEALTH</div>
               </div>
             </div>
             <CopyBox />
+            <div className="hero-slogan"><span className="shine">THINK BIG. RIDE THE WHALE. BUILD GENERATIONAL WEALTH.</span></div>
           </div>
-          <div className="hero-slogan"><span className="shine">THINK BIG. RIDE THE WHALE. BUILD GENERATIONAL WEALTH.</span></div>
           <a href="#about" className="scroll-cue" aria-label="Scroll down"><span /></a>
         </section>
 
@@ -586,7 +743,7 @@ export default function Site() {
         {/* CONTACT / FOOTER */}
         <footer id="contact" className="foot">
           <div className="wrap">
-            <Coin size={90} className="foot-coin" />
+            <Logo size={110} />
             <h2 className="gold-text">KILLERWHALE.FUN</h2>
             <p className="sec-sub">HOME OF THE WHALES</p>
             <div className="socials">

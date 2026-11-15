@@ -1,12 +1,15 @@
 import type { Metadata, Viewport } from "next";
-import { Cinzel, Oswald, Poppins } from "next/font/google";
+import { Unbounded, Sora, Manrope, Oswald } from "next/font/google";
 import "./globals.css";
 import "./fx.css";
 import "./sections.css";
+import "./design.css";
+import "./slogan.css";
 
-const cinzel = Cinzel({ subsets: ["latin"], weight: ["700", "900"], variable: "--font-display" });
-const oswald = Oswald({ subsets: ["latin"], weight: ["500", "700"], variable: "--font-head" });
-const poppins = Poppins({ subsets: ["latin"], weight: ["400", "600"], variable: "--font-body" });
+const cinzel = Unbounded({ subsets: ["latin"], weight: ["500", "700", "800"], variable: "--font-display" });
+const oswald = Sora({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--font-head" });
+const cond = Oswald({ subsets: ["latin"], weight: ["600", "700"], variable: "--font-cond" });
+const poppins = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-body" });
 
 const SITE = "https://killerwhale.fun";
 const TITLE = "KILLERWHALE.FUN | Home of the Whales";
@@ -45,7 +48,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${cinzel.variable} ${oswald.variable} ${poppins.variable}`}>
+    <html lang="en" className={`${cinzel.variable} ${oswald.variable} ${poppins.variable} ${cond.variable}`}>
       <body>{children}</body>
     </html>
   );

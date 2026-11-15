@@ -1,0 +1,179 @@
+/* ================= DESIGN REFRESH v9: type + boxes ================= */
+:root {
+  --text: #e8ebf3;
+  --muted: #a9b1c6;
+  --line: rgba(255, 255, 255, .08);
+  --card: linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,.012));
+  --gold-grad: linear-gradient(135deg, #fff4c2 0%, #ffd34d 35%, #f5b400 65%, #c98a00 100%);
+}
+body { font-family: var(--font-body), system-ui, sans-serif; color: var(--text); letter-spacing: -.005em; }
+
+/* ---------- CONTRACT ADDRESS BOX (premium) ---------- */
+.ca {
+  position: relative; display: flex; align-items: center; gap: 18px;
+  width: min(760px, 100%); padding: 14px 14px 14px 18px !important;
+  border-radius: 22px !important; border: 1px solid transparent !important;
+  background:
+    linear-gradient(180deg, rgba(14, 20, 40, .92), rgba(6, 10, 24, .95)) padding-box,
+    linear-gradient(135deg, #ffe58a, rgba(255, 211, 77, .25) 30%, rgba(255,255,255,.08) 55%, rgba(255, 211, 77, .55)) border-box !important;
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, .8), 0 0 50px -18px rgba(255, 190, 30, .45) !important;
+}
+.ca::before {
+  content: ""; flex: none; width: 46px; height: 46px; border-radius: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231a1000' d='M12 2l6 10-6 3.6L6 12zm0 14.8l6-3.6L12 22l-6-8.8z'/%3E%3C/svg%3E") center / 22px no-repeat, var(--gold-grad);
+  box-shadow: 0 8px 20px -6px rgba(255, 190, 30, .6);
+}
+.ca-text { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start !important; gap: 4px; }
+.ca-label {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-family: var(--font-head) !important; font-weight: 600 !important; font-size: 11px !important;
+  letter-spacing: .2em !important; color: var(--muted) !important; text-transform: uppercase;
+}
+.ca-label::after {
+  content: "ERC-20"; padding: 2px 8px; border-radius: 999px; letter-spacing: .08em; font-size: 10px;
+  color: #ffd34d; background: rgba(255, 211, 77, .1); border: 1px solid rgba(255, 211, 77, .3);
+}
+.ca code {
+  display: block; width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left !important;
+  font-family: var(--font-head) !important; font-weight: 600 !important; letter-spacing: .01em !important;
+  font-size: clamp(13px, 1.35vw, 18px) !important; color: #fff;
+}
+.ca-btn {
+  flex: none; display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 22px !important;
+  border-radius: 14px !important; border: none !important; cursor: pointer;
+  font-family: var(--font-head) !important; font-weight: 700 !important; font-size: 15px !important; color: #1a1000;
+  background: var(--gold-grad) !important; box-shadow: 0 10px 24px -8px rgba(255, 190, 30, .7) !important;
+  transition: transform .2s, box-shadow .2s;
+}
+.ca-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -8px rgba(255, 190, 30, .85) !important; }
+.ca-btn:active { transform: translateY(0) scale(.97); }
+@media (max-width: 700px) {
+  .ca { flex-wrap: wrap; gap: 12px; padding: 14px !important; border-radius: 20px !important; }
+  .ca::before { width: 40px; height: 40px; border-radius: 12px; }
+  .ca-text { flex: 1 1 calc(100% - 60px); }
+  .ca code { white-space: normal; word-break: break-all; font-size: 13px !important; }
+  .ca-btn { width: 100%; justify-content: center; }
+}
+
+/* ---------- headings ---------- */
+.sec-head { margin-bottom: 48px; display: flex; flex-direction: column-reverse; align-items: center; gap: 16px; }
+.sec-head h2, .foot h2 {
+  font-family: var(--font-display); font-weight: 800; letter-spacing: -.02em; text-transform: uppercase;
+  font-size: clamp(28px, 4.4vw, 58px); line-height: 1.08; max-width: 18ch; text-wrap: balance;
+}
+.sec-head h2.gold-text, .foot h2.gold-text {
+  background: linear-gradient(180deg, #fff6d6 0%, #ffd34d 45%, #e9a800 100%) !important;
+  -webkit-background-clip: text !important; background-clip: text !important; animation: none !important;
+  filter: drop-shadow(0 6px 24px rgba(255, 190, 30, .25)) !important;
+}
+.sec-head .sec-sub {
+  margin: 0; padding: 7px 16px; border-radius: 999px; font-family: var(--font-head); font-weight: 600;
+  font-size: 12px !important; letter-spacing: .22em; color: #ffd34d;
+  background: rgba(255, 211, 77, .08); border: 1px solid rgba(255, 211, 77, .25);
+}
+.sec-head .sec-sub::before, .sec-head .sec-sub::after { display: none !important; }
+.foot .sec-sub { font-family: var(--font-head); font-size: 13px; letter-spacing: .22em; }
+
+.lead { color: var(--muted); font-size: clamp(16px, 1.4vw, 19px); max-width: 760px; line-height: 1.75; }
+.kicker { font-family: var(--font-head); font-size: 12px !important; letter-spacing: .2em; color: #ffd34d; font-weight: 600; }
+.big { font-family: var(--font-display) !important; font-weight: 700 !important; letter-spacing: -.01em; font-size: clamp(20px, 2.3vw, 30px) !important; }
+.welcome { font-family: var(--font-display); font-weight: 700; letter-spacing: -.01em; font-size: clamp(20px, 2.6vw, 34px); }
+em { font-style: normal; color: #ffd34d; font-weight: 600; }
+strong { font-family: var(--font-display); font-size: 1.1em; color: #ffd34d; }
+.script { font-family: var(--font-display) !important; font-style: normal !important; font-weight: 700 !important; font-size: clamp(18px, 2vw, 26px) !important; letter-spacing: -.01em; }
+
+/* ---------- unified modern box ---------- */
+.card, .panel, .stat, .phase, .liq, .eco-item, .mission-card, .burn-card, .riches-card, .defl, .legend li {
+  position: relative; border-radius: 24px !important; border: 1px solid var(--line) !important;
+  background: var(--card), rgba(8, 14, 32, .8) !important;
+  box-shadow: 0 1px 0 rgba(255,255,255,.06) inset, 0 20px 50px -20px rgba(0,0,0,.6) !important;
+  transition: transform .3s cubic-bezier(.2,.8,.2,1), border-color .3s, box-shadow .3s, opacity .8s !important;
+}
+.card::after, .panel::after, .stat::after, .liq::after, .eco-item::after, .mission-card::after, .riches-card::after, .defl::after {
+  content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: linear-gradient(135deg, rgba(255, 211, 77, .65), rgba(255, 211, 77, 0) 38%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+}
+.card:hover, .panel:hover, .stat:hover, .phase:hover, .liq:hover, .eco-item:hover {
+  border-color: rgba(255, 211, 77, .35) !important;
+  box-shadow: 0 1px 0 rgba(255,255,255,.08) inset, 0 30px 60px -24px rgba(0,0,0,.7), 0 0 40px -10px rgba(255,190,30,.25) !important;
+}
+.panel::before { display: none !important; }
+.burn-card { border-color: rgba(255, 140, 40, .25) !important; background: radial-gradient(ellipse at 50% 0%, rgba(255, 110, 0, .14), transparent 60%), var(--card), rgba(14, 8, 6, .82) !important; }
+
+.card, .panel, .stat, .liq { padding: 30px !important; }
+.card p, .panel p, .stat > span, .liq p, .phase p, .mission-card p, .burn-card p, .riches-card p, .about-copy p, .defl p {
+  color: var(--muted); font-size: 16px; line-height: 1.75; font-family: var(--font-body);
+}
+.panel p b, .mission-card b, .riches-card b, .king b { color: var(--text); font-weight: 700; }
+.card > svg {
+  width: 46px; height: 46px; padding: 11px; margin-bottom: 18px; border-radius: 14px; filter: none;
+  color: #1a1000; background: var(--gold-grad); box-shadow: 0 8px 20px -6px rgba(255, 190, 30, .55);
+}
+.card p b { display: block; font-family: var(--font-head); font-size: 17px; margin-bottom: 8px; color: var(--text); }
+.panel h3, .stat h3, .card h3 { font-family: var(--font-head) !important; font-weight: 700; letter-spacing: -.01em; color: var(--text) !important; font-size: 19px !important; line-height: 1.35; }
+.panel h3 svg { color: #ffd34d; }
+.quote { font-family: var(--font-head) !important; font-style: normal !important; font-weight: 600; color: var(--text) !important; border-left: 2px solid #ffd34d; font-size: 17px !important; }
+.stat { align-items: flex-start !important; text-align: left !important; }
+.stat .feat-ic { width: 48px !important; height: 48px !important; border-radius: 14px !important; border: none !important; color: #1a1000 !important; background: var(--gold-grad) !important; animation: none !important; box-shadow: 0 8px 20px -6px rgba(255, 190, 30, .55) !important; }
+.stat .feat-ic::after { display: none; }
+.stat b { font-family: var(--font-display); font-weight: 800; letter-spacing: -.03em; font-size: 56px; }
+
+.liq .num { font-family: var(--font-display); font-weight: 800; font-size: 14px; -webkit-text-stroke: 0; color: #1a1000; background: var(--gold-grad); width: 38px; height: 38px; display: grid; place-items: center; border-radius: 12px; margin-bottom: 18px; }
+
+.phase { padding: 28px 24px !important; }
+.phase::after { display: none; }
+.ph { font-family: var(--font-head); font-weight: 700; font-size: 11px; letter-spacing: .18em; color: #ffd34d; background: rgba(255, 211, 77, .1); border: 1px solid rgba(255, 211, 77, .25); padding: 5px 10px; }
+.step-ic { border-radius: 14px; background: var(--gold-grad); }
+.phase h3 { font-family: var(--font-head) !important; color: var(--text) !important; font-size: 18px !important; font-weight: 700; margin: 16px 0 8px; }
+
+.eco-item { padding: 16px 16px 22px !important; }
+.eco-img { border-radius: 18px; }
+.eco-name { font-family: var(--font-display); font-weight: 800; letter-spacing: -.01em; font-size: 24px; margin-top: 4px; }
+.eco-links a { font-family: var(--font-head); font-size: 14px; color: var(--muted); }
+
+.mission-card, .burn-card, .riches-card { padding: 56px 44px 44px !important; }
+.mission-card { padding-top: 80px !important; }
+.big-p { font-family: var(--font-display) !important; font-weight: 700 !important; letter-spacing: -.01em; color: var(--text) !important; font-size: clamp(18px, 2vw, 24px) !important; line-height: 1.45 !important; }
+
+.defl { padding: 32px !important; }
+.badge { outline: none; }
+.badge b { font-family: var(--font-display); font-weight: 800; }
+.badge span { font-family: var(--font-head); font-weight: 700; letter-spacing: .1em; font-size: 12px; }
+
+.movement-banner { border-radius: 28px; border: 1px solid rgba(255, 211, 77, .3); }
+.movement-banner p { font-family: var(--font-head); font-weight: 600; letter-spacing: -.01em; }
+.movement-banner strong { font-family: var(--font-display); font-style: normal; font-weight: 800; letter-spacing: -.02em; }
+.king p { color: var(--muted); }
+
+.checks li { color: var(--muted); font-size: 15px; }
+.supply b, .donut-center b { font-family: var(--font-display) !important; font-weight: 800 !important; letter-spacing: -.03em; }
+.donut-center span, .supply span { font-family: var(--font-head); font-weight: 600; letter-spacing: .2em; }
+.legend li { grid-template-columns: 14px 96px 1fr !important; padding: 18px 20px !important; border-radius: 18px !important; }
+.legend b { font-family: var(--font-display); font-weight: 800; letter-spacing: -.02em; font-size: 26px; }
+.legend span { color: var(--muted); }
+
+/* ---------- buttons, chips, misc ---------- */
+.btn-small { font-family: var(--font-head); font-weight: 700; font-size: 15px; border-radius: 999px; padding: 12px 24px; border: none; background: var(--gold-grad); }
+.btn-buy b, .btn-dex b { font-family: var(--font-display) !important; font-weight: 800 !important; letter-spacing: -.01em; }
+.feat, .hero-tag span, .chains span, .eco-links, .mnav a, .hero-slogan, .brand b, .brand small, .intro-sub {
+  font-family: var(--font-head) !important;
+}
+.hero-tag span { font-weight: 700; letter-spacing: .14em; }
+.feat { font-weight: 600; letter-spacing: .02em; font-size: 13px; text-transform: uppercase; }
+.ticker-set span { font-family: var(--font-display) !important; font-weight: 800; letter-spacing: -.01em; font-size: 18px; }
+.hero-slogan { font-style: normal; font-weight: 700; letter-spacing: .04em; }
+.brand b { font-weight: 700; letter-spacing: .02em; }
+.intro-title { font-family: var(--font-display); font-weight: 800; letter-spacing: -.02em; }
+.disc { color: var(--muted); }
+.divider { color: rgba(255, 211, 77, .6); }
+
+@media (max-width: 700px) {
+  .card, .panel, .stat, .liq { padding: 24px !important; }
+  .mission-card, .burn-card, .riches-card { padding: 44px 22px 28px !important; }
+  .mission-card { padding-top: 72px !important; }
+  .sec-head { margin-bottom: 32px; }
+  .stat b { font-size: 44px; }
+  .legend li { grid-template-columns: 14px 70px 1fr !important; }
+}
