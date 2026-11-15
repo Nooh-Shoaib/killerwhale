@@ -255,3 +255,27 @@
   .about-solo { align-items: start !important; }
   .about-solo .about-banner { position: sticky !important; top: calc(var(--hdr) + 28px); align-self: start; }
 }
+
+/* ===== desktop: contract + slogan always visible ===== */
+@media (min-width: 1025px) {
+  .hero { height: 100svh !important; max-height: 100svh !important; min-height: 0 !important; }
+  .hero-inner { justify-content: flex-end !important; padding-top: calc(var(--hdr) + 8px) !important; padding-bottom: 18px !important; gap: 12px !important; }
+  /* 780px like the reference, but shrink if the screen is too short for title + buttons + contract + slogan (~360px) */
+  .hero-title { width: min(780px, 90vw, calc((100svh - var(--hdr) - 380px) * 3.2)) !important; translate: none !important; margin: 0 !important; }
+}
+
+
+/* close the gap between title and BUY/DEXTOOLS row */
+@media (min-width: 1025px) { .hero-title { margin-bottom: -26px !important; } }
+@media (max-width: 1024px) { .hero-title { margin-bottom: -14px !important; } }
+
+/* BUY / DEXTOOLS slightly shorter */
+.hero-row .btn-buy, .hero-row .btn-dex { height: clamp(54px, 6.6vh, 66px) !important; }
+.hero-row .btn-buy b, .hero-row .btn-dex b { font-size: clamp(24px, 2.5vw, 34px) !important; }
+@media (max-width: 760px) { .hero-row .btn-buy, .hero-row .btn-dex { height: 54px !important; } }
+
+/* feature chips slightly shorter */
+.hero-row .feat { padding: 4px 14px 4px 5px !important; gap: 10px !important; border-radius: 13px !important; }
+.hero-row .feat-ic { width: 32px !important; height: 32px !important; border-radius: 9px !important; }
+.hero-row .feat-ic svg { width: 18px !important; height: 18px !important; }
+.hero-row .feats { gap: 8px !important; }
