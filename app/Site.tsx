@@ -387,7 +387,7 @@ export default function Site() {
               </div>
               <div className="r-side">
                 <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg></span><span className="r-lbl"><span>STRONG</span><span>COMMUNITY</span></span></div>
-                <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3h12l4 6-10 13L2 9z" /><path d="M2 9h20M12 22 8 9l4-6 4 6z" /></svg></span><span className="r-lbl"><span>LONG-</span><span>TERM WEALTH</span></span></div>
+                <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3h12l4 6-10 13L2 9z" /><path d="M2 9h20M12 22 8 9l4-6 4 6z" /></svg></span><span className="r-lbl"><span>LONG-TERM</span><span>WEALTH</span></span></div>
               </div>
             </div>
             <div className="hero-slogan"><span className="shine">THINK BIG. RIDE THE WHALE. BUILD GENERATIONAL WEALTH.</span></div>
