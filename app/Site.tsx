@@ -5,6 +5,10 @@ import Image from "next/image";
 
 // Sections kept in code but hidden from the site
 const SHOW_LIQUIDITY = false;
+// Team test: full image as hero. Set to false to bring back the original hero.
+const HERO_BANNER = true;
+// Team test: banner image in the header instead of the logo + name. Set to false to restore.
+const HEADER_BANNER = false;
 
 const CONTRACT = "0x4583cE1d1C832dE46bC89869C16F73B49eF50F82";
 const BUY_URL = "https://app.uniswap.org/swap";
@@ -327,8 +331,14 @@ export default function Site() {
       {/* HEADER */}
       <header className={`hdr ${scrolled ? "hdr-solid" : ""}`}>
         <a href="#home" className="brand" onClick={() => setMenu(false)}>
-          <Logo size={96} />
-          <span><b>KILLERWHALE.FUN</b><small>HOME OF THE WHALES</small></span>
+          {HEADER_BANNER ? (
+            <Image className="brand-banner" src="/kw/hero-banner.webp" alt="KILLERWHALE.FUN – Home of the Whales" width={1600} height={900} sizes="160px" preload />
+          ) : (
+            <>
+              <Logo size={96} />
+              <span><b>KILLERWHALE.FUN</b><small>HOME OF THE WHALES</small></span>
+            </>
+          )}
         </a>
         <nav className="mnav" aria-label="Main">
           {NAV.map((n) => (
@@ -363,6 +373,13 @@ export default function Site() {
 
       <main>
         {/* HERO */}
+        {HERO_BANNER ? (
+        <section id="home" className="hero-banner">
+          <Image src="/kw/hero-banner.webp" alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Think big, ride with the whales, build generational wealth." width={1600} height={900} sizes="100vw" preload />
+          <Ext className="hb-btn hb-buy" href={BUY_URL}>BUY $KLW</Ext>
+          <Ext className="hb-btn hb-chart" href={DEX_URL}>CHART</Ext>
+        </section>
+        ) : (
         <section id="home" className={`hero ${introDone ? "go" : ""}`}>
           <div className="hero-bg" />
           <div className="hero-shade" />
@@ -397,6 +414,7 @@ export default function Site() {
           </div>
           <a href="#about" className="scroll-cue" aria-label="Scroll down"><span /></a>
         </section>
+        )}
 
         {/* TICKER */}
         <div className="ticker" aria-hidden>

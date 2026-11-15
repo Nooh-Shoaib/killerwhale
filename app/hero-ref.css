@@ -297,3 +297,27 @@
 /* ===== About: single full-width image banner ===== */
 #about.about-img { padding: 0 !important; background: #040b1f; line-height: 0; }
 #about.about-img img { display: block; width: 100%; height: auto; }
+
+/* ===== Hero banner (team test; toggle HERO_BANNER in Site.tsx) ===== */
+.hero-banner { position: relative; margin-top: var(--hdr); line-height: 0; background: #040b1f; }
+.hero-banner img { display: block; width: 100%; height: auto; }
+/* buttons sit on the two empty gold bars at the bottom of the image */
+.hb-btn {
+  position: absolute; top: 92.4%; height: 5.4%; display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display), sans-serif; font-weight: 800; letter-spacing: .08em; line-height: 1;
+  font-size: clamp(11px, 1.6vw, 28px); color: #ffd34d; text-decoration: none; border-radius: 999px;
+  text-shadow: 0 2px 6px rgba(0,0,0,.8); transition: color .2s, background .2s;
+}
+.hb-buy { left: 11%; width: 32.5%; }
+.hb-chart { left: 45.5%; width: 32.5%; }
+.hb-btn:hover { color: #fff; background: rgba(255, 211, 77, .14); }
+
+/* Header banner image in place of logo (team test; toggle HEADER_BANNER) */
+.brand .brand-banner {
+  display: block; height: calc(var(--hdr) - 12px); width: auto; border-radius: 8px;
+  border: 1px solid rgba(255, 211, 77, .45); box-shadow: 0 4px 16px rgba(0,0,0,.5);
+}
+@media (max-width: 700px) { .brand .brand-banner { height: calc(var(--hdr) - 20px); } }
+
+/* Hero background = team banner image (delete this block to revert to hero-bg.webp / mobile-hero.webp) */
+.hero .hero-bg { background-image: url(/kw/hero-banner.webp) !important; background-position: center !important; background-size: cover !important; }
