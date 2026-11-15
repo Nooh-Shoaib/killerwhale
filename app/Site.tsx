@@ -380,7 +380,6 @@ export default function Site() {
           <div className="hero-inner">
             <h1 className="sr-only">Welcome to KILLERWHALE.FUN – Home of the Whales</h1>
             <Image className="hero-title" src="/kw/title.webp" alt="Welcome to KILLERWHALE.FUN – Home of the Whales" width={1800} height={563} sizes="(max-width: 960px) 96vw, 920px" preload />
-            <p className="hero-tag"><span>ACCUMULATE</span>|<span>HOLD</span>|<span>GROW</span>|<span>PROSPER</span></p>
             <div className="hero-row">
               <div className="feats left">
                 <div className="feat"><span className="feat-ic"><Icon name="chart" size={30} /></span>DEEP{" "}LIQUIDITY</div>
