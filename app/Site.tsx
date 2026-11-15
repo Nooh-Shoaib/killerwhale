@@ -118,10 +118,10 @@ function Coin({ size = 64, className = "" }: { size?: number; className?: string
   return <span className={`coin ${className}`} style={{ width: size, height: size }} aria-hidden />;
 }
 
-function SecHead({ title, sub }: { title: string; sub?: string }) {
+function SecHead({ title, sub }: { title?: string; sub?: string }) {
   return (
     <div className="sec-head reveal">
-      <h2 className="gold-text">{title}</h2>
+      {title && <h2 className="gold-text">{title}</h2>}
       {sub && <p className="sec-sub">{sub}</p>}
     </div>
   );
@@ -424,7 +424,7 @@ export default function Site() {
             ))}
           </div>
           <div className="wrap">
-            <SecHead title="KILLERWHALE.FUN" sub="THE FIRST FULLY DEDICATED TOKEN FOR CRYPTO WHALES" />
+            <SecHead sub="THE FIRST FULLY DEDICATED TOKEN FOR CRYPTO WHALES" />
             <div className="about-grid about-solo">
               <div className="about-banner reveal">
                 <Image src="/kw/about.webp" alt="KillerWhale community riding jet skis past a yacht, a breaching whale and a pile of $KLW coins" width={1400} height={788} sizes="(max-width: 1180px) 94vw, 1100px" />

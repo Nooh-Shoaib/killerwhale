@@ -107,3 +107,16 @@
 
 /* gold ticker: bullet instead of coin logo */
 .ticker-set .tdot { width: 9px; height: 9px; flex: none; border-radius: 50%; background: #1a0f00; box-shadow: 0 0 0 2px rgba(26, 15, 0, .25); }
+
+/* WHO ARE WHALES: client background */
+#whales.split-bg {
+  background:
+    linear-gradient(180deg, rgba(4, 11, 31, .92) 0%, rgba(4, 11, 31, .55) 18%, rgba(4, 11, 31, .55) 82%, rgba(4, 11, 31, .95) 100%),
+    url(/kw/whales-bg.webp) center / cover no-repeat !important;
+}
+#whales .panel { background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015)), rgba(6, 14, 34, .82) !important; }
+#whales .lead { color: #e8ebf3; text-shadow: 0 2px 10px rgba(0,0,0,.8); }
+
+/* About copy: bold + brighter */
+.about-solo .about-copy p { font-weight: 600 !important; color: #e8ebf3 !important; font-size: 17px !important; }
+.about-solo .about-copy em { font-weight: 800 !important; }
