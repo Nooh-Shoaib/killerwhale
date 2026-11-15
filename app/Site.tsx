@@ -504,7 +504,7 @@ export default function Site() {
             <SecHead title="THE SIGNIFICANCE OF WHALES" sub="THE WHALES MOVEMENT" />
             <div className="two">
               <div className="panel reveal tilt">
-                <h3><Icon name="chart" size={22} /> LIQUIDITY AND PRICE STABILITY</h3>
+                <h3><Icon name="chart" size={22} /> THE WHALES MOVEMENT</h3>
                 <p>The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
                 <p>Through their strategic trading tactics, crypto whales influence price stability, fostering an environment conducive to trading and investment.</p>
               </div>
