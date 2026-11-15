@@ -165,3 +165,93 @@
   .hero-inner { padding-top: calc(var(--hdr) + 2vh) !important; }
   .hero-title { width: min(92vw, calc((100svh - var(--hdr) - 2vh - 380px) * 3.2)) !important; }
 }
+
+/* nudge title down into the gap above the buttons */
+@media (min-width: 1025px) { .hero-title { translate: 0 6vh; } }
+@media (min-width: 1025px) and (max-height: 760px) { .hero-title { translate: 0 3.5vh; } }
+
+/* ===== title size = hammadwhale.netlify.app reference (max 780px) ===== */
+@media (min-width: 1025px) {
+  .hero-inner { justify-content: flex-end !important; padding-top: 38vh !important; padding-bottom: 2vh !important; }
+  .hero-title { width: min(780px, 90vw) !important; translate: none !important; margin-bottom: 4px !important; }
+}
+@media (min-width: 1025px) and (max-height: 760px) {
+  .hero-inner { padding-top: 30vh !important; }
+  .hero-title { width: min(680px, 90vw) !important; }
+}
+@media (max-width: 1024px) { .hero-title { width: min(680px, 96vw) !important; } }
+
+/* About: no picture, rotating coin + centred copy */
+.about-solo { grid-template-columns: 1fr !important; justify-items: center; gap: 10px !important; }
+.about-logo { display: grid; place-items: center; position: relative; }
+.about-logo::before { content: ""; position: absolute; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(255, 198, 41, .28), transparent 65%); }
+.about-solo .about-copy { max-width: 820px; text-align: center; }
+.about-solo .about-copy.reveal { transform: translateY(40px); }
+.about-solo .about-copy.reveal.in { transform: none; }
+@media (max-width: 700px) { .about-logo .logo-vid { width: 150px !important; height: 150px !important; } }
+
+/* mobile hero image (client supplied) */
+@media (max-width: 760px) {
+  .hero-bg { background-image: url(/kw/mobile-hero.webp) !important; background-size: cover !important; background-position: center top !important; }
+}
+
+/* About: client banner image */
+.about-banner { position: relative; width: min(1100px, 100%); margin-bottom: 34px; border-radius: 28px; overflow: hidden; border: 1px solid rgba(255, 211, 77, .35); box-shadow: 0 30px 80px -30px rgba(0,0,0,.8), 0 0 60px -20px rgba(255, 190, 30, .35); }
+.about-banner img { width: 100%; height: auto; display: block; transition: transform 1.2s cubic-bezier(.2,.8,.2,1); }
+.about-banner:hover img { transform: scale(1.04); }
+.about-banner::after { content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit; box-shadow: inset 0 0 0 1px rgba(255,255,255,.06), inset 0 -80px 80px -40px rgba(4, 11, 31, .55); }
+.about-banner.reveal { transform: translateY(40px) scale(.97); }
+.about-banner.reveal.in { transform: none; }
+@media (max-width: 700px) { .about-banner { border-radius: 18px; margin-bottom: 22px; } }
+
+/* ===== mobile header fix ===== */
+.hdr-buy { white-space: nowrap; flex: none; }
+@media (max-width: 760px) {
+  .hdr { padding: 0 12px !important; gap: 8px !important; }
+  .brand { flex: 1 1 auto; min-width: 0; gap: 8px; }
+  .brand span { display: block !important; min-width: 0; overflow: hidden; }
+  .brand b { font-size: clamp(13px, 4.2vw, 18px) !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .brand small { display: none !important; }
+  .brand .logo-vid { width: 54px !important; height: 54px !important; margin: 0 !important; }
+  .hdr-right { flex: none; margin-left: 0 !important; gap: 6px; }
+  .hdr-buy { height: 38px; padding: 0 12px; font-size: 12px; gap: 6px; border-radius: 10px; }
+  .mburger { flex: none; width: 40px !important; height: 40px !important; margin-left: 4px !important; }
+}
+@media (max-width: 380px) {
+  .brand span { display: none !important; }
+  .hdr-buy svg { display: none; }
+}
+
+/* mobile menu overlay: full screen, solid, below the header bar */
+@media (max-width: 1100px) {
+  .moverlay { z-index: 1090 !important; background: radial-gradient(ellipse at 80% 0%, rgba(255,198,41,.16), transparent 55%), #030714 !important; overflow-y: auto; }
+  .hdr { z-index: 1100 !important; }
+  .moverlay a { font-size: clamp(24px, 7vw, 36px) !important; padding: 12px 6px !important; }
+}
+
+/* About: image left, text right (desktop) */
+@media (min-width: 1025px) {
+  .about-solo { grid-template-columns: 1.15fr 1fr !important; align-items: center !important; justify-items: stretch !important; gap: 56px !important; }
+  .about-solo .about-banner { width: 100%; margin-bottom: 0; }
+  .about-solo .about-copy { max-width: none; text-align: left; }
+  .about-solo .about-copy p { text-align: left; }
+  .about-solo .divider { text-align: left; }
+  .about-solo .about-banner.reveal { transform: translateX(-60px); }
+  .about-solo .about-copy.reveal { transform: translateX(60px); }
+  .about-solo .reveal.in { transform: none !important; }
+}
+
+/* About copy: full client text beside the image */
+.about-solo .about-copy p { margin-bottom: 16px; }
+.about-points { list-style: none; counter-reset: ap; margin: 6px 0 18px; padding: 0; }
+.about-points li { counter-increment: ap; position: relative; padding: 16px 18px 16px 62px; border-radius: 16px; color: var(--text); font-weight: 600; line-height: 1.6; background: rgba(255, 211, 77, .07); border: 1px solid rgba(255, 211, 77, .25); text-align: left; }
+.about-points li::before { content: counter(ap); position: absolute; left: 16px; top: 50%; translate: 0 -50%; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 10px; font-family: var(--font-display); font-weight: 800; color: #1a1000; background: var(--gold-grad); }
+.about-welcome { margin-top: 22px !important; font-family: var(--font-display) !important; font-weight: 700 !important; font-size: clamp(18px, 1.8vw, 24px) !important; line-height: 1.35 !important; color: transparent !important; }
+@media (min-width: 1025px) { .about-solo { align-items: start !important; } .about-solo .about-banner { position: sticky; top: calc(var(--hdr) + 24px); } }
+
+/* sticky About image: overflow:hidden on an ancestor kills position:sticky */
+.about { overflow: clip !important; }
+@media (min-width: 1025px) {
+  .about-solo { align-items: start !important; }
+  .about-solo .about-banner { position: sticky !important; top: calc(var(--hdr) + 28px); align-self: start; }
+}

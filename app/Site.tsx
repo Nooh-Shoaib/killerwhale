@@ -358,16 +358,17 @@ export default function Site() {
         <button className={`mburger ${menu ? "x" : ""}`} aria-label={menu ? "Close menu" : "Open menu"} aria-expanded={menu} onClick={() => setMenu(!menu)}>
           <span /><span />
         </button>
-        <div className={`moverlay ${menu ? "open" : ""}`} onClick={() => setMenu(false)}>
-          <nav aria-label="Mobile">
-            {NAV.map((n, i) => (
-              <a key={n.id} href={`#${n.id}`} className={active === n.id ? "on" : ""} style={{ transitionDelay: menu ? `${0.08 + i * 0.05}s` : "0s" }}>
-                <em>0{i + 1}</em>{n.label}
-              </a>
-            ))}
-          </nav>
-        </div>
       </header>
+      {/* outside <header>: its backdrop-filter would trap a position:fixed child inside the header box */}
+      <div className={`moverlay ${menu ? "open" : ""}`} onClick={() => setMenu(false)}>
+        <nav aria-label="Mobile">
+          {NAV.map((n, i) => (
+            <a key={n.id} href={`#${n.id}`} className={active === n.id ? "on" : ""} style={{ transitionDelay: menu ? `${0.08 + i * 0.05}s` : "0s" }}>
+              <em>0{i + 1}</em>{n.label}
+            </a>
+          ))}
+        </nav>
+      </div>
 
       <main>
         {/* HERO */}
@@ -428,10 +429,9 @@ export default function Site() {
           </div>
           <div className="wrap">
             <SecHead title="KILLERWHALE.FUN" sub="THE FIRST FULLY DEDICATED TOKEN FOR CRYPTO WHALES" />
-            <div className="about-grid">
-              <div className="about-art reveal tilt">
-                <Image src="/kw/mobile-bg.webp" alt="KillerWhale breaching beside the $KLW coin" fill sizes="(max-width: 1024px) 100vw, 560px" />
-                <Coin size={120} className="about-coin" />
+            <div className="about-grid about-solo">
+              <div className="about-banner reveal">
+                <Image src="/kw/about.webp" alt="KillerWhale community riding jet skis past a yacht, a breaching whale and a pile of $KLW coins" width={1400} height={788} sizes="(max-width: 1180px) 94vw, 1100px" />
               </div>
               <div className="about-copy reveal">
                 <p>
@@ -439,45 +439,33 @@ export default function Site() {
                   the whales, on the <em>Ethereum blockchain</em>. It&rsquo;s about the healthy mix of <em>working hard</em>,
                   while <em>having fun</em>.
                 </p>
-                <div className="divider">◆</div>
                 <p>
                   Enjoy the journey on our way to the top, as we make history, of building the <em>largest whale
                   community</em> in the crypto space.
                 </p>
-                <p className="script">Think Big. Ride the Whale. Build Generational Wealth.</p>
-              </div>
-            </div>
-
-            <div className="defl reveal">
-              <div className="badge"><Icon name="fire" size={30} /><b>1%</b><span>BURN</span></div>
-              <p>
-                With <strong>100%</strong> of the token supply in the liquidity pool, and <strong>1%</strong> tax towards
-                burning them, KLW is set to be a <em>deflationary token</em>, which retains a healthy liquidity, with every
-                trade.
-              </p>
-              <div className="badge"><Icon name="drop" size={30} /><b>100%</b><span>LIQUIDITY</span></div>
-            </div>
-
-            <div className="movement-banner reveal">
-              <p>This is more than just a token for the whales, it&rsquo;s a movement to bring together the top predators of the industry</p>
-              <strong className="gold-text">TO THE BULLRUN ECOSYSTEM!</strong>
-            </div>
-
-            <div className="trio">
-              <div className="card reveal tilt">
-                <Icon name="diamond" size={34} />
+                <p>
+                  With <strong>100%</strong> of the token supply in the liquidity pool, and <strong>1%</strong> tax towards
+                  burning them, KLW is set to be a <em>deflationary token</em>, which retains a healthy liquidity, with every
+                  trade.
+                </p>
+                <p>
+                  This is more than just a token for the whales, it&rsquo;s a movement to bring together the top predators of
+                  the industry to the <em>Bullrun ecosystem</em>.
+                </p>
                 <p>Crypto whales typically possess a substantial amount of cryptocurrency, often worth millions or even billions of dollars.</p>
-              </div>
-              <div className="card reveal tilt">
-                <Icon name="drop" size={34} />
-                <p>Whales naturally enjoy playing in deep waters; No surprice they also enjoy trading in deep liquidity. The Bullrun ecosystem is specifically developed to accumulate the deepest liquidity for its community members.</p>
-              </div>
-              <div className="card reveal tilt">
-                <Icon name="lock" size={34} />
-                <p>Liquidity is locked for 100 years and the contract is renounced. This gives the whales a peace of mind, fully controlling the project as a community of the top 1%. Let the KillerWhales focus on their fun and exciting journey to the top, where they naturally belong.</p>
+                <p>
+                  Whales naturally enjoy playing in deep waters; No surprise they also enjoy trading in deep liquidity. The
+                  <em> BULLRUN ecosystem</em> is specifically developed to accumulate the deepest liquidity for its community
+                  members.
+                </p>
+                <p>
+                  Liquidity is locked for <em>100 years</em> and the contract is <em>renounced</em>. This gives the whales a
+                  peace of mind, fully controlling the project as a community of the top 1%. Let the KillerWhales focus on
+                  their fun and exciting journey to the top, where they naturally belong.
+                </p>
+                <p className="about-welcome gold-text">Welcome to the home of the KillerWhales! Where we work hard and play even harder!</p>
               </div>
             </div>
-            <p className="welcome reveal gold-text">Welcome to the home of the KillerWhales! Where we work hard and play even harder!</p>
           </div>
         </section>
 
