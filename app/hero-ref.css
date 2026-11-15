@@ -147,3 +147,11 @@
 .brand small::before, .brand small::after { content: ""; width: 18px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, transparent, #ffd34d); }
 .brand small::after { transform: scaleX(-1); }
 @media (max-width: 760px) { .brand b { font-size: clamp(14px, 4.4vw, 19px) !important; -webkit-text-stroke: .4px rgba(60,35,0,.9); } }
+
+/* THE SIGNIFICANCE OF WHALES: client background */
+#movement {
+  background:
+    linear-gradient(180deg, rgba(4, 11, 31, .92) 0%, rgba(4, 11, 31, .5) 18%, rgba(4, 11, 31, .5) 82%, rgba(4, 11, 31, .95) 100%),
+    url(/kw/significance-bg.webp) center / cover no-repeat !important;
+}
+#movement .panel { background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015)), rgba(6, 14, 34, .84) !important; }
