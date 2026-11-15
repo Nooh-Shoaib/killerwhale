@@ -535,9 +535,6 @@ html.menu-lock { overflow: hidden; }
   }
 }
 
-/* Lenis handles smoothing; native smooth-scroll would fight it */
-html.lenis, html.lenis body { height: auto; }
-html.lenis { scroll-behavior: auto !important; }
 
 /* title a bit lower (desktop) */
 @media (min-width: 1025px) {

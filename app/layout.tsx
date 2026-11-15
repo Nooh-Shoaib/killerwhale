@@ -1,13 +1,17 @@
 import type { Metadata, Viewport } from "next";
-import { Unbounded, Sora, Manrope, Oswald } from "next/font/google";
+import { Unbounded, Sora, Manrope, Oswald, Cinzel, Outfit, Space_Mono } from "next/font/google";
 import "./globals.css";
 import "./fx.css";
 import "./sections.css";
 import "./design.css";
 import "./slogan.css";
+import "./hero-ref.css";
 
 const cinzel = Unbounded({ subsets: ["latin"], weight: ["500", "700", "800"], variable: "--font-display" });
 const oswald = Sora({ subsets: ["latin"], weight: ["400", "600", "700"], variable: "--font-head" });
+const cinzelR = Cinzel({ subsets: ["latin"], weight: ["700", "800", "900"], variable: "--font-cinzel" });
+const outfit = Outfit({ subsets: ["latin"], weight: ["800", "900"], variable: "--font-outfit" });
+const mono = Space_Mono({ subsets: ["latin"], weight: ["700"], variable: "--font-mono" });
 const cond = Oswald({ subsets: ["latin"], weight: ["600", "700"], variable: "--font-cond" });
 const poppins = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-body" });
 
@@ -48,7 +52,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${cinzel.variable} ${oswald.variable} ${poppins.variable} ${cond.variable}`}>
+    <html lang="en" className={`${cinzel.variable} ${oswald.variable} ${poppins.variable} ${cond.variable} ${cinzelR.variable} ${outfit.variable} ${mono.variable}`}>
       <body>{children}</body>
     </html>
   );

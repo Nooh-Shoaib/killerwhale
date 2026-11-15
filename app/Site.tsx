@@ -2,8 +2,6 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
-import Lenis from "lenis";
-import "lenis/dist/lenis.css";
 
 const CONTRACT = "0x4583cE1d1C832dE46bC89869C16F73B49eF50F82";
 const BUY_URL = "https://app.uniswap.org/swap";
@@ -162,6 +160,29 @@ function CopyBox({ label = "KILLERWHALE BUY CONTRACT ADDRESS:" }: { label?: stri
   );
 }
 
+function CopyCapsule() {
+  const [copied, setCopied] = useState(false);
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(CONTRACT); } catch {
+      const t = document.createElement("textarea"); t.value = CONTRACT; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove();
+    }
+    setCopied(true);
+    setTimeout(() => setCopied(false), 1800);
+  };
+  return (
+    <div className="r-capsule">
+      <div className="r-cinfo">
+        <span className="r-clabel">KILLERWHALE BUY CONTRACT ADDRESS:</span>
+        <span className="r-caddr">{CONTRACT}</span>
+      </div>
+      <button type="button" className={`r-copy ${copied ? "copied" : ""}`} onClick={copy}>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.3" aria-hidden><rect x="9" y="9" width="13" height="13" rx="2" ry="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+        <span>{copied ? "COPIED" : "COPY"}</span>
+      </button>
+    </div>
+  );
+}
+
 function Intro({ done }: { done: boolean }) {
   return (
     <div className={`intro ${done ? "intro-out" : ""}`} aria-hidden={done}>
@@ -180,43 +201,10 @@ export default function Site() {
   const [menu, setMenu] = useState(false);
   const [active, setActive] = useState("home");
 
-  const lenisRef = useRef<Lenis | null>(null);
-
   useEffect(() => {
     document.documentElement.classList.toggle("menu-lock", menu);
-    if (menu) lenisRef.current?.stop();
-    else if (introDone) lenisRef.current?.start();
-  }, [menu, introDone]);
+  }, [menu]);
 
-  // buttery smooth scrolling (Lenis) + smooth anchor jumps under the fixed header
-  useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const lenis = new Lenis({ lerp: 0.085, wheelMultiplier: 1, smoothWheel: true, anchors: false });
-    lenisRef.current = lenis;
-    lenis.stop(); // stay locked during the intro
-    let raf = requestAnimationFrame(function loop(t) {
-      lenis.raf(t);
-      raf = requestAnimationFrame(loop);
-    });
-    const onClick = (e: MouseEvent) => {
-      const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href^="#"]');
-      if (!a) return;
-      const id = a.getAttribute("href")!;
-      const el = id === "#" ? null : document.querySelector<HTMLElement>(id);
-      if (!el) return;
-      e.preventDefault();
-      const hdr = parseInt(getComputedStyle(document.documentElement).getPropertyValue("--hdr")) || 90;
-      lenis.start();
-      lenis.scrollTo(el, { offset: id === "#home" ? 0 : -hdr, duration: 1.4 });
-    };
-    document.addEventListener("click", onClick);
-    return () => {
-      cancelAnimationFrame(raf);
-      document.removeEventListener("click", onClick);
-      lenis.destroy();
-      lenisRef.current = null;
-    };
-  }, []);
 
   // highlight the nav item for the section in view
   useEffect(() => {
@@ -381,27 +369,27 @@ export default function Site() {
           <div className="hero-inner">
             <h1 className="sr-only">Welcome to KILLERWHALE.FUN – Home of the Whales</h1>
             <Image className="hero-title" src="/kw/title.webp" alt="Welcome to KILLERWHALE.FUN – Home of the Whales" width={1800} height={563} sizes="(max-width: 960px) 96vw, 920px" preload />
-            <div className="hero-row">
-              <div className="feats left">
-                <div className="feat"><span className="feat-ic"><Icon name="chart" size={30} /></span>DEEP{" "}LIQUIDITY</div>
-                <div className="feat"><span className="feat-ic"><Icon name="shield" size={30} /></span>TRUE{" "}BURN (1%)</div>
+            <div className="r-bar">
+              <div className="r-side">
+                <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="20" x2="18" y2="10" /><line x1="12" y1="20" x2="12" y2="4" /><line x1="6" y1="20" x2="6" y2="14" /><polyline points="4 8 10 3 16 7 22 2" /></svg></span><span className="r-lbl"><span>DEEP</span><span>LIQUIDITY</span></span></div>
+                <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><polyline points="9 12 11 14 15 10" /></svg></span><span className="r-lbl"><span>TRUE</span><span>BURN (1%)</span></span></div>
               </div>
-              <div className="cta">
-                <Ext className="btn-buy" href={BUY_URL}>
-                  <Icon name="cart" size={32} />
-                  <span><b>BUY</b><small>KILLERWHALE</small></span>
-                </Ext>
-                <Ext className="btn-dex" href={DEX_URL}>
-                  <svg width="36" height="36" viewBox="0 0 24 24" aria-hidden><path fill="#19c3ff" d="M12 2l8.66 5v10L12 22l-8.66-5V7z" opacity=".25" /><path fill="none" stroke="#19c3ff" strokeWidth="2.2" d="M7 8l10 8M17 8L7 16M12 4v16" /></svg>
-                  <span><b>DEXTOOLS</b><small>TRACK · ANALYZE · TRADE</small></span>
-                </Ext>
+              <div className="r-center">
+                <div className="r-cta">
+                  <Ext className="r-gold" href={BUY_URL}>
+                    <span className="r-lg">BUY</span>
+                  </Ext>
+                  <Ext className="r-dex" href={DEX_URL}>
+                    <span className="r-lg">CHART</span>
+                  </Ext>
+                </div>
+                <CopyCapsule />
               </div>
-              <div className="feats right">
-                <div className="feat"><span className="feat-ic"><Icon name="users" size={30} /></span>STRONG{" "}COMMUNITY</div>
-                <div className="feat"><span className="feat-ic"><Icon name="diamond" size={30} /></span>LONG-TERM{" "}WEALTH</div>
+              <div className="r-side">
+                <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg></span><span className="r-lbl"><span>STRONG</span><span>COMMUNITY</span></span></div>
+                <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3h12l4 6-10 13L2 9z" /><path d="M2 9h20M12 22 8 9l4-6 4 6z" /></svg></span><span className="r-lbl"><span>LONG-</span><span>TERM WEALTH</span></span></div>
               </div>
             </div>
-            <CopyBox />
             <div className="hero-slogan"><span className="shine">THINK BIG. RIDE THE WHALE. BUILD GENERATIONAL WEALTH.</span></div>
           </div>
           <a href="#about" className="scroll-cue" aria-label="Scroll down"><span /></a>
@@ -412,8 +400,16 @@ export default function Site() {
           <div className="ticker-track">
             {Array.from({ length: 2 }).map((_, k) => (
               <div key={k} className="ticker-set">
-                {["$KLW", "100% LIQUIDITY POOL", "1% TRUE BURN", "LP LOCKED 100 YEARS", "CONTRACT RENOUNCED", "NO PRESALE", "NO TEAM TOKENS", "HOME OF THE WHALES"].map((t) => (
-                  <span key={t}><Coin size={26} />{t}</span>
+                {[
+                  "TOTAL SUPPLY: 44,440,000,000 $KLW",
+                  "100% IN LIQUIDITY POOL",
+                  "LP LOCKED FOR 100 YEARS",
+                  "CONTRACT RENOUNCED",
+                  "1% HYPER TRUE BURN",
+                  "ZERO TEAM TOKENS • ZERO PRESALE",
+                  "THE UNDISPUTED LIQUIDITY KING",
+                ].map((t) => (
+                  <span key={t}><i className="tdot" />{t}</span>
                 ))}
               </div>
             ))}
@@ -452,18 +448,6 @@ export default function Site() {
                   This is more than just a token for the whales, it&rsquo;s a movement to bring together the top predators of
                   the industry to the <em>Bullrun ecosystem</em>.
                 </p>
-                <p>Crypto whales typically possess a substantial amount of cryptocurrency, often worth millions or even billions of dollars.</p>
-                <p>
-                  Whales naturally enjoy playing in deep waters; No surprise they also enjoy trading in deep liquidity. The
-                  <em> BULLRUN ecosystem</em> is specifically developed to accumulate the deepest liquidity for its community
-                  members.
-                </p>
-                <p>
-                  Liquidity is locked for <em>100 years</em> and the contract is <em>renounced</em>. This gives the whales a
-                  peace of mind, fully controlling the project as a community of the top 1%. Let the KillerWhales focus on
-                  their fun and exciting journey to the top, where they naturally belong.
-                </p>
-                <p className="about-welcome gold-text">Welcome to the home of the KillerWhales! Where we work hard and play even harder!</p>
               </div>
             </div>
           </div>

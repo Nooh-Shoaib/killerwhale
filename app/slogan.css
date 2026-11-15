@@ -279,3 +279,43 @@
 .hero-row .feat-ic { width: 32px !important; height: 32px !important; border-radius: 9px !important; }
 .hero-row .feat-ic svg { width: 18px !important; height: 18px !important; }
 .hero-row .feats { gap: 8px !important; }
+
+/* ===== features pushed to the sides as round gold-ring badges (desktop) ===== */
+@media (min-width: 1025px) {
+  .hero-row { width: min(1500px, 100%) !important; max-width: none !important; justify-content: space-between !important; }
+  .hero-row .feats { flex-direction: row !important; gap: clamp(14px, 1.8vw, 30px) !important; align-items: flex-start; }
+  .hero-row .feat {
+    flex-direction: column !important; align-items: center !important; text-align: center !important; gap: 8px !important;
+    padding: 0 !important; width: 104px; background: none !important; border: none !important; box-shadow: none !important;
+    font-family: var(--font-head) !important; font-weight: 700 !important; font-size: 13px !important; line-height: 1.25; letter-spacing: .06em;
+    color: #ffd34d; text-shadow: 0 2px 6px #000, 0 0 12px rgba(0,0,0,.8);
+  }
+  .hero-row .feat:hover { transform: translateY(-4px); }
+  .hero-row .feat-ic {
+    width: 66px !important; height: 66px !important; border-radius: 50% !important; color: #ffd34d !important;
+    background: radial-gradient(circle, rgba(30, 20, 0, .55), rgba(0, 0, 0, .7)) !important;
+    border: 2px solid #ffc629 !important; box-shadow: 0 0 18px rgba(255, 198, 41, .55), inset 0 0 12px rgba(255, 198, 41, .25) !important;
+  }
+  .hero-row .feat-ic svg { width: 28px !important; height: 28px !important; }
+  .hero-row .feat:hover .feat-ic { box-shadow: 0 0 28px rgba(255, 198, 41, .85), inset 0 0 14px rgba(255, 198, 41, .35) !important; }
+}
+
+/* ===== layout: [features] [BUY/DEX + contract] [features]; features sit at contract level ===== */
+.hero-center { display: flex; flex-direction: column; align-items: center; gap: 12px; min-width: 0; }
+@media (min-width: 1025px) {
+  .hero-row { display: grid !important; grid-template-columns: 1fr auto 1fr; align-items: end !important; gap: 24px !important; width: min(1560px, 100%) !important; }
+  .hero-row .feats.left { justify-self: start; }
+  .hero-row .feats.right { justify-self: end; }
+  .hero-row .feats { padding-bottom: 8px; }
+  .hero-center .ca { width: min(880px, 56vw); }
+}
+@media (max-width: 1024px) {
+  .hero-row .hero-center { grid-column: 1 / -1; order: -1; width: 100%; }
+  .hero-center .ca { width: 100%; }
+}
+
+/* features stacked vertically on each side */
+@media (min-width: 1025px) {
+  .hero-row .feats { flex-direction: column !important; gap: 14px !important; align-items: center !important; padding-bottom: 0 !important; }
+  .hero-row { align-items: center !important; }
+}
