@@ -155,3 +155,6 @@
     url(/kw/significance-bg.webp) center / cover no-repeat !important;
 }
 #movement .panel { background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015)), rgba(6, 14, 34, .84) !important; }
+
+/* mission: rotating main logo instead of static coin */
+.mission-coin.logo-vid { position: absolute; top: -65px; left: 50%; margin-left: -65px; animation: none !important; z-index: 3; }

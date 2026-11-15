@@ -522,7 +522,7 @@ export default function Site() {
           <div className="wrap">
             <SecHead title="MISSION & PURPOSE" sub="KILLERWHALE NETWORK MISSION" />
             <div className="mission-card reveal tilt">
-              <Coin size={110} className="mission-coin" />
+              <Logo size={130} className="mission-coin" />
               <p className="big-p">ONE community with a purpose, sustainable utility from day one and a mission to accumulate the deepest liquidity pool for its holders.</p>
               <p className="kicker">WE BRING AWARENESS TO THE IMPORTANCE OF LIQUIDITY AND SUSTAINABLE FUNDAMENTALS.</p>
               <p>This is our claim to fame that will forever change how the world views crypto again! Our mission is to accumulate the deepest liquidity pool for the holders.</p>
