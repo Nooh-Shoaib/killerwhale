@@ -120,3 +120,5 @@
 /* About copy: bold + brighter */
 .about-solo .about-copy p { font-weight: 600 !important; color: #e8ebf3 !important; font-size: 17px !important; }
 .about-solo .about-copy em { font-weight: 800 !important; }
+
+.panel p.p-bold { font-weight: 800 !important; color: #fff !important; }

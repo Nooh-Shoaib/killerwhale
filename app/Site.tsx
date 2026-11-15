@@ -457,16 +457,12 @@ export default function Site() {
         <section id="whales" className="block split-bg">
           <div className="wrap">
             <SecHead title="WHO ARE WHALES" sub="THE SILENT CELEBRITIES OF THE CRYPTO WORLD" />
-            <p className="lead reveal">
-              Collective actions of WHALES drives prices upward, resulting in what is commonly referred to as a bull run.
-              Whales serve as pioneers, carving the path for smaller investors to navigate.
-            </p>
             <div className="two">
               <div className="panel reveal tilt">
                 <p className="quote">The whales are the silent celebrities of the crypto world, and they are not without their own paparazzi, called &ldquo;whale-watchers,&rdquo;</p>
                 <p>Crypto <b>WHALES</b> are <b>PIVOTAL</b> driving <b>BULL-RUN</b> in the crypto market. When whales start buying a specific coin, their massive investments create a surge in demand, leading retail investors to follow suit.</p>
                 <p>This collective action drives prices upward, resulting in what is commonly referred to as a <b>BULL-RUN</b>. Whales serve as pioneers, carving the path for smaller investors to navigate.</p>
-                <p>As these crypto whales navigate the crypto seas, their actions create impact cascades, resonating far beyond their holdings.</p>
+                <p className="p-bold">As these crypto whales navigate the crypto seas, their actions create impact cascades, resonating far beyond their holdings.</p>
               </div>
               <div className="panel reveal tilt">
                 <p>To understand the importance of crypto whales, we need to have a deeper understanding of the crypto market. Even though more and more retail investors are coming in, the crypto market is still hugely impacted by the actions of the whales.</p>
