@@ -344,6 +344,17 @@ export default function Site() {
             <a key={n.id} href={`#${n.id}`} className={active === n.id ? "on" : ""}>{n.label}</a>
           ))}
         </nav>
+        <div className="hdr-right">
+          <Ext href={TG_URL} className="soc" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.6.2 1.4 1.4z" /></svg>
+          </Ext>
+          <Ext href={X_URL} className="soc" aria-label="X / Twitter">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden><path fill="currentColor" d="M17.8 2h3.4l-7.4 8.5L22.5 22h-6.8l-5.3-7-6.1 7H.9l7.9-9L.5 2h7l4.8 6.4zm-1.2 18h1.9L6.5 3.9H4.5z" /></svg>
+          </Ext>
+          <Ext href={BUY_URL} className="hdr-buy">
+            <Icon name="cart" size={16} /> BUY $KLW
+          </Ext>
+        </div>
         <button className={`mburger ${menu ? "x" : ""}`} aria-label={menu ? "Close menu" : "Open menu"} aria-expanded={menu} onClick={() => setMenu(!menu)}>
           <span /><span />
         </button>

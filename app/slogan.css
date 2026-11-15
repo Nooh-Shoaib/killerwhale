@@ -129,3 +129,29 @@
   .hero-tag { display: none !important; }
   .hero-title { width: min(92vw, calc((100svh - var(--hdr) - 350px) * 3.2)) !important; }
 }
+
+/* header right: socials + buy */
+.hdr-right { display: flex; align-items: center; gap: 10px; margin-left: auto; position: relative; z-index: 2; }
+.hdr-right .soc { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 12px; color: #e8ebf3; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); transition: color .25s, border-color .25s, transform .25s, background .25s; }
+.hdr-right .soc:hover { color: #1a1000; background: linear-gradient(135deg,#fff1a6,#ffc629 55%,#e5a200); border-color: transparent; transform: translateY(-2px); }
+.hdr-buy { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 20px; border-radius: 12px; font-family: var(--font-head); font-weight: 700; font-size: 14px; letter-spacing: .04em; color: #1a1000; background: linear-gradient(135deg,#fff1a6,#ffc629 55%,#e5a200); box-shadow: 0 8px 22px -8px rgba(255,190,30,.75); transition: transform .25s, box-shadow .25s; }
+.hdr-buy:hover { transform: translateY(-2px); box-shadow: 0 12px 28px -8px rgba(255,190,30,.9); }
+@media (max-width: 1320px) { .hdr-right .soc { display: none; } }
+@media (max-width: 1100px) { .hdr-right { margin-left: auto; } .mburger { margin-left: 10px !important; } }
+@media (max-width: 420px) { .hdr-buy { padding: 0 12px; font-size: 12px; height: 38px; } .hdr-buy svg { display: none; } }
+
+/* BUY + DEXTOOLS: identical height */
+.hero-row .cta { align-items: stretch; }
+.hero-row .btn-buy, .hero-row .btn-dex { height: clamp(52px, 6.4vh, 64px) !important; padding-top: 0 !important; padding-bottom: 0 !important; border-width: 3px !important; border-style: solid !important; box-sizing: border-box !important; display: flex !important; align-items: center !important; }
+@media (max-width: 760px) { .hero-row .btn-buy, .hero-row .btn-dex { height: 52px !important; } }
+
+/* same visual size: no extra outer ring on BUY */
+.hero-row .btn-buy { box-shadow: 0 0 18px rgba(255, 190, 30, .45), inset 0 1px 0 rgba(255,255,255,.5) !important; border-color: #fff1a0 !important; }
+.hero-row .btn-dex { box-shadow: 0 0 18px rgba(25, 195, 255, .45), inset 0 0 12px rgba(25, 195, 255, .25) !important; border-color: #19c3ff !important; }
+.hero-row .btn-buy, .hero-row .btn-dex { outline: none !important; transform: none; }
+.hero-row .btn-buy:hover, .hero-row .btn-dex:hover { transform: translateY(-3px) !important; }
+
+/* taller BUY / DEXTOOLS */
+.hero-row .btn-buy, .hero-row .btn-dex { height: clamp(64px, 8vh, 80px) !important; border-radius: 18px !important; }
+.hero-row .btn-buy b, .hero-row .btn-dex b { font-size: clamp(26px, 2.8vw, 38px) !important; }
+@media (max-width: 760px) { .hero-row .btn-buy, .hero-row .btn-dex { height: 62px !important; } }
