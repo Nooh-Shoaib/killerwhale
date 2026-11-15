@@ -3,6 +3,9 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
 
+// Sections kept in code but hidden from the site
+const SHOW_LIQUIDITY = false;
+
 const CONTRACT = "0x4583cE1d1C832dE46bC89869C16F73B49eF50F82";
 const BUY_URL = "https://app.uniswap.org/swap";
 const DEX_URL = "https://www.dextools.io/app/en/ether/pair-explorer/0x38eee8c4d07ab0250f30c1e7f9e3d8803500a380";
@@ -474,7 +477,8 @@ export default function Site() {
           </div>
         </section>
 
-        {/* LIQUIDITY */}
+        {/* LIQUIDITY — hidden for now. Set SHOW_LIQUIDITY = true (top of file) to bring it back. */}
+        {SHOW_LIQUIDITY && (
         <section id="liquidity" className="block liquidity">
           <div className="wrap">
             <p className="kicker reveal">WE BRING AWARENESS TO THE IMPORTANCE OF LIQUIDITY AND SUSTAINABLE FUNDAMENTALS.</p>
@@ -497,6 +501,7 @@ export default function Site() {
             </div>
           </div>
         </section>
+        )}
 
         {/* SIGNIFICANCE / MOVEMENT */}
         <section id="movement" className="block alt">
