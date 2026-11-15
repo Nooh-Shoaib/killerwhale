@@ -492,7 +492,7 @@ export default function Site() {
               ))}
             </div>
             <div className="king reveal">
-              <p><b>BULLRUN ECOSYSTEM</b>- Aims to be the most <b>LIQUID UTILITY TOKENS</b>.</p>
+              <p><b>BULLRUN ECOSYSTEM</b> - Aims to be the most <b>LIQUID UTILITY TOKENS</b>.</p>
               <p className="gold-text big">It is time for BULLRUN to reign supreme, as the undisputed LIQUIDITY KING.</p>
             </div>
           </div>
@@ -523,12 +523,26 @@ export default function Site() {
             <SecHead title="MISSION & PURPOSE" sub="KILLERWHALE NETWORK MISSION" />
             <div className="mission-card reveal tilt">
               <Logo size={130} className="mission-coin" />
-              <p className="big-p">ONE community with a purpose, sustainable utility from day one and a mission to accumulate the deepest liquidity pool for its holders.</p>
-              <p className="kicker">WE BRING AWARENESS TO THE IMPORTANCE OF LIQUIDITY AND SUSTAINABLE FUNDAMENTALS.</p>
-              <p>This is our claim to fame that will forever change how the world views crypto again! Our mission is to accumulate the deepest liquidity pool for the holders.</p>
-              <p><b>BULLRUN ECOSYSTEM</b>- Aims to be the most <b>LIQUID UTILITY TOKENS</b>.</p>
-              <p>It is time for BULLRUN to reign supreme, as the undisputed LIQUIDITY KING.</p>
-              <p className="gold-text big">Finally, an ecosystem that works for you, and not against you.</p>
+              <p className="m-lead">
+                <span className="m-one">ONE</span> community with a purpose, sustainable utility from day one and a mission to
+                accumulate the <span className="m-hl">deepest liquidity pool</span> for its holders.
+              </p>
+              <p className="m-pill">WE BRING AWARENESS TO THE IMPORTANCE OF LIQUIDITY AND SUSTAINABLE FUNDAMENTALS.</p>
+              <div className="m-grid">
+                <div className="m-item">
+                  <span className="m-ic"><Icon name="rocket" size={22} /></span>
+                  <p>This is our claim to fame that will forever change how the world views crypto again! Our mission is to accumulate the deepest liquidity pool for the holders.</p>
+                </div>
+                <div className="m-item">
+                  <span className="m-ic"><Icon name="drop" size={22} /></span>
+                  <p><b>BULLRUN ECOSYSTEM</b> - Aims to be the most <b>LIQUID UTILITY TOKENS</b>.</p>
+                </div>
+                <div className="m-item">
+                  <span className="m-ic"><Icon name="diamond" size={22} /></span>
+                  <p>It is time for <b>BULLRUN</b> to reign supreme, as the undisputed <b>LIQUIDITY KING</b>.</p>
+                </div>
+              </div>
+              <p className="m-close"><span>Finally, an ecosystem that works for you, and not against you.</span></p>
             </div>
           </div>
         </section>
@@ -537,19 +551,10 @@ export default function Site() {
         <section id="community" className="block alt">
           <div className="wrap">
             <SecHead title="SOCIAL NETWORK" sub="COMMUNITY" />
-            <div className="trio">
-              <div className="card reveal tilt">
-                <Icon name="users" size={34} />
-                <p><b>Roles and Participation in the Community</b> Being a part of a BULLRUN Community means more than being a silent observer. Members can take on roles like contributor, moderator, or leader. It&rsquo;s about active participation, sharing insights, asking questions, or leading a subgroup. There&rsquo;s a place for everyone, and every role adds value to the community.</p>
-              </div>
-              <div className="card reveal tilt">
-                <Icon name="shield" size={34} />
-                <p>We freely give out our personal data to large centralised institutions and social media platforms, which in turn monetise that in their best interest. We are strategically targeted by customised ads that are eager to relieve us of our hard earned income.</p>
-              </div>
-              <div className="card reveal tilt">
-                <Icon name="globe" size={34} />
-                <p>Whether you are a content creator, a community leader, a social media influencer, or a positive individual who enjoys sharing and educating on their experiences, all these in the spirit of decentralisation.</p>
-              </div>
+            <div className="social-one reveal">
+              <p><b>Roles and Participation in the Community</b> Being a part of a BULLRUN Community means more than being a silent observer. Members can take on roles like contributor, moderator, or leader. It&rsquo;s about active participation, sharing insights, asking questions, or leading a subgroup. There&rsquo;s a place for everyone, and every role adds value to the community.</p>
+              <p>We freely give out our personal data to large centralised institutions and social media platforms, which in turn monetise that in their best interest. We are strategically targeted by customised ads that are eager to relieve us of our hard earned income.</p>
+              <p>Whether you are a content creator, a community leader, a social media influencer, or a positive individual who enjoys sharing and educating on their experiences, all these in the spirit of decentralisation.</p>
             </div>
             <div className="socials reveal">
               <Ext href={TG_URL} className="btn-small">Telegram</Ext>
