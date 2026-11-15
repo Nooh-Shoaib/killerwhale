@@ -202,3 +202,98 @@
 #about .about-solo .about-copy.reveal { transform: translateY(40px) !important; }
 #about .about-solo .about-copy.reveal.in { transform: none !important; }
 @media (max-width: 700px) { #about .about-solo .about-copy { padding: 24px 18px; } }
+
+/* About: show the whole background image (section matches image ratio 16:9) */
+#about.about {
+  min-height: 56.25vw;
+  display: flex; flex-direction: column; justify-content: center;
+  background:
+    linear-gradient(180deg, rgba(4, 11, 31, .55) 0%, rgba(4, 11, 31, .12) 18%, rgba(4, 11, 31, .12) 82%, rgba(4, 11, 31, .6) 100%),
+    url(/kw/about.webp) center / 100% 100% no-repeat !important;
+}
+#about > .wrap { width: 100%; }
+@media (max-width: 700px) {
+  #about.about { background-size: cover !important; }
+}
+
+/* About: bigger, bolder text */
+#about .about-solo .about-copy { max-width: 1000px !important; padding: 44px 52px; }
+#about .about-solo .about-copy p {
+  font-family: var(--font-head), sans-serif !important;
+  font-size: clamp(20px, 2.1vw, 30px) !important;
+  font-weight: 700 !important; line-height: 1.55 !important; color: #fff !important;
+}
+#about .about-solo .about-copy em { font-weight: 800 !important; }
+@media (max-width: 700px) { #about .about-solo .about-copy { padding: 26px 20px; } }
+
+/* About: fixed height */
+#about.about {
+  min-height: 0 !important; height: 760px;
+  background-size: cover !important; background-position: center !important;
+}
+@media (max-width: 1100px) { #about.about { height: 620px; } }
+@media (max-width: 700px) { #about.about { height: auto; min-height: 520px !important; } }
+
+/* About: full image visible — height locked to image ratio (16:9) */
+#about.about {
+  height: 56.25vw !important; min-height: 0 !important; max-height: none !important;
+  padding-top: 0 !important; padding-bottom: 0 !important;
+  background-size: 100% 100% !important; background-position: center !important;
+}
+@media (max-width: 700px) {
+  #about.about { height: auto !important; min-height: 56.25vw !important; background-size: cover !important; padding: 60px 0 !important; }
+}
+
+/* About: one full screen height */
+#about.about {
+  height: 100vh !important; height: 100svh !important;
+  background-size: cover !important; background-position: center !important;
+}
+@media (max-width: 700px) {
+  #about.about { height: auto !important; min-height: 100svh !important; }
+}
+
+/* About: even bigger text */
+#about .about-solo .about-copy { max-width: 1200px !important; padding: 52px 60px; }
+#about .about-solo .about-copy p { font-size: clamp(24px, 2.9vw, 42px) !important; font-weight: 800 !important; line-height: 1.45 !important; }
+@media (max-width: 700px) { #about .about-solo .about-copy { padding: 28px 20px; } }
+
+/* About: tagline becomes a big title */
+#about .sec-head .sec-sub {
+  font-family: var(--font-display), sans-serif !important;
+  font-size: clamp(26px, 3.6vw, 56px) !important; font-weight: 800 !important;
+  letter-spacing: .02em !important; line-height: 1.15 !important; text-transform: uppercase;
+  max-width: 1200px; margin: 0 auto 28px !important; padding: 0 !important;
+  border: 0 !important; background: none !important; box-shadow: none !important; border-radius: 0 !important;
+  color: #ffd34d !important;
+  background-image: linear-gradient(180deg, #fff6c9 0%, #ffd34d 45%, #e9a50f 100%) !important;
+  -webkit-background-clip: text !important; background-clip: text !important; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 4px 14px rgba(0,0,0,.75));
+}
+
+/* ===== Journey (after About): full-screen image + text ===== */
+#journey.journey {
+  position: relative; height: 100vh; height: 100svh; overflow: clip;
+  display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 7vh;
+  background:
+    linear-gradient(180deg, rgba(4,11,31,.35) 0%, rgba(4,11,31,0) 15%, rgba(4,11,31,0) 60%, rgba(4,11,31,.75) 100%),
+    url(/kw/journey.webp) center top / cover no-repeat;
+}
+#journey > .wrap { width: 100%; display: flex; justify-content: center; }
+#journey .journey-copy {
+  max-width: 1200px; text-align: center; padding: 40px 56px; border-radius: 24px;
+  background: rgba(4, 10, 26, .62); border: 1px solid rgba(255, 211, 77, .22); box-shadow: 0 30px 70px -30px rgba(0,0,0,.8);
+}
+#journey .journey-copy p {
+  margin: 0; color: #fff; font-family: var(--font-head), sans-serif;
+  font-size: clamp(22px, 2.6vw, 38px); font-weight: 800; line-height: 1.45; text-shadow: 0 2px 8px rgba(0,0,0,.6);
+}
+#journey .journey-copy em { font-style: normal; color: #ffd34d; font-weight: 800; }
+@media (max-width: 700px) {
+  #journey.journey { height: auto; min-height: 100svh; background-position: center; }
+  #journey .journey-copy { padding: 26px 20px; }
+}
+
+/* ===== About: single full-width image banner ===== */
+#about.about-img { padding: 0 !important; background: #040b1f; line-height: 0; }
+#about.about-img img { display: block; width: 100%; height: auto; }

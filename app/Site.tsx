@@ -420,6 +420,7 @@ export default function Site() {
         </div>
 
         {/* ABOUT */}
+        {/* OLD ABOUT BANNER (kept, hidden)
         <section id="about" className="about">
           <div className="bubbles" aria-hidden>
             {Array.from({ length: 14 }).map((_, i) => (
@@ -430,31 +431,35 @@ export default function Site() {
             <SecHead sub="THE FIRST FULLY DEDICATED TOKEN FOR CRYPTO WHALES" />
             <div className="about-grid about-solo">
               <div className="about-banner reveal">
-                <Image src="/kw/about.webp" alt="KillerWhale community riding jet skis past a yacht, a breaching whale and a pile of $KLW coins" width={1400} height={788} sizes="(max-width: 1180px) 94vw, 1100px" />
+                <Image src="/kw/about.webp" alt="A whale swimming underwater surrounded by gold $KLW coins" width={1600} height={900} sizes="(max-width: 1180px) 94vw, 1100px" />
               </div>
               <div className="about-copy reveal">
                 <p>
-                  In an industry of uncertainties, <em>KillerWhale</em> stands out as the first, fully dedicated token to
-                  the whales, on the <em>Ethereum blockchain</em>. It&rsquo;s about the healthy mix of <em>working hard</em>,
-                  while <em>having fun</em>.
-                </p>
-                <p>
-                  Enjoy the journey on our way to the top, as we make history, of building the <em>largest whale
-                  community</em> in the crypto space.
-                </p>
-                <p>
-                  With <strong>100%</strong> of the token supply in the liquidity pool, and <strong>1%</strong> tax towards
-                  burning them, KLW is set to be a <em>deflationary token</em>, which retains a healthy liquidity, with every
-                  trade.
-                </p>
-                <p>
-                  This is more than just a token for the whales, it&rsquo;s a movement to bring together the top predators of
-                  the industry to the <em>Bullrun ecosystem</em>.
+                  <em>KillerWhale</em> stands out as the first, fully dedicated token to the whales, on the{" "}
+                  <em>Ethereum blockchain</em>. It&rsquo;s about the healthy mix of <em>working hard</em>, while{" "}
+                  <em>having fun</em>.
                 </p>
               </div>
             </div>
           </div>
         </section>
+        */}
+        <section id="about" className="about-img" aria-label="About KillerWhale">
+          <Image src="/kw/about-banner.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={1600} height={900} sizes="100vw" />
+        </section>
+
+        {/* JOURNEY (kept, hidden)
+        <section id="journey" className="journey" aria-label="We are the market">
+          <div className="wrap">
+            <div className="journey-copy reveal">
+              <p>
+                Enjoy the journey on our way to the top, as we make history, of building the <em>largest whale
+                community</em> in the crypto space.
+              </p>
+            </div>
+          </div>
+        </section>
+        */}
 
         {/* WHO ARE WHALES */}
         <section id="whales" className="block split-bg">
