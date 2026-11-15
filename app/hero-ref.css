@@ -183,3 +183,22 @@
 .social-one p:last-child { margin-bottom: 0; }
 .social-one b { color: #ffd34d; font-weight: 800; }
 @media (max-width: 700px) { .social-one { padding: 26px 20px; } .social-one p { font-size: 15.5px; } }
+
+/* ===== About: image becomes full-section background ===== */
+#about.about {
+  background:
+    linear-gradient(180deg, rgba(4, 11, 31, .95) 0%, rgba(4, 11, 31, .62) 22%, rgba(4, 11, 31, .62) 78%, rgba(4, 11, 31, .96) 100%),
+    url(/kw/about.webp) center / cover no-repeat !important;
+}
+#about .bubbles { display: none; }
+#about .about-banner { display: none !important; }
+#about .about-solo { grid-template-columns: 1fr !important; justify-items: center !important; }
+#about .about-solo .about-copy {
+  max-width: 860px !important; text-align: center !important; padding: 36px 40px; border-radius: 24px;
+  background: rgba(4, 10, 26, .62); border: 1px solid rgba(255, 211, 77, .22); box-shadow: 0 30px 70px -30px rgba(0,0,0,.8);
+  -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px);
+}
+#about .about-solo .about-copy p { text-align: center !important; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+#about .about-solo .about-copy.reveal { transform: translateY(40px) !important; }
+#about .about-solo .about-copy.reveal.in { transform: none !important; }
+@media (max-width: 700px) { #about .about-solo .about-copy { padding: 24px 18px; } }
