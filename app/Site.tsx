@@ -190,6 +190,23 @@ function CopyCapsule() {
   );
 }
 
+// Invisible click target over the "COPY CONTRACT" button painted in the hero image
+function HeroCopy() {
+  const [copied, setCopied] = useState(false);
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(CONTRACT); } catch {
+      const t = document.createElement("textarea"); t.value = CONTRACT; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove();
+    }
+    setCopied(true);
+    setTimeout(() => setCopied(false), 1800);
+  };
+  return (
+    <button type="button" className={`hb-btn hb-copy ${copied ? "copied" : ""}`} onClick={copy} aria-label="Copy contract address">
+      {copied ? "COPIED!" : ""}
+    </button>
+  );
+}
+
 function Intro({ done }: { done: boolean }) {
   return (
     <div className={`intro ${done ? "intro-out" : ""}`} aria-hidden={done}>
@@ -375,9 +392,11 @@ export default function Site() {
         {/* HERO */}
         {HERO_BANNER ? (
         <section id="home" className="hero-banner">
-          <Image src="/kw/hero-banner.webp" alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Think big, ride with the whales, build generational wealth." width={1600} height={900} sizes="100vw" preload />
-          <Ext className="hb-btn hb-buy" href={BUY_URL}>BUY $KLW</Ext>
-          <Ext className="hb-btn hb-chart" href={DEX_URL}>CHART</Ext>
+          <Image src="/kw/hero-banner.webp" alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Think big, ride with the whales, build generational wealth." width={1600} height={600} sizes="100vw" preload />
+          <Ext className="hb-btn hb-b1" href={BUY_URL}>BUY $KLW</Ext>
+          <Ext className="hb-btn hb-b2" href={DEX_URL}>CHART</Ext>
+          <Ext className="hb-btn hb-b3" href={TG_URL}>TELEGRAM</Ext>
+          <HeroCopy />
         </section>
         ) : (
         <section id="home" className={`hero ${introDone ? "go" : ""}`}>
@@ -463,7 +482,7 @@ export default function Site() {
         </section>
         */}
         <section id="about" className="about-img" aria-label="About KillerWhale">
-          <Image src="/kw/about-banner.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={1600} height={900} sizes="100vw" />
+          <Image src="/kw/about-banner.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={1600} height={600} sizes="100vw" />
         </section>
 
         {/* JOURNEY (kept, hidden)

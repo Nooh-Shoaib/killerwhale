@@ -295,7 +295,7 @@
 }
 
 /* ===== About: single full-width image banner ===== */
-#about.about-img { padding: 0 !important; background: #040b1f; line-height: 0; }
+#about.about-img { scroll-margin-top: var(--hdr); padding: 0 !important; background: #040b1f; line-height: 0; }
 #about.about-img img { display: block; width: 100%; height: auto; }
 
 /* ===== Hero banner (team test; toggle HERO_BANNER in Site.tsx) ===== */
@@ -308,9 +308,13 @@
   font-size: clamp(11px, 1.6vw, 28px); color: #ffd34d; text-decoration: none; border-radius: 999px;
   text-shadow: 0 2px 6px rgba(0,0,0,.8); transition: color .2s, background .2s;
 }
-.hb-buy { left: 11%; width: 32.5%; }
-.hb-chart { left: 45.5%; width: 32.5%; }
-.hb-btn:hover { color: #fff; background: rgba(255, 211, 77, .14); }
+.hb-btn { top: 80.5%; height: 14.5%; border: 0; cursor: pointer; font-size: clamp(10px, 1.9vw, 32px); color: #fff; }
+.hb-b1 { left: 18.3%; width: 17.8%; }
+.hb-b2 { left: 37.7%; width: 17.6%; }
+.hb-b3 { left: 56.7%; width: 16.8%; }
+.hb-copy { left: 74.9%; width: 14.2%; background: transparent; }
+.hb-copy.copied { background: rgba(0, 0, 0, .8); color: #ffd34d; }
+.hb-btn:hover { color: #fff; background: rgba(255, 255, 255, .12); }
 
 /* Header banner image in place of logo (team test; toggle HEADER_BANNER) */
 .brand .brand-banner {
