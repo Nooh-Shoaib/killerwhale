@@ -442,3 +442,7 @@
 /* two-line BUY / KILLERWHALE label */
 .hb-buy-txt { display: flex; flex-direction: column; align-items: center; line-height: 1.05; }
 .hb-buy-txt small { font-size: .62em; letter-spacing: .3em; margin-right: -.3em; }
+
+/* TRIAL: one-line "BUY KILLERWHALE" – delete this block to go back to two lines */
+.hb-buy-txt { flex-direction: row; gap: .35em; }
+.hb-buy-txt small { font-size: 1em; letter-spacing: inherit; margin-right: 0; }
