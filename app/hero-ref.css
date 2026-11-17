@@ -392,3 +392,8 @@
 
 /* Hero background = team banner image (delete this block to revert to hero-bg.webp / mobile-hero.webp) */
 .hero .hero-bg { background-image: url(/kw/hero-banner.webp) !important; background-position: center !important; background-size: cover !important; }
+
+/* black ticker bar, gold text */
+.ticker { background: #000; border-top: 2px solid #ffd34d; border-bottom: 2px solid #ffd34d; box-shadow: 0 10px 40px rgba(0, 0, 0, .5); }
+.ticker-set span { color: #ffd34d; }
+.ticker-set .tdot { background: #ffd34d; box-shadow: 0 0 0 2px rgba(255, 211, 77, .25); }
