@@ -508,6 +508,15 @@ export default function Site() {
         </section>
         <section className="journey-banner" role="img" aria-label="We don't follow the market – we are the market. KLW whales riding jet skis." />
 
+        {/* IMPACT LINE */}
+        <section className="impact-sec">
+          <h2 className="journey-text">
+            <span className="jw">AS THESE CRYPTO WHALES NAVIGATE THE </span><span className="jy">CRYPTO SEAS</span>
+            <span className="jw">, THEIR ACTIONS CREATE </span><span className="jy">IMPACT CASCADES</span>
+            <span className="jw">, RESONATING FAR BEYOND THEIR HOLDINGS.</span>
+          </h2>
+        </section>
+
         {/* ABOUT */}
         {/* OLD ABOUT BANNER (kept, hidden)
         <section id="about" className="about">

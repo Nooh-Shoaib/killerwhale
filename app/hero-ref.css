@@ -406,8 +406,10 @@
 
 /* Journey section (after hero) – banner as background, text on top */
 .journey-sec {
-  padding: clamp(32px, 5vw, 72px) 16px;
-  background: radial-gradient(ellipse at 50% 0%, rgba(255, 200, 0, .14), transparent 60%), #020a1c;
+  padding: clamp(60px, 9vw, 140px) 16px;
+  background:
+    linear-gradient(180deg, rgba(2, 10, 28, .55), rgba(2, 10, 28, .35) 50%, rgba(2, 10, 28, .6)),
+    url("/kw/journey-text-bg.webp") center / cover no-repeat, #020a1c;
   text-align: center;
 }
 .journey-banner {
@@ -416,12 +418,21 @@
 }
 .journey-text {
   position: relative; max-width: 1100px; margin: 0 auto;
-  font-family: var(--font-outfit), sans-serif; font-weight: 900; text-transform: uppercase;
-  font-size: clamp(18px, 3.2vw, 46px); line-height: 1.25; letter-spacing: .03em;
+  font-family: var(--font-cond), sans-serif; font-weight: 700; font-style: italic; text-transform: uppercase;
+  font-size: clamp(22px, 3.6vw, 54px); line-height: 1.2; letter-spacing: .01em;
 }
 .journey-text .jw { color: #fff; text-shadow: 0 2px 6px #000, 0 0 18px rgba(0, 0, 0, .8); }
 .journey-text .jy {
   background: linear-gradient(180deg, #fff6b8 0%, #ffd700 45%, #f5a800 100%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
+  padding: 0 .14em 0 .04em; margin: 0 -.14em 0 -.04em; /* keep italic edge letters from clipping */
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; /* apply on every wrapped line */
   filter: drop-shadow(0 2px 4px #000) drop-shadow(0 0 12px rgba(255, 196, 0, .45));
+}
+
+/* Impact line – between the jet-ski banner and the About banner */
+.impact-sec {
+  padding: clamp(40px, 6vw, 90px) 16px; text-align: center;
+  background: radial-gradient(ellipse at 50% 50%, rgba(255, 196, 0, .12), transparent 65%), #020a1c;
+  border-top: 2px solid rgba(255, 215, 0, .55); border-bottom: 2px solid rgba(255, 215, 0, .55);
 }
