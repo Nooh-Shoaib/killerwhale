@@ -432,7 +432,9 @@
 
 /* Impact line – between the jet-ski banner and the About banner */
 .impact-sec {
-  padding: clamp(40px, 6vw, 90px) 16px; text-align: center;
-  background: radial-gradient(ellipse at 50% 50%, rgba(255, 196, 0, .12), transparent 65%), #020a1c;
+  padding: clamp(70px, 10vw, 160px) 16px; text-align: center;
+  background:
+    linear-gradient(180deg, rgba(2, 10, 28, .5), rgba(2, 10, 28, .3) 50%, rgba(2, 10, 28, .55)),
+    url("/kw/impact-bg.webp") center / cover no-repeat, #020a1c;
   border-top: 2px solid rgba(255, 215, 0, .55); border-bottom: 2px solid rgba(255, 215, 0, .55);
 }
