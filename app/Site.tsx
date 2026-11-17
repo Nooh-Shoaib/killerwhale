@@ -595,25 +595,6 @@ export default function Site() {
         </section>
         )}
 
-        {/* SIGNIFICANCE / MOVEMENT */}
-        <section id="movement" className="block alt">
-          <div className="wrap">
-            <SecHead title="THE SIGNIFICANCE OF WHALES" sub="THE WHALES MOVEMENT" />
-            <div className="two">
-              <div className="panel reveal tilt">
-                <h3><Icon name="chart" size={22} /> THE WHALES MOVEMENT</h3>
-                <p>The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
-                <p>Through their strategic trading tactics, crypto whales influence price stability, fostering an environment conducive to trading and investment.</p>
-              </div>
-              <div className="panel reveal tilt">
-                <p>The world of cryptocurrencies has captivated millions with its promises of decentralization, financial sovereignty, and boundless possibilities. As we venture into this exciting realm, we encounter challenges and triumphs that shape our understanding and approach.</p>
-                <p>In the vast world of the cryptocurrency market, crypto whales emerge as the guardians and trailblazers, reminiscent of the iconic blue whales. As these crypto whales navigate the crypto seas, their actions create impact cascades, resonating far beyond their holdings.</p>
-                <p>Much like the legacy of blue whales shaping the oceans, crypto whales leave an enduring mark on digital currencies&apos; dynamic and evolving landscape.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
         {/* MISSION */}
         <section id="mission" className="block mission">
           <div className="wrap">
@@ -690,6 +671,11 @@ export default function Site() {
               <Ext href="https://youtube.com/@BullRunLifeWomen?si=7G-dYjToXF4cdCIG" className="btn-small">YouTube · BullRun Life Women</Ext>
             </div>
           </div>
+        </section>
+
+        {/* HOW TO BUY BANNER */}
+        <section className="about-img" aria-label="How to buy KillerWhale">
+          <Image src="/kw/how-to-buy-banner.webp" alt="How to buy KillerWhale: 1) download MetaMask, 2) fund your wallet with ETH, 3) connect to Uniswap and paste the token address, 4) swap ETH for KillerWhale with 2% slippage" width={1600} height={600} sizes="100vw" />
         </section>
 
         {/* HOW TO BUY */}
