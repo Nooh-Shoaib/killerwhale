@@ -403,6 +403,13 @@
 .ticker { background: #000; border-top: 2px solid #ffd34d; border-bottom: 2px solid #ffd34d; box-shadow: 0 10px 40px rgba(0, 0, 0, .5); }
 .ticker-set span { color: #ffd34d; }
 .ticker-set .tdot { background: #ffd34d; box-shadow: 0 0 0 2px rgba(255, 211, 77, .25); }
+/* multi-color ticker: yellow, green, red, white */
+.ticker-set span:nth-child(4n+2) { color: #3dff8a; }
+.ticker-set span:nth-child(4n+2) .tdot { background: #3dff8a; box-shadow: 0 0 0 2px rgba(61, 255, 138, .25); }
+.ticker-set span:nth-child(4n+3) { color: #ff4d4d; }
+.ticker-set span:nth-child(4n+3) .tdot { background: #ff4d4d; box-shadow: 0 0 0 2px rgba(255, 77, 77, .25); }
+.ticker-set span:nth-child(4n+4) { color: #ffffff; }
+.ticker-set span:nth-child(4n+4) .tdot { background: #ffffff; box-shadow: 0 0 0 2px rgba(255, 255, 255, .25); }
 
 /* Journey section (after hero) – banner as background, text on top */
 .journey-sec {

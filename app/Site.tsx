@@ -488,7 +488,6 @@ export default function Site() {
                   "CONTRACT RENOUNCED",
                   "1% HYPER TRUE BURN",
                   "ZERO TEAM TOKENS • ZERO PRESALE",
-                  "THE UNDISPUTED LIQUIDITY KING",
                 ].map((t) => (
                   <span key={t}><i className="tdot" />{t}</span>
                 ))}
@@ -595,36 +594,6 @@ export default function Site() {
         </section>
         )}
 
-        {/* MISSION */}
-        <section id="mission" className="block mission">
-          <div className="wrap">
-            <SecHead title="MISSION & PURPOSE" sub="KILLERWHALE NETWORK MISSION" />
-            <div className="mission-card reveal tilt">
-              <Logo size={130} className="mission-coin" />
-              <p className="m-lead">
-                <span className="m-one">ONE</span> community with a purpose, sustainable utility from day one and a mission to
-                accumulate the <span className="m-hl">deepest liquidity pool</span> for its holders.
-              </p>
-              <p className="m-pill">WE BRING AWARENESS TO THE IMPORTANCE OF LIQUIDITY AND SUSTAINABLE FUNDAMENTALS.</p>
-              <div className="m-grid">
-                <div className="m-item">
-                  <span className="m-ic"><Icon name="rocket" size={22} /></span>
-                  <p>This is our claim to fame that will forever change how the world views crypto again! Our mission is to accumulate the deepest liquidity pool for the holders.</p>
-                </div>
-                <div className="m-item">
-                  <span className="m-ic"><Icon name="drop" size={22} /></span>
-                  <p><b>BULLRUN ECOSYSTEM</b> - Aims to be the most <b>LIQUID UTILITY TOKENS</b>.</p>
-                </div>
-                <div className="m-item">
-                  <span className="m-ic"><Icon name="diamond" size={22} /></span>
-                  <p>It is time for <b>BULLRUN</b> to reign supreme, as the undisputed <b>LIQUIDITY KING</b>.</p>
-                </div>
-              </div>
-              <p className="m-close"><span>Finally, an ecosystem that works for you, and not against you.</span></p>
-            </div>
-          </div>
-        </section>
-
         {/* COMMUNITY / SOCIAL NETWORK */}
         <section id="community" className="block alt">
           <div className="wrap">
@@ -640,6 +609,11 @@ export default function Site() {
               <Ext href={DEX_URL} className="btn-small">DEX TOOLS</Ext>
             </div>
           </div>
+        </section>
+
+        {/* SOCIAL NETWORK BANNER */}
+        <section className="about-img" aria-label="KillerWhale social network">
+          <Image src="/kw/social-network-banner.jpg" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador" width={1600} height={900} sizes="100vw" />
         </section>
 
         {/* ECOSYSTEM */}
@@ -673,11 +647,6 @@ export default function Site() {
           </div>
         </section>
 
-        {/* HOW TO BUY BANNER */}
-        <section className="about-img" aria-label="How to buy KillerWhale">
-          <Image src="/kw/how-to-buy-banner.webp" alt="How to buy KillerWhale: 1) download MetaMask, 2) fund your wallet with ETH, 3) connect to Uniswap and paste the token address, 4) swap ETH for KillerWhale with 2% slippage" width={1600} height={600} sizes="100vw" />
-        </section>
-
         {/* HOW TO BUY */}
         <section id="how-to-buy" className="block alt">
           <div className="wrap">
@@ -701,6 +670,11 @@ export default function Site() {
               <Ext className="btn-buy small" href={BUY_URL}><Icon name="cart" size={28} /><span><b>BUY KILLERWHALE</b></span></Ext>
             </div>
           </div>
+        </section>
+
+        {/* HOW TO BUY BANNER */}
+        <section className="about-img" aria-label="How to buy KillerWhale">
+          <Image src="/kw/how-to-buy-banner-2.jpg" alt="How to buy KillerWhale: 1) download MetaMask, 2) fund your wallet with ETH, 3) connect to Uniswap and paste the token address, 4) swap ETH for KillerWhale with 2% slippage" width={1600} height={600} sizes="100vw" />
         </section>
 
         {/* BURN */}
@@ -775,6 +749,11 @@ export default function Site() {
               </div>
             </div>
           </div>
+        </section>
+
+        {/* TOKENOMICS BANNER */}
+        <section className="about-img" aria-label="KillerWhale tokenomics">
+          <Image src="/kw/tokenomics-banner.jpg" alt="KillerWhale tokenomics: total supply 44,440,000,000; no team tokens, no presale, no whitelist; 100% of tokens in the liquidity pool; LP locked for 100 years; 1% true burn; contract renounced" width={1600} height={900} sizes="100vw" />
         </section>
 
         {/* SECURITY */}
