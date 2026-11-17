@@ -424,10 +424,10 @@ export default function Site() {
         {HERO_BANNER ? (
         <section id="home" className="hero-banner">
           <Image
-            src="/kw/hero-banner-v2.webp"
+            src="/kw/hero-banner-v3.webp"
             alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Think big, ride with the whales, build generational wealth."
-            width={1600}
-            height={900}
+            width={1672}
+            height={941}
             sizes="100vw"
             priority
           />
@@ -496,6 +496,16 @@ export default function Site() {
             ))}
           </div>
         </div>
+
+        {/* JOURNEY */}
+        <section className="journey-sec" role="img" aria-label="We don't follow the market – we are the market. KLW whales riding jet skis.">
+          <h2 className="journey-text">
+            <span className="jw">ENJOY THE JOURNEY ON OUR WAY TO </span><span className="jy">THE TOP</span>
+            <span className="jw">, AS WE MAKE HISTORY OF BUILDING THE </span>
+            <span className="jy">LARGEST WHALE COMMUNITY</span>
+            <span className="jw"> IN THE CRYPTO SPACE.</span>
+          </h2>
+        </section>
 
         {/* ABOUT */}
         {/* OLD ABOUT BANNER (kept, hidden)
