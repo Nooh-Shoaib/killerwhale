@@ -499,7 +499,7 @@ export default function Site() {
 
         {/* JOURNEY */}
         <section className="journey-sec">
-          <h2 className="journey-text">
+          <h2 className="journey-text reveal tilt glow-box">
             <span className="jw">ENJOY THE JOURNEY ON OUR WAY TO </span><span className="jy">THE TOP</span>
             <span className="jw">, AS WE MAKE HISTORY OF BUILDING THE </span>
             <span className="jy">LARGEST WHALE COMMUNITY</span>
@@ -510,7 +510,7 @@ export default function Site() {
 
         {/* IMPACT LINE */}
         <section className="impact-sec">
-          <h2 className="journey-text">
+          <h2 className="journey-text reveal tilt glow-box">
             <span className="jw">AS THESE CRYPTO WHALES NAVIGATE THE </span><span className="jy">CRYPTO SEAS</span>
             <span className="jw">, THEIR ACTIONS CREATE </span><span className="jy">IMPACT CASCADES</span>
             <span className="jw">, RESONATING FAR BEYOND THEIR HOLDINGS.</span>
