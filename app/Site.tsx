@@ -476,6 +476,17 @@ export default function Site() {
         </section>
         )}
 
+        {/* JOURNEY */}
+        <section className="journey-sec">
+          <h2 className="journey-text">
+            <span className="jw">ENJOY THE JOURNEY ON OUR WAY TO </span><span className="jy">THE TOP</span>
+            <span className="jw">, AS WE MAKE HISTORY OF BUILDING THE </span>
+            <span className="jy">LARGEST WHALE COMMUNITY</span>
+            <span className="jw"> IN THE CRYPTO SPACE.</span>
+          </h2>
+        </section>
+        <section className="journey-banner" role="img" aria-label="We don't follow the market – we are the market. KLW whales riding jet skis." />
+
         {/* TICKER */}
         <div className="ticker" aria-hidden>
           <div className="ticker-track">
@@ -496,16 +507,6 @@ export default function Site() {
             ))}
           </div>
         </div>
-
-        {/* JOURNEY */}
-        <section className="journey-sec" role="img" aria-label="We don't follow the market – we are the market. KLW whales riding jet skis.">
-          <h2 className="journey-text">
-            <span className="jw">ENJOY THE JOURNEY ON OUR WAY TO </span><span className="jy">THE TOP</span>
-            <span className="jw">, AS WE MAKE HISTORY OF BUILDING THE </span>
-            <span className="jy">LARGEST WHALE COMMUNITY</span>
-            <span className="jw"> IN THE CRYPTO SPACE.</span>
-          </h2>
-        </section>
 
         {/* ABOUT */}
         {/* OLD ABOUT BANNER (kept, hidden)

@@ -406,18 +406,14 @@
 
 /* Journey section (after hero) – banner as background, text on top */
 .journey-sec {
-  position: relative; display: flex; align-items: flex-end; justify-content: center;
-  width: 100%; aspect-ratio: 16 / 9; padding: 0 16px clamp(14px, 3vw, 48px);
+  padding: clamp(32px, 5vw, 72px) 16px;
+  background: radial-gradient(ellipse at 50% 0%, rgba(255, 200, 0, .14), transparent 60%), #020a1c;
+  text-align: center;
+}
+.journey-banner {
+  display: block; width: 100%; aspect-ratio: 16 / 9;
   background: url("/kw/journey-banner.webp") center / cover no-repeat, #020a1c;
-  text-align: center; overflow: hidden; isolation: isolate;
 }
-/* dark fade over the bottom (jet skis / coins) so the text reads clearly */
-.journey-sec::before {
-  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 55%; z-index: -1;
-  background: linear-gradient(180deg, rgba(2, 10, 28, 0) 0%, rgba(2, 10, 28, .7) 40%, rgba(2, 10, 28, .9) 100%);
-  pointer-events: none;
-}
-@media (max-width: 700px) { .journey-sec { aspect-ratio: auto; min-height: 120vw; } }
 .journey-text {
   position: relative; max-width: 1100px; margin: 0 auto;
   font-family: var(--font-outfit), sans-serif; font-weight: 900; text-transform: uppercase;
