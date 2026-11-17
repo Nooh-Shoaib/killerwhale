@@ -190,20 +190,51 @@ function CopyCapsule() {
   );
 }
 
-// Invisible click target over the "COPY CONTRACT" button painted in the hero image
-function HeroCopy() {
+// Interactive contract address capsule positioned inside the hero image
+function HeroCapsule() {
   const [copied, setCopied] = useState(false);
   const copy = async () => {
-    try { await navigator.clipboard.writeText(CONTRACT); } catch {
-      const t = document.createElement("textarea"); t.value = CONTRACT; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove();
+    try {
+      await navigator.clipboard.writeText(CONTRACT);
+    } catch {
+      const t = document.createElement("textarea");
+      t.value = CONTRACT;
+      document.body.appendChild(t);
+      t.select();
+      document.execCommand("copy");
+      t.remove();
     }
     setCopied(true);
     setTimeout(() => setCopied(false), 1800);
   };
   return (
-    <button type="button" className={`hb-btn hb-copy ${copied ? "copied" : ""}`} onClick={copy} aria-label="Copy contract address">
-      {copied ? "COPIED!" : ""}
-    </button>
+    <div
+      className={`hb-capsule ${copied ? "copied" : ""}`}
+      onClick={copy}
+      role="button"
+      tabIndex={0}
+      onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && copy()}
+      aria-label="Copy contract address"
+    >
+      <div className="hb-cinfo">
+        <span className="hb-clabel">KILLERWHALE BUY CONTRACT ADDRESS:</span>
+        <span className="hb-caddr hb-caddr-full">{CONTRACT}</span>
+        <span className="hb-caddr hb-caddr-short">{CONTRACT.slice(0, 6)}...{CONTRACT.slice(-4)}</span>
+      </div>
+      <button type="button" className={`hb-ccopy ${copied ? "copied" : ""}`} aria-label="Copy contract address" tabIndex={-1}>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.3" aria-hidden>
+          {copied ? (
+            <polyline points="20 6 9 17 4 12" />
+          ) : (
+            <>
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+            </>
+          )}
+        </svg>
+        <span>{copied ? "COPIED" : "COPY"}</span>
+      </button>
+    </div>
   );
 }
 
@@ -392,11 +423,21 @@ export default function Site() {
         {/* HERO */}
         {HERO_BANNER ? (
         <section id="home" className="hero-banner">
-          <Image src="/kw/hero-banner.webp" alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Think big, ride with the whales, build generational wealth." width={1600} height={600} sizes="100vw" preload />
-          <Ext className="hb-btn hb-b1" href={BUY_URL}>BUY $KLW</Ext>
-          <Ext className="hb-btn hb-b2" href={DEX_URL}>CHART</Ext>
-          <Ext className="hb-btn hb-b3" href={TG_URL}>TELEGRAM</Ext>
-          <HeroCopy />
+          <Image
+            src="/kw/hero-banner-v2.webp"
+            alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Think big, ride with the whales, build generational wealth."
+            width={1600}
+            height={900}
+            sizes="100vw"
+            priority
+          />
+          <Ext className="hb-btn hb-buy" href={BUY_URL}>
+            <span>BUY $KLW</span>
+          </Ext>
+          <Ext className="hb-btn hb-chart" href={DEX_URL}>
+            <span>CHART</span>
+          </Ext>
+          <HeroCapsule />
         </section>
         ) : (
         <section id="home" className={`hero ${introDone ? "go" : ""}`}>

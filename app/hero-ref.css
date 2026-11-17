@@ -300,21 +300,88 @@
 
 /* ===== Hero banner (team test; toggle HERO_BANNER in Site.tsx) ===== */
 .hero-banner { position: relative; margin-top: var(--hdr); line-height: 0; background: #040b1f; }
-.hero-banner img { display: block; width: 100%; height: auto; }
-/* buttons sit on the two empty gold bars at the bottom of the image */
+.hero-banner { aspect-ratio: 16 / 9; overflow: hidden; }
+.hero-banner img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* Interactive overlay buttons on the painted hero image */
 .hb-btn {
-  position: absolute; top: 92.4%; height: 5.4%; display: flex; align-items: center; justify-content: center;
-  font-family: var(--font-display), sans-serif; font-weight: 800; letter-spacing: .08em; line-height: 1;
-  font-size: clamp(11px, 1.6vw, 28px); color: #ffd34d; text-decoration: none; border-radius: 999px;
-  text-shadow: 0 2px 6px rgba(0,0,0,.8); transition: color .2s, background .2s;
+  position: absolute; display: flex; align-items: center; justify-content: center;
+  text-decoration: none; border-radius: 9999px; line-height: 1; cursor: pointer;
+  transition: transform .2s ease, filter .2s ease, box-shadow .2s ease;
+  user-select: none; z-index: 2;
 }
-.hb-btn { top: 80.5%; height: 14.5%; border: 0; cursor: pointer; font-size: clamp(10px, 1.9vw, 32px); color: #fff; }
-.hb-b1 { left: 18.3%; width: 17.8%; }
-.hb-b2 { left: 37.7%; width: 17.6%; }
-.hb-b3 { left: 56.7%; width: 16.8%; }
-.hb-copy { left: 74.9%; width: 14.2%; background: transparent; }
-.hb-copy.copied { background: rgba(0, 0, 0, .8); color: #ffd34d; }
-.hb-btn:hover { color: #fff; background: rgba(255, 255, 255, .12); }
+
+/* BUY button over gold pill */
+.hb-buy {
+  top: 71.9%; left: 28.75%; width: 20.6%; height: 9.3%;
+  font-family: var(--font-cinzel), serif; font-weight: 900; letter-spacing: .08em;
+  font-size: clamp(10px, 1.7vw, 28px); color: #060400;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, .5);
+}
+.hb-buy:hover {
+  transform: translateY(-2px) scale(1.02);
+  filter: brightness(1.15);
+  box-shadow: 0 0 25px rgba(255, 215, 0, .7);
+}
+
+/* CHART button over blue pill */
+.hb-chart {
+  top: 72.1%; left: 50.9%; width: 20.4%; height: 8.9%;
+  font-family: var(--font-outfit), sans-serif; font-weight: 900; letter-spacing: .08em;
+  font-size: clamp(10px, 1.7vw, 28px); color: #ffffff;
+  text-shadow: 0 0 12px #00e5ff, 0 2px 4px rgba(0, 0, 0, .9);
+}
+.hb-chart:hover {
+  transform: translateY(-2px) scale(1.02);
+  filter: brightness(1.2);
+  box-shadow: 0 0 25px rgba(0, 229, 255, .7);
+}
+
+/* Contract address capsule over the painted dark container */
+.hb-capsule {
+  position: absolute; top: 82.8%; left: 23.4%; width: 53.3%; height: 9.2%;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 1.4% 0 2.4%; box-sizing: border-box; border-radius: 9999px;
+  cursor: pointer; user-select: none; z-index: 2;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.hb-capsule:hover {
+  box-shadow: 0 0 22px rgba(255, 215, 0, .45);
+}
+.hb-cinfo {
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: center;
+  min-width: 0; line-height: 1.25;
+}
+.hb-clabel {
+  font-family: var(--font-cinzel), serif; font-size: clamp(7px, 0.95vw, 16px);
+  font-weight: 800; color: #ffd700; letter-spacing: .08em; text-transform: uppercase;
+}
+.hb-caddr {
+  font-family: var(--font-mono), monospace; font-size: clamp(9px, 1.45vw, 24px);
+  font-weight: 700; color: #ffffff; text-shadow: 0 0 8px rgba(255, 255, 255, .3);
+}
+.hb-caddr-short { display: none; }
+.hb-ccopy {
+  background: linear-gradient(180deg, #fff3a1 0%, #ffc700 50%, #e09b00 100%);
+  color: #000; font-family: var(--font-cinzel), serif;
+  font-size: clamp(9px, 1.05vw, 18px); font-weight: 900; letter-spacing: .06em;
+  border: 1.5px solid #fff5b8; border-radius: 9999px; padding: clamp(3px, 0.55vw, 10px) clamp(10px, 1.2vw, 22px);
+  display: inline-flex; align-items: center; gap: clamp(3px, 0.35vw, 6px);
+  cursor: pointer; box-shadow: 0 3px 12px rgba(255, 190, 0, .6);
+  white-space: nowrap; flex-shrink: 0; transition: all .2s ease; line-height: 1;
+}
+.hb-ccopy svg { width: clamp(11px, 1.2vw, 20px); height: clamp(11px, 1.2vw, 20px); }
+.hb-capsule:hover .hb-ccopy { transform: scale(1.05); box-shadow: 0 4px 16px rgba(255, 215, 0, .9); }
+.hb-capsule.copied .hb-ccopy, .hb-ccopy.copied {
+  background: #00e5a3; border-color: #00e5a3; color: #030814;
+}
+
+@media (max-width: 680px) {
+  .hb-clabel { display: none; }
+  .hb-caddr-full { display: none; }
+  .hb-caddr-short { display: inline; }
+  .hb-capsule { padding: 0 2% 0 3%; }
+}
 
 /* Header banner image in place of logo (team test; toggle HEADER_BANNER) */
 .brand .brand-banner {
