@@ -443,6 +443,20 @@
 .hb-buy-txt { display: flex; flex-direction: column; align-items: center; line-height: 1.05; }
 .hb-buy-txt small { font-size: .62em; letter-spacing: .3em; margin-right: -.3em; }
 
-/* TRIAL: one-line "BUY KILLERWHALE" – delete this block to go back to two lines */
+/* one-line "BUY KILLERWHALE" (delete this block for the two-line version) */
 .hb-buy-txt { flex-direction: row; gap: .35em; }
 .hb-buy-txt small { font-size: 1em; letter-spacing: inherit; margin-right: 0; }
+
+/* boxed text panel for the journey + impact lines */
+.impact-sec .journey-text, .journey-sec .journey-text {
+  display: inline-block; max-width: 1000px;
+  padding: clamp(16px, 2.4vw, 32px) clamp(18px, 3.5vw, 52px);
+  background: linear-gradient(180deg, rgba(4, 10, 26, .78), rgba(2, 6, 18, .88));
+  border: 2px solid #f5c542; border-radius: 18px;
+  box-shadow: 0 0 0 4px rgba(255, 215, 0, .12), 0 0 30px rgba(255, 196, 0, .35), inset 0 0 24px rgba(255, 196, 0, .12);
+  backdrop-filter: blur(3px);
+}
+
+/* Who are the whales – single centered panel */
+.whales-solo { max-width: 900px; margin: 0 auto; text-align: center; }
+.whales-solo .quote { font-size: clamp(17px, 1.7vw, 24px); line-height: 1.6; border-left: 0; padding-left: 0; margin: 0; }

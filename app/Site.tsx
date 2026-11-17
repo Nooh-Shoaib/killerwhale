@@ -543,7 +543,7 @@ export default function Site() {
         </section>
         */}
         <section id="about" className="about-img" aria-label="About KillerWhale">
-          <Image src="/kw/about-banner.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={1600} height={600} sizes="100vw" />
+          <Image src="/kw/about-banner-v2.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={2048} height={768} sizes="100vw" />
         </section>
 
         {/* JOURNEY (kept, hidden)
@@ -562,20 +562,9 @@ export default function Site() {
         {/* WHO ARE WHALES */}
         <section id="whales" className="block split-bg">
           <div className="wrap">
-            <SecHead title="WHO ARE WHALES" sub="THE SILENT CELEBRITIES OF THE CRYPTO WORLD" />
-            <div className="two">
-              <div className="panel reveal tilt">
-                <p className="quote">The whales are the silent celebrities of the crypto world, and they are not without their own paparazzi, called &ldquo;whale-watchers,&rdquo;</p>
-                <p>Crypto <b>WHALES</b> are <b>PIVOTAL</b> driving <b>BULL-RUN</b> in the crypto market. When whales start buying a specific coin, their massive investments create a surge in demand, leading retail investors to follow suit.</p>
-                <p>This collective action drives prices upward, resulting in what is commonly referred to as a <b>BULL-RUN</b>. Whales serve as pioneers, carving the path for smaller investors to navigate.</p>
-                <p className="p-bold">As these crypto whales navigate the crypto seas, their actions create impact cascades, resonating far beyond their holdings.</p>
-              </div>
-              <div className="panel reveal tilt">
-                <p>To understand the importance of crypto whales, we need to have a deeper understanding of the crypto market. Even though more and more retail investors are coming in, the crypto market is still hugely impacted by the actions of the whales.</p>
-                <p>It is important to monitor the market moves of crypto whales as their actions can cause increased liquidity in the market or, suddenly, a reduction in the trade volumes.</p>
-                <p>They are significant because following whales&rsquo; profitable moves can also prove to be great for other investors. They can orchestrate a bull run at their convenience.</p>
-                <p className="quote">When whales start buying a specific coin, their massive investments create a surge in demand.</p>
-              </div>
+            <SecHead title="WHO ARE THE WHALES" sub="WHALES MOVEMENT" />
+            <div className="panel reveal tilt whales-solo">
+              <p className="quote">The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
             </div>
           </div>
         </section>
