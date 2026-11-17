@@ -438,3 +438,7 @@
     url("/kw/impact-bg2.webp") center / cover no-repeat, #020a1c;
   border-top: 2px solid rgba(255, 215, 0, .55); border-bottom: 2px solid rgba(255, 215, 0, .55);
 }
+
+/* two-line BUY / KILLERWHALE label */
+.hb-buy-txt { display: flex; flex-direction: column; align-items: center; line-height: 1.05; }
+.hb-buy-txt small { font-size: .62em; letter-spacing: .3em; margin-right: -.3em; }

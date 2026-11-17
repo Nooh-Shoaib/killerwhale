@@ -432,7 +432,7 @@ export default function Site() {
             priority
           />
           <Ext className="hb-btn hb-buy" href={BUY_URL}>
-            <span>BUY $KLW</span>
+            <span className="hb-buy-txt"><small>BUY</small>KILLERWHALE</span>
           </Ext>
           <Ext className="hb-btn hb-chart" href={DEX_URL}>
             <span>DEXTOOLS</span>
