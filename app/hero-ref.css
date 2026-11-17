@@ -406,7 +406,7 @@
 
 /* Journey section (after hero) – banner as background, text on top */
 .journey-sec {
-  padding: clamp(60px, 9vw, 140px) 16px;
+  padding: clamp(28px, 4vw, 60px) 16px;
   background:
     linear-gradient(180deg, rgba(2, 10, 28, .55), rgba(2, 10, 28, .35) 50%, rgba(2, 10, 28, .6)),
     url("/kw/journey-text-bg.webp") center / cover no-repeat, #020a1c;
@@ -432,7 +432,7 @@
 
 /* Impact line – between the jet-ski banner and the About banner */
 .impact-sec {
-  padding: clamp(70px, 10vw, 160px) 16px; text-align: center;
+  padding: clamp(28px, 4vw, 60px) 16px; text-align: center;
   background:
     linear-gradient(180deg, rgba(2, 10, 28, .5), rgba(2, 10, 28, .3) 50%, rgba(2, 10, 28, .55)),
     url("/kw/impact-bg2.webp") center / cover no-repeat, #020a1c;
