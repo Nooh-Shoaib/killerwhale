@@ -424,7 +424,7 @@ export default function Site() {
         {HERO_BANNER ? (
         <section id="home" className="hero-banner">
           <Image
-            src="/kw/hero-banner-v3.webp"
+            src="/kw/hero-banner-v4.webp"
             alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Think big, ride with the whales, build generational wealth."
             width={1672}
             height={941}
@@ -435,7 +435,7 @@ export default function Site() {
             <span>BUY $KLW</span>
           </Ext>
           <Ext className="hb-btn hb-chart" href={DEX_URL}>
-            <span>CHART</span>
+            <span>DEXTOOLS</span>
           </Ext>
           <HeroCapsule />
         </section>
