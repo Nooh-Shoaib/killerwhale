@@ -429,7 +429,16 @@ export default function Site() {
             width={1672}
             height={941}
             sizes="100vw"
+            className="hb-img-desk"
             priority
+          />
+          <Image
+            src="/kw/hero-mobile-banner.png"
+            alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Deep liquidity, true burn (1%), strong community, long-term wealth. Think big, ride the whale, build generational wealth."
+            width={941}
+            height={1672}
+            sizes="100vw"
+            className="hb-img-mob"
           />
           <Ext className="hb-btn hb-buy" href={BUY_URL}>
             <span className="hb-buy-txt"><small>BUY</small>KILLERWHALE</span>
@@ -542,7 +551,8 @@ export default function Site() {
         </section>
         */}
         <section id="about" className="about-img" aria-label="About KillerWhale">
-          <Image src="/kw/about-banner-v2.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={2048} height={768} sizes="100vw" />
+          <Image src="/kw/about-banner-v2.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={2048} height={768} sizes="100vw" className="img-desk" />
+          <Image src="/kw/about-banner-mobile.png" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={1024} height={1536} sizes="100vw" className="img-mob" />
         </section>
 
         {/* JOURNEY (kept, hidden)
@@ -561,7 +571,8 @@ export default function Site() {
         {/* WHO ARE WHALES */}
         <section id="whales" className="block split-bg">
           <div className="wrap">
-            <SecHead title="WHO ARE THE WHALES" sub="WHALES MOVEMENT" />
+            <h2 className="sr-only">Who are the whales</h2>
+            <Image className="whales-banner reveal" src="/kw/whales-banner.jpg" alt="When they panic sell, we build the floor. Crypto whales celebrating beside a private jet, mansion and yacht, surrounded by Ethereum, USDC, KLW and USDT coins" width={1600} height={683} sizes="(max-width: 1200px) 100vw, 1200px" />
             <div className="panel reveal tilt whales-solo">
               <p className="quote">The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
             </div>
@@ -613,7 +624,8 @@ export default function Site() {
 
         {/* SOCIAL NETWORK BANNER */}
         <section className="about-img" aria-label="KillerWhale social network">
-          <Image src="/kw/social-network-banner.jpg" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador" width={1600} height={900} sizes="100vw" />
+          <Image src="/kw/social-network-banner.jpg" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador" width={1600} height={900} sizes="100vw" className="img-desk" />
+          <Image src="/kw/social-network-banner-mobile.png" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador. KillerWhale Bullrun community is a movement." width={1024} height={1536} sizes="100vw" className="img-mob" />
         </section>
 
         {/* ECOSYSTEM */}
@@ -659,9 +671,10 @@ export default function Site() {
                 ["swap", "Swap ETH for KILLERWHALE.", "We have 1% taxes, so be sure to place your slippage at 2%"],
               ].map(([ic, t, d], i) => (
                 <div className="phase reveal tilt" key={i} style={{ transitionDelay: `${i * 0.12}s` }}>
-                  <span className="step-num" aria-hidden>0{i + 1}</span>
-                  <span className="ph">STEP {i + 1}</span>
-                  <span className="step-ic"><Icon name={ic as IconName} size={26} /></span>
+                  <div className="step-top">
+                    <span className="step-ic"><Icon name={ic as IconName} size={26} /></span>
+                    <span className="step-num"><small>STEP</small>0{i + 1}</span>
+                  </div>
                   <h3>{t}</h3><p>{d}</p>
                 </div>
               ))}
