@@ -572,7 +572,7 @@ export default function Site() {
         <section id="whales" className="block split-bg">
           <div className="wrap">
             <h2 className="sr-only">Who are the whales</h2>
-            <div className="whales-bg" role="img" aria-label="When they panic sell, we build the floor. Crypto whales celebrating beside a private jet, mansion and yacht, surrounded by Ethereum, USDC, KLW and USDT coins" />
+            <Image className="whales-banner reveal" src="/kw/whales-banner.jpg" alt="When they panic sell, we build the floor. Crypto whales celebrating beside a private jet, mansion and yacht, surrounded by Ethereum, USDC, KLW and USDT coins" width={1600} height={683} sizes="(max-width: 1200px) 100vw, 1200px" />
             <div className="panel reveal tilt whales-solo">
               <p className="quote">The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
             </div>
@@ -609,10 +609,28 @@ export default function Site() {
         <section id="community" className="block alt">
           <div className="wrap">
             <SecHead title="SOCIAL NETWORK" sub="COMMUNITY" />
-            <div className="social-one reveal">
-              <p><b>Roles and Participation in the Community</b> Being a part of a BULLRUN Community means more than being a silent observer. Members can take on roles like contributor, moderator, or leader. It&rsquo;s about active participation, sharing insights, asking questions, or leading a subgroup. There&rsquo;s a place for everyone, and every role adds value to the community.</p>
-              <p>We freely give out our personal data to large centralised institutions and social media platforms, which in turn monetise that in their best interest. We are strategically targeted by customised ads that are eager to relieve us of our hard earned income.</p>
-              <p>Whether you are a content creator, a community leader, a social media influencer, or a positive individual who enjoys sharing and educating on their experiences, all these in the spirit of decentralisation.</p>
+            <div className="comm reveal">
+              <p className="comm-lead">
+                Being part of the <b>KillerWhale &amp; BullRun community</b> means more than being a silent observer. It&rsquo;s about active participation, sharing insights, asking questions, or leading a subgroup.
+              </p>
+              <div className="comm-roles">
+                {([
+                  ["users", "Contributor", "Share ideas & insights"],
+                  ["shield", "Moderator", "Guide & support"],
+                  ["diamond", "Leader", "Inspire & empower"],
+                  ["rocket", "Content Creator", "Educate & inform"],
+                  ["globe", "Influencer", "Spread the word"],
+                  ["link", "Ambassador", "Build the movement"],
+                ] as const).map(([ic, t, d]) => (
+                  <div className="comm-role" key={t}>
+                    <span className="comm-ic"><Icon name={ic} size={22} /></span>
+                    <b>{t}</b><small>{d}</small>
+                  </div>
+                ))}
+              </div>
+              <p className="comm-close">
+                There&rsquo;s a place for everyone, and <em>every role adds value</em>, all in the spirit of decentralisation.
+              </p>
             </div>
             <div className="socials reveal">
               <Ext href={TG_URL} className="btn-small">Telegram</Ext>
