@@ -572,7 +572,7 @@ export default function Site() {
         <section id="whales" className="block split-bg">
           <div className="wrap">
             <h2 className="sr-only">Who are the whales</h2>
-            <Image className="whales-banner reveal" src="/kw/whales-banner.jpg" alt="When they panic sell, we build the floor. Crypto whales celebrating beside a private jet, mansion and yacht, surrounded by Ethereum, USDC, KLW and USDT coins" width={1600} height={683} sizes="(max-width: 1200px) 100vw, 1200px" />
+            <div className="whales-bg" role="img" aria-label="When they panic sell, we build the floor. Crypto whales celebrating beside a private jet, mansion and yacht, surrounded by Ethereum, USDC, KLW and USDT coins" />
             <div className="panel reveal tilt whales-solo">
               <p className="quote">The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
             </div>
