@@ -681,22 +681,27 @@ export default function Site() {
         <section id="how-to-buy" className="block alt">
           <div className="wrap">
             <SecHead title="HOW TO BUY KILLERWHALE TOKEN" />
-            <div className="road reveal">
-              {[
-                ["wallet", "Download Metamask or your wallet of choice from the app store or google Play Store for free.", "Desktop user app download the google Chrome extension by going to metamask.io"],
-                ["diamond", "Make sure you have ETH in your wallet to swap to.", "If you don't have any ETH, you can buy directly on metamask, transfer from another wallet, or buy on another exchange and send it to your wallet."],
-                ["link", "Connect to Uniswap.", "Go to app uniswap.org in google Chrome or on the browser inside your Metamask app. Connect your wallet. Paste the KILLER WHALE token address into Uniswap, select KILLERWHALE , and confirm. When Metamask prompts you for a wallet signature, sign."],
-                ["swap", "Swap ETH for KILLERWHALE.", "We have 1% taxes, so be sure to place your slippage at 2%"],
-              ].map(([ic, t, d], i) => (
-                <div className="phase reveal tilt" key={i} style={{ transitionDelay: `${i * 0.12}s` }}>
-                  <div className="step-top">
-                    <span className="step-ic"><Icon name={ic as IconName} size={26} /></span>
-                    <span className="step-num"><small>STEP</small>0{i + 1}</span>
+            <ol className="htb reveal">
+              {([
+                ["wallet", "Get a wallet", "Download MetaMask (or your wallet of choice) free from the App Store or Google Play. On desktop, add the Chrome extension.", "metamask.io", "https://metamask.io/download/"],
+                ["diamond", "Fund it with ETH", "Buy ETH directly in MetaMask, transfer from another wallet, or buy on an exchange and send it to your wallet.", null, null],
+                ["link", "Connect to Uniswap", "Open app.uniswap.org in Chrome or the MetaMask browser, connect your wallet, paste the KILLERWHALE contract address and sign when prompted.", "app.uniswap.org", BUY_URL],
+                ["swap", "Swap for KLW", "Swap ETH for KILLERWHALE. There is a 1% tax, so set your slippage to 2%.", "Slippage 2%", null],
+              ] as const).map(([ic, t, d, tag, href], i) => (
+                <li className="htb-step" key={t} style={{ transitionDelay: `${i * 0.12}s` }}>
+                  <span className="htb-node" aria-hidden>{i + 1}</span>
+                  <div className="htb-card">
+                    <span className="htb-ic"><Icon name={ic} size={24} /></span>
+                    <span className="htb-kicker">Step 0{i + 1}</span>
+                    <h3>{t}</h3>
+                    <p>{d}</p>
+                    {tag && (href
+                      ? <Ext className="htb-tag" href={href}>{tag} <span aria-hidden>&rarr;</span></Ext>
+                      : <span className="htb-tag">{tag}</span>)}
                   </div>
-                  <h3>{t}</h3><p>{d}</p>
-                </div>
+                </li>
               ))}
-            </div>
+            </ol>
             <CopyBox label="KLW CONTRACT ADDRESS:" />
             <div className="center reveal">
               <Ext className="btn-buy small" href={BUY_URL}><Icon name="cart" size={28} /><span><b>BUY KILLERWHALE</b></span></Ext>

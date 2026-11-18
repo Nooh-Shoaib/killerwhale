@@ -713,3 +713,53 @@
 @media (min-width: 701px) {
   #rugs { background: linear-gradient(180deg, rgba(3,8,24,.75) 0%, rgba(3,8,24,.35) 25%, rgba(3,8,24,.35) 75%, rgba(3,8,24,.85) 100%), url("/kw/bg-rugs.png") center / cover no-repeat, #040b1f !important; }
 }
+
+/* ===== HOW TO BUY — modern timeline ===== */
+#how-to-buy .htb { list-style: none; margin: 0 auto 48px; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; position: relative; max-width: 1200px; counter-reset: none; }
+#how-to-buy .htb::before { content: ""; position: absolute; top: 22px; left: 12.5%; right: 12.5%; height: 2px;
+  background: linear-gradient(90deg, rgba(255,211,77,.15), #ffd34d 20%, #ffd34d 80%, rgba(255,211,77,.15)); box-shadow: 0 0 14px rgba(255, 211, 77, .55); }
+#how-to-buy .htb-step { position: relative; display: flex; flex-direction: column; align-items: center; }
+#how-to-buy .htb-node { position: relative; z-index: 1; display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: 22px; border-radius: 50%;
+  font-family: var(--font-display); font-weight: 900; font-size: 18px; color: #1a0f00;
+  background: linear-gradient(180deg, #fff3b0, #ffc629 55%, #d99a00); box-shadow: 0 0 0 6px rgba(4, 11, 31, .9), 0 0 0 7px rgba(255, 211, 77, .5), 0 0 24px rgba(255, 196, 0, .6); }
+#how-to-buy .htb-card { position: relative; flex: 1; width: 100%; display: flex; flex-direction: column; align-items: flex-start; padding: 26px 24px 24px; border-radius: 22px;
+  background: linear-gradient(165deg, rgba(255, 255, 255, .1), rgba(255, 255, 255, .02) 40%), rgba(6, 14, 38, .72);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .12);
+  transition: transform .35s ease, box-shadow .35s ease; }
+/* gradient hairline border */
+#how-to-buy .htb-card::before { content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1px; pointer-events: none;
+  background: linear-gradient(160deg, rgba(255, 220, 110, .75), rgba(255, 211, 77, .08) 40%, rgba(80, 160, 255, .25));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; }
+#how-to-buy .htb-step:hover .htb-card { transform: translateY(-8px); box-shadow: 0 34px 70px rgba(0, 0, 0, .55), 0 0 40px rgba(255, 196, 0, .2), inset 0 1px 0 rgba(255, 255, 255, .15); }
+#how-to-buy .htb-ic { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 16px; color: #ffd34d;
+  background: rgba(255, 211, 77, .1); border: 1px solid rgba(255, 211, 77, .35); box-shadow: inset 0 0 18px rgba(255, 211, 77, .12); transition: background .35s, color .35s; }
+#how-to-buy .htb-step:hover .htb-ic { background: linear-gradient(180deg, #ffe680, #f5b301); color: #1a0f00; }
+#how-to-buy .htb-kicker { margin-top: 18px; font-family: var(--font-head); font-size: 11px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: rgba(255, 211, 77, .8); }
+#how-to-buy .htb-card h3 { margin: 6px 0 10px; font-family: var(--font-display); font-weight: 800; font-size: 22px; line-height: 1.2; color: #fff; }
+#how-to-buy .htb-card p { margin: 0; font-size: 15px; line-height: 1.65; color: rgba(215, 226, 255, .78); }
+#how-to-buy .htb-tag { margin-top: auto; display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 999px; transform: translateY(14px);
+  font-family: var(--font-head); font-size: 12.5px; font-weight: 700; letter-spacing: .04em; color: #ffd34d; text-decoration: none;
+  background: rgba(255, 211, 77, .08); border: 1px solid rgba(255, 211, 77, .35); transition: background .25s, color .25s; }
+#how-to-buy a.htb-tag:hover { background: #ffd34d; color: #1a0f00; }
+#how-to-buy .htb-card p { margin-bottom: 18px; }
+#how-to-buy .htb-tag { transform: none; }
+
+@media (max-width: 1024px) {
+  #how-to-buy .htb { grid-template-columns: 1fr 1fr; row-gap: 30px; }
+  #how-to-buy .htb::before { display: none; }
+}
+/* phones: vertical timeline */
+@media (max-width: 600px) {
+  #how-to-buy .htb { grid-template-columns: 1fr; gap: 16px; padding-left: 4px; }
+  #how-to-buy .htb::before { display: block; top: 22px; bottom: 40px; left: 26px; right: auto; width: 2px; height: auto;
+    background: linear-gradient(180deg, #ffd34d, rgba(255, 211, 77, .15)); }
+  #how-to-buy .htb-step { flex-direction: row; align-items: flex-start; gap: 14px; }
+  #how-to-buy .htb-node { flex-shrink: 0; width: 44px; height: 44px; margin: 0; font-size: 16px; }
+  #how-to-buy .htb-card { padding: 18px 16px 16px; border-radius: 18px; }
+  #how-to-buy .htb-ic { width: 42px; height: 42px; border-radius: 12px; }
+  #how-to-buy .htb-ic svg { width: 20px; height: 20px; }
+  #how-to-buy .htb-kicker { margin-top: 12px; }
+  #how-to-buy .htb-card h3 { font-size: 19px; }
+  #how-to-buy .htb-card p { font-size: 14px; margin-bottom: 14px; }
+}
