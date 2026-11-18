@@ -629,7 +629,11 @@ export default function Site() {
                 ))}
               </div>
               <p className="comm-close">
-                There&rsquo;s a place for everyone, and <em>every role adds value</em>, all in the spirit of decentralisation.
+                There&rsquo;s a place for everyone, and <em>every role adds value</em> to the community.
+              </p>
+              <p className="comm-close comm-end">
+                Whether you are a content creator, a community leader, a social media influencer, or a positive individual who enjoys sharing and educating on their experiences, all these in the spirit of decentralisation.
+                <strong>KILLERWHALE BULLRUN COMMUNITY IS A MOVEMENT.</strong>
               </p>
             </div>
             <div className="socials reveal">
