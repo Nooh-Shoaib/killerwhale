@@ -1255,3 +1255,17 @@
   letter-spacing: 0.03em;
   font-weight: 800;
 }
+
+/* Community on mobile: plain (non-pinned) background so nothing bleeds through the glass card */
+@media (max-width: 700px) {
+  #community { clip-path: none; isolation: auto;
+    background: linear-gradient(180deg, rgba(3,8,24,.75), rgba(3,8,24,.55) 30%, rgba(3,8,24,.6) 70%, rgba(3,8,24,.85)), url("/kw/bg-mob-1.png") center / cover no-repeat, #040b1f !important; }
+  #community::after { content: none !important; display: none !important; }
+  #community .comm { background: rgba(4, 10, 28, .82); backdrop-filter: none; -webkit-backdrop-filter: none; padding: 22px 14px; border-radius: 20px; }
+  #community .comm-lead { font-size: 15.5px; }
+  #community .comm-roles { margin: 20px 0; }
+  #community .comm-role { background: rgba(255, 255, 255, .05); }
+  #community .comm-close { font-size: 15px; }
+  #community .socials { gap: 10px; margin-top: 24px; }
+  #community .socials .btn-small { flex: 1 1 calc(50% - 10px); max-width: 180px; text-align: center; justify-content: center; }
+}
