@@ -765,3 +765,14 @@
 }
 #community .comm-end { border-top: 0; padding-top: 14px; }
 #community .comm-end strong { display: block; margin-top: 16px; font-family: var(--font-display); font-weight: 800; font-size: clamp(18px, 2vw, 26px); letter-spacing: .02em; color: #ffd34d; text-shadow: 0 0 18px rgba(255, 196, 0, .35); }
+
+/* Ecosystem on mobile: portrait background (covers section) + 2 cards per row */
+@media (max-width: 700px) {
+  #ecosystem { background: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-4.png") center / cover no-repeat, #040b1f !important; }
+  #ecosystem .eco { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
+  #ecosystem .eco-item { padding: 10px 10px 14px !important; border-radius: 16px !important; }
+  #ecosystem .eco-item:last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - 5px); justify-self: center; }
+  #ecosystem .eco-img { border-radius: 12px; }
+  #ecosystem .eco-name { font-size: 16px !important; margin-top: 10px; }
+  #ecosystem .eco-links { gap: 10px; font-size: 12px; }
+}
