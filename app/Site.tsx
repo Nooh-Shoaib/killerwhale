@@ -659,6 +659,7 @@ export default function Site() {
                 ["swap", "Swap ETH for KILLERWHALE.", "We have 1% taxes, so be sure to place your slippage at 2%"],
               ].map(([ic, t, d], i) => (
                 <div className="phase reveal tilt" key={i} style={{ transitionDelay: `${i * 0.12}s` }}>
+                  <span className="step-num" aria-hidden>0{i + 1}</span>
                   <span className="ph">STEP {i + 1}</span>
                   <span className="step-ic"><Icon name={ic as IconName} size={26} /></span>
                   <h3>{t}</h3><p>{d}</p>
