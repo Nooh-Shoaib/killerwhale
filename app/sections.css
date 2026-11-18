@@ -74,7 +74,7 @@
 }
 .eco-item:hover { box-shadow: 0 0 36px rgba(255, 198, 41, .4); }
 .eco-img { aspect-ratio: 1; border-radius: 16px; overflow: hidden; margin-bottom: 16px; background: #000; }
-#ecosystem { background: linear-gradient(180deg, rgba(4, 11, 31, .9) 0%, rgba(4, 11, 31, .5) 20%, rgba(4, 11, 31, .5) 80%, rgba(4, 11, 31, .9) 100%), url(/kw/whales-bg.webp) center / cover no-repeat !important; }
+#ecosystem { position: relative; }
 .eco-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
 .eco-item:hover .eco-img img { transform: scale(1.08); }
 .eco-name { display: block; font-family: var(--font-display); font-weight: 900; font-size: 30px; }
@@ -107,7 +107,7 @@
 .stat h3 { line-height: 1.4; }
 .stat > span { line-height: 1.65; opacity: .92; }
 
-.riches { background: linear-gradient(180deg, rgba(2,6,18,.75), rgba(2,6,18,.92)), url(/kw/hero-bg.webp) center / cover fixed; }
+.riches { position: relative; }
 .riches-card {
   max-width: 900px; margin: 0 auto; padding: 40px; text-align: center; border-radius: 26px;
   background: rgba(0,0,0,.55); border: 2px solid var(--gold); backdrop-filter: blur(6px);

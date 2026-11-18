@@ -121,10 +121,6 @@ function Logo({ size = 64, className = "" }: { size?: number; className?: string
   );
 }
 
-function Coin({ size = 64, className = "" }: { size?: number; className?: string }) {
-  return <span className={`coin ${className}`} style={{ width: size, height: size }} aria-hidden />;
-}
-
 function SecHead({ title, sub }: { title?: string; sub?: string }) {
   return (
     <div className="sec-head reveal">
@@ -572,10 +568,10 @@ export default function Site() {
         <section id="whales" className="block split-bg">
           <div className="wrap">
             <h2 className="sr-only">Who are the whales</h2>
-            <Image className="whales-banner reveal" src="/kw/whales-banner.jpg" alt="When they panic sell, we build the floor. Crypto whales celebrating beside a private jet, mansion and yacht, surrounded by Ethereum, USDC, KLW and USDT coins" width={1600} height={683} sizes="(max-width: 1200px) 100vw, 1200px" />
             <div className="panel reveal tilt whales-solo">
               <p className="quote">The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
             </div>
+            <Image className="whales-banner reveal" src="/kw/whales-banner-v2.jpg" alt="When they panic sell, we build the floor. Crypto whales celebrating beside a private jet, gold bull statue, mansion and yacht, surrounded by Ethereum, USDC, KLW and USDT coins" width={1600} height={900} sizes="(max-width: 1200px) 100vw, 1200px" />
           </div>
         </section>
 
@@ -651,32 +647,56 @@ export default function Site() {
         </section>
 
         {/* ECOSYSTEM */}
-        <section id="ecosystem" className="block">
+        <section id="ecosystem" className="block eco-section">
           <div className="wrap">
-            <SecHead title="BULLRUN ECOSYSTEM PROJECTS" sub="BULLRUN ECOSYSTEM TOKENS" />
-            <p className="lead reveal">
-              There are many challenges, but also opportunities within blockchain technology. Those who will come up with
-              effective and proven solutions will benefit the most and stand strong as market leaders.
-            </p>
-            <div className="eco">
+            <div className="eco-header reveal">
+              <span className="eco-pill">BULLRUN ECOSYSTEM</span>
+              <h2 className="eco-heading">
+                <span>Ecosystem</span> <b className="gold-text">Tokens &amp; Projects</b>
+              </h2>
+            </div>
+            <div className="eco-intro-box reveal">
+              <p>
+                There are many challenges, but also opportunities within blockchain technology. Those who will come up with
+                effective and proven solutions will benefit the most and stand strong as market leaders.
+              </p>
+            </div>
+            <div className="eco-grid">
               {[
-                { name: "KILLER WHALE", img: "/images/wha.webp", site: "https://killerwhale.fun/", tg: TG_URL, x: X_URL },
-                { name: "BULLRUN", img: "/images/bull.webp", site: "https://bullrun.life/", tg: "https://t.me/BullrunLife", x: "https://twitter.com/BullrunLife/" },
-                { name: "SURVIVOR", img: "/images/surv.webp", site: "http://Survivor.ws", tg: "", x: "https://twitter.com/SURVIVOR_ws/" },
+                { name: "KILLER WHALE", ticker: "KLW", img: "/images/wha.webp", site: "https://killerwhale.fun/", tg: TG_URL, x: X_URL, desc: "The premier token dedicated to crypto whales, deep liquidity, and sustainable tokenomics." },
+                { name: "BULLRUN", ticker: "BRL", img: "/images/bull.webp", site: "https://bullrun.life/", tg: "https://t.me/BullrunLife", x: "https://twitter.com/BullrunLife/", desc: "Pioneering the BullRun ecosystem — the undisputed liquidity king of utility tokens." },
+                { name: "SURVIVOR", ticker: "SRV", img: "/images/surv.webp", site: "http://Survivor.ws", tg: "", x: "https://twitter.com/SURVIVOR_ws/", desc: "Empowering resilience and sustainable decentralization across the cryptocurrency realm." },
               ].map((e, i) => (
-                <div className="eco-item reveal tilt" key={e.name} style={{ transitionDelay: `${i * 0.12}s` }}>
-                  <div className="eco-img"><Image src={e.img} alt={e.name} width={420} height={420} unoptimized loading="lazy" /></div>
-                  <Ext href={e.site} className="eco-name gold-text">{e.name}</Ext>
-                  <div className="eco-links">
-                    {e.tg && <Ext href={e.tg}>Telegram</Ext>}
-                    <Ext href={e.x}>Twitter</Ext>
+                <div className="eco-card reveal tilt" key={e.name} style={{ transitionDelay: `${i * 0.12}s` }}>
+                  <div className="eco-coin-showcase">
+                    <div className="eco-coin-glow" />
+                    <Image src={e.img} alt={e.name} width={260} height={260} unoptimized loading="lazy" className="eco-coin-img" />
+                  </div>
+                  <div className="eco-card-body">
+                    <span className="eco-ticker-badge">{e.ticker}</span>
+                    <h3 className="eco-card-title">{e.name}</h3>
+                    <p className="eco-card-desc">{e.desc}</p>
+                    <div className="eco-card-actions">
+                      <Ext href={e.site} className="eco-btn eco-btn-main">Website</Ext>
+                      {e.tg && <Ext href={e.tg} className="eco-btn eco-btn-sub">Telegram</Ext>}
+                      <Ext href={e.x} className="eco-btn eco-btn-sub">Twitter / X</Ext>
+                    </div>
                   </div>
                 </div>
               ))}
             </div>
-            <div className="socials reveal">
-              <Ext href="https://youtube.com/@SteveBullRun?si=3gwdJSYpxow7qd-a" className="btn-small">YouTube · Steve BullRun</Ext>
-              <Ext href="https://youtube.com/@BullRunLifeWomen?si=7G-dYjToXF4cdCIG" className="btn-small">YouTube · BullRun Life Women</Ext>
+            <div className="eco-media reveal">
+              <span className="eco-media-label">Official Channels</span>
+              <div className="eco-media-links">
+                <Ext href="https://youtube.com/@SteveBullRun?si=3gwdJSYpxow7qd-a" className="eco-yt-btn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                  <span>Steve BullRun</span>
+                </Ext>
+                <Ext href="https://youtube.com/@BullRunLifeWomen?si=7G-dYjToXF4cdCIG" className="eco-yt-btn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                  <span>BullRun Life Women</span>
+                </Ext>
+              </div>
             </div>
           </div>
         </section>
@@ -771,22 +791,41 @@ export default function Site() {
                 <li><i style={{ background: "#2a5bd7" }} /><b>100Y</b><span>LP locked for 100 years</span></li>
               </ul>
             </div>
-            <p className="lead reveal">The Tax Wallet Has Been Blacklisted, And The Contract Has Been Renounced. Preventing anyone From Rescuing the tax wallet From the Blacklist.</p>
-            <div className="stats">
-              <div className="stat reveal tilt">
-                <h3>NO TEAM TOKENS<br />NO PRESALE<br />NO WHITE LIST</h3>
-                <span>Meaning that Developers did not share Tokens among themselves for free.</span>
-                <span>There was NO pre-sale before the launch. There was no White list whatsoever</span>
+            {/* DESIGNED TITLE TO MATCH THE SECTIONS ABOVE */}
+            <div className="tok-sec-head reveal">
+              <span className="tok-sec-pill">100% FAIR &amp; VERIFIED</span>
+              <h3 className="tok-sec-title">
+                <span>Contract Security</span> <b className="gold-text">&amp; Transparency</b>
+              </h3>
+            </div>
+
+            {/* SECURITY ANNOUNCEMENT BANNER */}
+            <div className="tok-renounced-bar reveal">
+              <span className="tok-shield-ic"><Icon name="shield" size={24} /></span>
+              <p>The Tax Wallet Has Been Blacklisted, And The Contract Has Been Renounced. Preventing anyone From Rescuing the tax wallet From the Blacklist.</p>
+            </div>
+
+            {/* HIGH QUALITY LUXURY CARDS */}
+            <div className="tok-fair-grid">
+              <div className="tok-fair-card reveal tilt">
+                <span className="tok-card-ic"><Icon name="lock" size={24} /></span>
+                <span className="tok-card-kicker">FAIR LAUNCH GUARANTEE</span>
+                <h4>NO TEAM TOKENS · NO PRESALE · NO WHITELIST</h4>
+                <p className="tok-card-desc">Developers received zero free token allocations. There was no private sale or whitelist advantage prior to launch, ensuring complete fairness for every investor from day one.</p>
               </div>
-              <div className="stat reveal tilt" style={{ transitionDelay: ".12s" }}>
-                <b className="gold-text" data-count="100" data-suffix="%">0%</b>
-                <h3>OF KILLER WHALE TOKEN WENT TOWARDS LIQUIDITY POOL</h3>
-                <span>The KILLER WHALE Team Sent 100% Tokens into LIQUIDITY POOL, Enabling investors to have enough funds to Exit as they wish</span>
+
+              <div className="tok-fair-card tok-fair-card-highlight reveal tilt" style={{ transitionDelay: ".12s" }}>
+                <span className="tok-card-ic"><Icon name="drop" size={24} /></span>
+                <b className="tok-big-pct gold-text" data-count="100" data-suffix="%">0%</b>
+                <h4>OF KILLER WHALE TOKENS TO LIQUIDITY POOL</h4>
+                <p className="tok-card-desc">100% of all tokens were paired directly into the public Liquidity Pool at launch, creating the deepest possible trading floor and empowering holders to exit or enter freely.</p>
               </div>
-              <div className="stat reveal tilt" style={{ transitionDelay: ".24s" }}>
-                <h3>100% COMMUNITY DRIVEN<br />100% DECENTRALIZED<br />100% TRANSPARENT</h3>
-                <span>Meaning that Developers did not share Tokens among themselves for free.</span>
-                <span>There was NO pre-sale before the launch. There was no White list whatsoever</span>
+
+              <div className="tok-fair-card reveal tilt" style={{ transitionDelay: ".24s" }}>
+                <span className="tok-card-ic"><Icon name="globe" size={24} /></span>
+                <span className="tok-card-kicker">DECENTRALIZED MOVEMENT</span>
+                <h4>100% COMMUNITY DRIVEN · 100% TRANSPARENT</h4>
+                <p className="tok-card-desc">Ownership is permanently renounced with zero administrative backdoor control. The community leads the charge in true decentralized spirit — no minting, no tax hikes, no blacklisting.</p>
               </div>
             </div>
           </div>
@@ -819,9 +858,13 @@ export default function Site() {
         <section id="rugs" className="block riches">
           <div className="wrap">
             <SecHead title="FROM RUGS TO RICHES" sub="SUCCESS IS ALL WE KNOW" />
-            <div className="riches-card reveal tilt">
-              <p>serving as a symbol of &rdquo;from rugs to riches&rdquo;, we follow the journey of our killer whale, starting from zero to becoming the top wallet in the community!</p>
-              <p>The community will benefit from the rise of the killer whale, as these tokens accumulated will forever be taken out from the <b>CIRCULATING</b> supply.</p>
+            <div className="riches-modern reveal">
+              <p className="riches-lead">
+                Serving as a symbol of <em>&ldquo;From Rugs to Riches&rdquo;</em>, we follow the journey of our Killer Whale — starting from zero to becoming the top wallet in the community!
+              </p>
+              <p className="riches-sub">
+                The community will benefit from the rise of the killer whale, as these tokens accumulated will forever be taken out from the <strong>CIRCULATING</strong> supply.
+              </p>
             </div>
           </div>
         </section>

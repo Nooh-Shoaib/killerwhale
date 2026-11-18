@@ -526,9 +526,31 @@
   overflow: visible !important;
 }
 
-/* Whales banner (replaces the "WHO ARE THE WHALES" heading) */
-#whales .whales-banner { width: 100%; height: auto; border-radius: 22px; margin: 0 auto 36px; border: 2px solid rgba(255, 211, 77, .55); box-shadow: 0 0 0 6px rgba(255, 211, 77, .08), 0 25px 60px rgba(0, 0, 0, .55), 0 0 40px rgba(255, 196, 0, .25); }
-@media (max-width: 600px) { #whales .whales-banner { border-radius: 14px; margin-bottom: 24px; } }
+/* Whales banner & quote panel (quote positioned above the banner) */
+#whales .whales-solo {
+  max-width: 980px;
+  margin: 0 auto 36px;
+  padding: 30px 38px;
+  text-align: center;
+  border-radius: 22px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .02) 40%), rgba(4, 11, 30, .78);
+  border: 1px solid rgba(255, 211, 77, .35);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(255, 255, 255, .12);
+}
+#whales .whales-solo .quote {
+  font-size: clamp(17px, 1.8vw, 22px);
+  line-height: 1.65;
+  color: #f0f4ff;
+  font-weight: 500;
+  margin: 0;
+}
+#whales .whales-banner { width: 100%; height: auto; border-radius: 22px; margin: 0 auto; border: 2px solid rgba(255, 211, 77, .55); box-shadow: 0 0 0 6px rgba(255, 211, 77, .08), 0 25px 60px rgba(0, 0, 0, .55), 0 0 40px rgba(255, 196, 0, .25); }
+@media (max-width: 600px) {
+  #whales .whales-banner { border-radius: 14px; }
+  #whales .whales-solo { padding: 20px 18px; margin-bottom: 22px; }
+}
 
 /* ===== Hero: mobile portrait banner (≤700px) ===== */
 .hero-banner .hb-img-mob { display: none; }
@@ -558,9 +580,15 @@
 }
 
 /* ===== Underwater coin backgrounds for sections that had no image ===== */
-#community, #tokenomics, #how-to-buy {
+#how-to-buy {
   background: linear-gradient(180deg, rgba(3, 8, 24, .92) 0%, rgba(3, 8, 24, .72) 18%, rgba(3, 8, 24, .72) 82%, rgba(3, 8, 24, .95) 100%),
     url("/kw/bg-whales-a.png") center / cover no-repeat, #040b1f !important;
+}
+#tokenomics {
+  background:
+    linear-gradient(180deg, rgba(3, 8, 24, .82) 0%, rgba(3, 8, 24, .42) 20%, rgba(3, 8, 24, .42) 80%, rgba(3, 8, 24, .9) 100%),
+    url("/kw/tokenomics-bg-new.jpg") center / cover no-repeat,
+    #040b1f !important;
 }
 #burn, #security {
   background: linear-gradient(180deg, rgba(3, 8, 24, .92) 0%, rgba(3, 8, 24, .72) 18%, rgba(3, 8, 24, .72) 82%, rgba(3, 8, 24, .95) 100%),
@@ -626,7 +654,7 @@
   #community, #how-to-buy, #burn, #security {
     background-size: cover !important; background-position: center !important;
   }
-  #community  { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-1.png") center / cover no-repeat, #040b1f !important; }
+  #community  { background: linear-gradient(180deg, rgba(3,8,24,.75), rgba(3,8,24,.4) 20%, rgba(3,8,24,.4) 80%, rgba(3,8,24,.85)), url("/kw/social-network-banner-mobile.png") center / cover no-repeat, #040b1f !important; }
   #how-to-buy { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-2.png") center / cover no-repeat, #040b1f !important; }
   #burn       { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-4.png") center / cover no-repeat, #040b1f !important; }
   #security   { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-1.png") center / cover no-repeat, #040b1f !important; }
@@ -635,7 +663,7 @@
   #whales     { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.55) 20%, rgba(3,8,24,.55) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-2.png") center / cover no-repeat, #040b1f !important; }
   #movement   { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-3.png") center / cover no-repeat, #040b1f !important; }
   .impact-sec { background: linear-gradient(180deg, rgba(3,8,24,.75), rgba(3,8,24,.6)), url("/kw/bg-mob-1.png") center / cover no-repeat, #040b1f !important; }
-  #rugs       { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.65) 20%, rgba(3,8,24,.65) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-2.png") center / cover no-repeat, #040b1f !important; }
+  #rugs       { background: linear-gradient(180deg, rgba(3,8,24,.4), rgba(3,8,24,.15) 20%, rgba(3,8,24,.15) 80%, rgba(3,8,24,.55)), url("/kw/rugs-banner-new.jpg") center / cover no-repeat, #040b1f !important; }
 }
 
 /* Tokenomics legend: keep the number and the label from overlapping */
@@ -654,18 +682,18 @@
     background-position: 0 0, center top, 0 0 !important;
     background-repeat: no-repeat !important;
   }
-  #community  { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-1.png") !important; }
+  #community  { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/social-network-banner-mobile.png") !important; }
   #security   { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-1.png") !important; }
   #how-to-buy { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-2.png") !important; }
   #whales     { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-2.png") !important; }
-  #rugs       { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-2.png") !important; }
+  #rugs       { background-image: linear-gradient(180deg, rgba(3,8,24,.35), rgba(3,8,24,.12) 25%, rgba(3,8,24,.15) 55%, #040b1f 80%), url("/kw/rugs-banner-new.jpg") !important; }
   #movement   { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-3.png") !important; }
   #burn       { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-4.png") !important; }
   #community, #how-to-buy, #burn, #security, #whales, #movement, #rugs { background-color: #040b1f !important; }
 }
 /* Tokenomics on mobile: plain dark backdrop + 2-column legend cards */
 @media (max-width: 700px) {
-  #tokenomics { background: linear-gradient(180deg, rgba(3,8,24,.85), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.92)), url("/kw/bg-whales-a.png") center / cover no-repeat, #040b1f !important; }
+  #tokenomics { background: linear-gradient(180deg, rgba(3,8,24,.82), rgba(3,8,24,.45) 20%, rgba(3,8,24,.45) 80%, rgba(3,8,24,.9)), url("/kw/tokenomics-bg-new.jpg") center / cover no-repeat, #040b1f !important; }
   #tokenomics .legend { grid-template-columns: 1fr 1fr; gap: 10px; }
   #tokenomics .legend li {
     grid-template-columns: 1fr !important; justify-items: center; text-align: center; row-gap: 6px;
@@ -692,11 +720,11 @@
     background-size: 100% 100%, cover, auto !important;
     background-position: 0 0, center, 0 0 !important;
   }
-  #community  { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-1.png") !important; }
+  #community  { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/social-network-banner-mobile.png") !important; }
   #security   { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-1.png") !important; }
   #how-to-buy { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-2.png") !important; }
   #whales     { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-2.png") !important; }
-  #rugs       { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-2.png") !important; }
+  #rugs       { background-image: linear-gradient(180deg, rgba(3,8,24,.35), rgba(3,8,24,.12) 30%, rgba(3,8,24,.15) 70%, rgba(3,8,24,.5)), url("/kw/rugs-banner-new.jpg") !important; }
   #movement   { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-3.png") !important; }
   #burn       { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-4.png") !important; }
 }
@@ -709,9 +737,14 @@
   .btn-buy svg, .btn-dex svg { width: 22px; height: 22px; flex-shrink: 0; }
 }
 
-/* From Rugs to Riches: underwater temple background (desktop/tablet) */
+/* From Rugs to Riches: underwater banner (desktop/tablet) */
 @media (min-width: 701px) {
-  #rugs { background: linear-gradient(180deg, rgba(3,8,24,.75) 0%, rgba(3,8,24,.35) 25%, rgba(3,8,24,.35) 75%, rgba(3,8,24,.85) 100%), url("/kw/bg-rugs.png") center / cover no-repeat, #040b1f !important; }
+  #rugs {
+    background:
+      linear-gradient(180deg, rgba(3,8,24,.4) 0%, rgba(3,8,24,.1) 25%, rgba(3,8,24,.1) 75%, rgba(3,8,24,.5) 100%),
+      url("/kw/rugs-banner-new.jpg") center / cover no-repeat,
+      #030a1c !important;
+  }
 }
 
 /* ===== HOW TO BUY — modern timeline ===== */
@@ -804,14 +837,421 @@
     content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
     background: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 40%, rgba(3,8,24,.55)), var(--mbg) center / cover no-repeat;
   }
-  #community, #security { --mbg: url("/kw/bg-mob-1.png"); }
-  #how-to-buy, #whales, #rugs { --mbg: url("/kw/bg-mob-2.png"); }
+  #community { --mbg: url("/kw/social-network-banner-mobile.png"); }
+  #security { --mbg: url("/kw/bg-mob-1.png"); }
+  #how-to-buy, #whales { --mbg: url("/kw/bg-mob-2.png"); }
+  #rugs { --mbg: url("/kw/rugs-banner-new.jpg"); }
   #movement { --mbg: url("/kw/bg-mob-3.png"); }
-  #tokenomics { --mbg: url("/kw/bg-whales-a.png"); }
+  #tokenomics { --mbg: url("/kw/tokenomics-bg-new.jpg"); }
   #burn, #ecosystem { --mbg: url("/kw/bg-mob-4.png"); }
 }
 /* Header brand: fit on all phones */
 @media (max-width: 700px) {
   .brand b { font-size: clamp(12px, 3.6vw, 18px) !important; letter-spacing: 0 !important; }
   .brand small { font-size: 7.5px !important; }
+}
+
+/* ===== Tokenomics: Fair Launch & Security block ===== */
+.tok-sec-head {
+  margin: 64px auto 26px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.tok-sec-pill {
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 11.5px;
+  letter-spacing: .22em;
+  color: #ffd34d;
+  background: rgba(255, 211, 77, .09);
+  border: 1px solid rgba(255, 211, 77, .3);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.tok-sec-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(24px, 3.2vw, 38px);
+  letter-spacing: -.02em;
+  color: #fff;
+  margin: 0;
+  text-wrap: balance;
+}
+.tok-renounced-bar {
+  max-width: 960px;
+  margin: 0 auto 36px;
+  padding: 20px 28px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(255, 211, 77, .12), rgba(4, 12, 32, .85) 45%), rgba(4, 11, 30, .85);
+  border: 1px solid rgba(255, 211, 77, .38);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .45), 0 0 24px rgba(255, 196, 0, .12);
+}
+.tok-shield-ic {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: #1a0f00;
+  background: linear-gradient(180deg, #ffe680, #f5b301);
+  box-shadow: 0 0 16px rgba(255, 211, 77, .4);
+  flex-shrink: 0;
+}
+.tok-renounced-bar p {
+  margin: 0;
+  font-size: clamp(15px, 1.35vw, 17.5px);
+  line-height: 1.6;
+  color: #f0f4ff;
+  font-weight: 500;
+}
+.tok-fair-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+.tok-fair-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 32px 28px;
+  border-radius: 22px;
+  background: linear-gradient(165deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .02) 40%), rgba(4, 11, 30, .78);
+  border: 1px solid rgba(255, 211, 77, .28);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .1);
+  transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+.tok-fair-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(255, 211, 77, .6);
+  box-shadow: 0 26px 60px rgba(0, 0, 0, .55), 0 0 30px rgba(255, 211, 77, .2);
+}
+.tok-fair-card-highlight {
+  border-color: rgba(255, 211, 77, .45);
+  background: linear-gradient(165deg, rgba(255, 211, 77, .12), rgba(255, 255, 255, .03) 45%), rgba(4, 12, 34, .82);
+}
+.tok-card-ic {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  color: #ffd34d;
+  background: rgba(255, 211, 77, .12);
+  border: 1px solid rgba(255, 211, 77, .3);
+  margin-bottom: 18px;
+}
+.tok-card-kicker {
+  font-family: var(--font-head);
+  font-size: 11px;
+  letter-spacing: .2em;
+  color: #ffd34d;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+.tok-big-pct {
+  font-family: var(--font-display);
+  font-size: clamp(38px, 4.5vw, 56px);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.tok-fair-card h4 {
+  font-family: var(--font-display);
+  font-size: 16.5px;
+  line-height: 1.45;
+  color: #fff;
+  letter-spacing: .02em;
+  margin: 0 0 12px;
+}
+.tok-card-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: rgba(220, 232, 255, .84);
+  margin: 0;
+}
+@media (max-width: 900px) {
+  .tok-fair-grid { grid-template-columns: 1fr; }
+  .tok-renounced-bar { flex-direction: column; text-align: center; }
+}
+
+/* ===== Bullrun Ecosystem: Classy Redesign ===== */
+.eco-section {
+  position: relative;
+}
+.eco-header {
+  text-align: center;
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.eco-pill {
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-family: var(--font-head);
+  font-weight: 600;
+  font-size: 11.5px;
+  letter-spacing: .22em;
+  color: #ffd34d;
+  background: rgba(255, 211, 77, .09);
+  border: 1px solid rgba(255, 211, 77, .3);
+}
+.eco-heading {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(26px, 3.5vw, 44px);
+  letter-spacing: -.02em;
+  color: #fff;
+  margin: 0;
+  text-wrap: balance;
+}
+.eco-intro-box {
+  max-width: 820px;
+  margin: 0 auto 40px;
+  padding: 20px 28px;
+  text-align: center;
+  border-radius: 18px;
+  background: linear-gradient(160deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .015)), rgba(4, 11, 30, .7);
+  border: 1px solid rgba(255, 211, 77, .22);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .4);
+}
+.eco-intro-box p {
+  font-size: clamp(15px, 1.35vw, 17px);
+  line-height: 1.7;
+  color: rgba(225, 235, 255, .88);
+  margin: 0;
+}
+.eco-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1140px;
+  margin: 0 auto 40px;
+}
+.eco-card {
+  position: relative;
+  border-radius: 24px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(165deg, rgba(255, 255, 255, .07), rgba(255, 255, 255, .015) 45%), rgba(4, 11, 30, .78);
+  border: 1px solid rgba(255, 211, 77, .3);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .1);
+  transition: transform .35s ease, border-color .35s ease, box-shadow .35s ease;
+}
+.eco-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 211, 77, .65);
+  box-shadow: 0 26px 65px rgba(0, 0, 0, .6), 0 0 35px rgba(255, 200, 50, .22);
+}
+.eco-coin-showcase {
+  position: relative;
+  width: 170px;
+  height: 170px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 20px;
+}
+.eco-coin-glow {
+  position: absolute;
+  inset: 10px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 211, 77, .25), transparent 70%);
+  filter: blur(12px);
+  pointer-events: none;
+}
+.eco-coin-img {
+  position: relative;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain;
+  transition: transform .4s ease;
+  filter: drop-shadow(0 10px 24px rgba(0, 0, 0, .6));
+}
+.eco-card:hover .eco-coin-img {
+  transform: scale(1.08);
+}
+.eco-card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  width: 100%;
+}
+.eco-ticker-badge {
+  font-family: var(--font-head);
+  font-size: 11px;
+  letter-spacing: .22em;
+  color: #ffd34d;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(255, 211, 77, .12);
+  border: 1px solid rgba(255, 211, 77, .28);
+  margin-bottom: 8px;
+}
+.eco-card-title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: .03em;
+  color: #fff;
+  margin: 0 0 10px;
+}
+.eco-card-desc {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: rgba(215, 225, 255, .82);
+  margin: 0 0 20px;
+  flex: 1;
+}
+.eco-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  width: 100%;
+}
+.eco-btn {
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-family: var(--font-head);
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: all .25s ease;
+}
+.eco-btn-main {
+  color: #1a0f00;
+  background: linear-gradient(180deg, #ffe680, #f5b301);
+  box-shadow: 0 0 14px rgba(255, 211, 77, .35);
+}
+.eco-btn-main:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(255, 211, 77, .6);
+  color: #000;
+}
+.eco-btn-sub {
+  color: #e0e8ff;
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(255, 211, 77, .25);
+}
+.eco-btn-sub:hover {
+  background: rgba(255, 211, 77, .15);
+  border-color: rgba(255, 211, 77, .5);
+  color: #ffd34d;
+  transform: translateY(-2px);
+}
+.eco-media {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+.eco-media-label {
+  font-family: var(--font-head);
+  font-size: 11.5px;
+  letter-spacing: .2em;
+  color: #ffd34d;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.eco-media-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+.eco-yt-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: rgba(255, 0, 0, .14);
+  border: 1px solid rgba(255, 80, 80, .35);
+  color: #fff;
+  font-family: var(--font-head);
+  font-size: 13px;
+  font-weight: 600;
+  transition: all .25s ease;
+}
+.eco-yt-btn:hover {
+  background: rgba(255, 0, 0, .25);
+  border-color: rgba(255, 100, 100, .6);
+  transform: translateY(-2px);
+  color: #fff;
+  box-shadow: 0 0 18px rgba(255, 50, 50, .35);
+}
+@media (max-width: 900px) {
+  .eco-grid { grid-template-columns: 1fr; max-width: 440px; }
+}
+
+/* ===== From Rugs to Riches: Modern Text Overlay ===== */
+#rugs {
+  position: relative;
+  background:
+    linear-gradient(180deg, rgba(3, 8, 24, .45) 0%, rgba(3, 8, 24, .12) 25%, rgba(3, 8, 24, .12) 75%, rgba(3, 8, 24, .55) 100%),
+    url("/kw/rugs-banner-new.jpg") center / cover no-repeat,
+    #030a1c !important;
+  padding: clamp(70px, 9vw, 120px) 0;
+}
+.riches-modern {
+  max-width: 820px;
+  margin: clamp(50px, 8vw, 100px) auto;
+  padding: clamp(26px, 3.5vw, 36px) clamp(24px, 4vw, 44px);
+  text-align: center;
+  border-radius: 24px;
+  background: rgba(3, 10, 28, 0.62);
+  border: 1px solid rgba(255, 211, 77, 0.35);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), 0 0 30px rgba(255, 200, 50, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+.riches-modern .riches-lead {
+  font-size: clamp(17px, 1.6vw, 21px);
+  line-height: 1.7;
+  color: #f0f4ff;
+  font-weight: 500;
+  margin: 0;
+}
+.riches-modern .riches-lead em {
+  color: #ffd34d;
+  font-style: normal;
+  font-weight: 700;
+}
+.riches-modern .riches-sub {
+  font-size: clamp(15px, 1.3vw, 17px);
+  line-height: 1.65;
+  color: rgba(220, 232, 255, 0.88);
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 211, 77, 0.18);
+}
+.riches-modern .riches-sub strong {
+  color: #ffe066;
+  letter-spacing: 0.03em;
+  font-weight: 800;
 }
