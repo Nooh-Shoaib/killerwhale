@@ -792,3 +792,26 @@
 .foot .disc { max-width: 900px; margin: 18px auto 0; padding: 18px 22px; border-radius: 16px; text-align: center;
   background: rgba(3, 10, 30, .72); border: 1px solid rgba(255, 211, 77, .25); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
 .foot .disc p { color: rgba(225, 232, 252, .85) !important; font-size: 13.5px; line-height: 1.65; text-shadow: 0 1px 3px rgba(0,0,0,.7); }
+
+/* ===== Mobile: pinned portrait backgrounds (full image, never over-zoomed on tall sections) ===== */
+@media (max-width: 700px) {
+  #community, #how-to-buy, #tokenomics, #burn, #security, #whales, #movement, #rugs, #ecosystem {
+    position: relative; isolation: isolate; clip-path: inset(0);
+    background: #040b1f !important;
+  }
+  #community::after, #how-to-buy::after, #tokenomics::after, #burn::after, #security::after,
+  #whales::after, #movement::after, #rugs::after, #ecosystem::after {
+    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 40%, rgba(3,8,24,.55)), var(--mbg) center / cover no-repeat;
+  }
+  #community, #security { --mbg: url("/kw/bg-mob-1.png"); }
+  #how-to-buy, #whales, #rugs { --mbg: url("/kw/bg-mob-2.png"); }
+  #movement { --mbg: url("/kw/bg-mob-3.png"); }
+  #tokenomics { --mbg: url("/kw/bg-whales-a.png"); }
+  #burn, #ecosystem { --mbg: url("/kw/bg-mob-4.png"); }
+}
+/* Header brand: fit on all phones */
+@media (max-width: 700px) {
+  .brand b { font-size: clamp(12px, 3.6vw, 18px) !important; letter-spacing: 0 !important; }
+  .brand small { font-size: 7.5px !important; }
+}
