@@ -663,7 +663,7 @@
   #whales     { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.55) 20%, rgba(3,8,24,.55) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-2.png") center / cover no-repeat, #040b1f !important; }
   #movement   { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-3.png") center / cover no-repeat, #040b1f !important; }
   .impact-sec { background: linear-gradient(180deg, rgba(3,8,24,.75), rgba(3,8,24,.6)), url("/kw/bg-mob-1.png") center / cover no-repeat, #040b1f !important; }
-  #rugs       { background: linear-gradient(180deg, rgba(3,8,24,.4), rgba(3,8,24,.15) 20%, rgba(3,8,24,.15) 80%, rgba(3,8,24,.55)), url("/kw/rugs-banner-new.jpg") center / cover no-repeat, #040b1f !important; }
+  #rugs       { background: linear-gradient(180deg, rgba(3,8,24,.4), rgba(3,8,24,.15) 20%, rgba(3,8,24,.15) 80%, rgba(3,8,24,.55)), url("/kw/rugs-banner-hd.jpg") center / cover no-repeat, #040b1f !important; }
 }
 
 /* Tokenomics legend: keep the number and the label from overlapping */
@@ -686,7 +686,7 @@
   #security   { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-1.png") !important; }
   #how-to-buy { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-2.png") !important; }
   #whales     { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-2.png") !important; }
-  #rugs       { background-image: linear-gradient(180deg, rgba(3,8,24,.35), rgba(3,8,24,.12) 25%, rgba(3,8,24,.15) 55%, #040b1f 80%), url("/kw/rugs-banner-new.jpg") !important; }
+  #rugs       { background-image: linear-gradient(180deg, rgba(3,8,24,.35), rgba(3,8,24,.12) 25%, rgba(3,8,24,.15) 55%, #040b1f 80%), url("/kw/rugs-banner-hd.jpg") !important; }
   #movement   { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-3.png") !important; }
   #burn       { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-4.png") !important; }
   #community, #how-to-buy, #burn, #security, #whales, #movement, #rugs { background-color: #040b1f !important; }
@@ -724,7 +724,7 @@
   #security   { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-1.png") !important; }
   #how-to-buy { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-2.png") !important; }
   #whales     { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-2.png") !important; }
-  #rugs       { background-image: linear-gradient(180deg, rgba(3,8,24,.35), rgba(3,8,24,.12) 30%, rgba(3,8,24,.15) 70%, rgba(3,8,24,.5)), url("/kw/rugs-banner-new.jpg") !important; }
+  #rugs       { background-image: linear-gradient(180deg, rgba(3,8,24,.35), rgba(3,8,24,.12) 30%, rgba(3,8,24,.15) 70%, rgba(3,8,24,.5)), url("/kw/rugs-banner-hd.jpg") !important; }
   #movement   { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-3.png") !important; }
   #burn       { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-4.png") !important; }
 }
@@ -742,7 +742,7 @@
   #rugs {
     background:
       linear-gradient(180deg, rgba(3,8,24,.4) 0%, rgba(3,8,24,.1) 25%, rgba(3,8,24,.1) 75%, rgba(3,8,24,.5) 100%),
-      url("/kw/rugs-banner-new.jpg") center / cover no-repeat,
+      url("/kw/rugs-banner-hd.jpg") center / cover no-repeat,
       #030a1c !important;
   }
 }
@@ -1215,7 +1215,7 @@
   position: relative;
   background:
     linear-gradient(180deg, rgba(3, 8, 24, .45) 0%, rgba(3, 8, 24, .12) 25%, rgba(3, 8, 24, .12) 75%, rgba(3, 8, 24, .55) 100%),
-    url("/kw/rugs-banner-new.jpg") center / cover no-repeat,
+    url("/kw/rugs-banner-hd.jpg") center / cover no-repeat,
     #030a1c !important;
   padding: clamp(70px, 9vw, 120px) 0;
 }

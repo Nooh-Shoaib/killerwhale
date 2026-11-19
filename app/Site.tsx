@@ -882,9 +882,7 @@ export default function Site() {
             </div>
             <Ext className="btn-buy small" href={BUY_URL}><Icon name="cart" size={28} /><span><b>BUY NOW</b></span></Ext>
             <div className="disc">
-              <p>The only function of the KLW KILLER WHALES or BULLRUN token, or BULLRUN NFTs, is to grant holders access to all future tokens and NFT collections.</p>
-              <p>Holding BRL should not be considered an investment. No statements made in this document, nor any BULLRUN communication channels, nor by any BULLRUN &ldquo;community members&rdquo; or holders, should be considered financial advice.</p>
-              <p>BRL holders should not expect any &ldquo;return on investment&rdquo;, nor that the &ldquo;BULLRUN team&rdquo; will work to provide value to their holdings.</p>
+              <p>The content provided on the KILLERWHALE.FUN website is intended solely for educational purposes. It is not to be construed as financial or investment advice. We strongly advise all users to conduct their own thorough research and due diligence before making any investment decisions in cryptocurrency projects. The responsibility for any financial actions taken based on the information provided on this website rests entirely with the individual user.</p>
             </div>
             <p className="copy">© {new Date().getFullYear()} KILLERWHALE.FUN</p>
           </div>
