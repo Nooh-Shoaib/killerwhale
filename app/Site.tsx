@@ -832,7 +832,7 @@ export default function Site() {
         </section>
 
         {/* TOKENOMICS BANNER */}
-        <section className="about-img" aria-label="KillerWhale tokenomics">
+        <section className="about-img htb-banner" aria-label="KillerWhale tokenomics">
           <Image src="/kw/tokenomics-banner.jpg" alt="KillerWhale tokenomics: total supply 44,440,000,000; no team tokens, no presale, no whitelist; 100% of tokens in the liquidity pool; LP locked for 100 years; 1% true burn; contract renounced" width={1600} height={900} sizes="100vw" />
         </section>
 
