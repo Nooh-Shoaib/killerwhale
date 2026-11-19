@@ -420,8 +420,8 @@
   text-align: center;
 }
 .journey-banner {
-  display: block; width: 100%; aspect-ratio: 1600 / 805;
-  background: url("/kw/journey-banner.webp") center top / 100% auto no-repeat, #020a1c;
+  display: block; width: 100%; aspect-ratio: 1365 / 768;
+  background: url("/kw/journey-banner-bright.jpg") center top / 100% auto no-repeat, #020a1c;
 }
 .journey-text {
   position: relative; max-width: 1100px; margin: 0 auto;
@@ -1337,4 +1337,11 @@
 /* How-to-buy banner: hidden on mobile */
 @media (max-width: 700px) {
   .htb-banner { display: none !important; }
+}
+
+/* Footer: whale treasure background (gold wave ::before/::after kept) */
+.foot {
+  background:
+    linear-gradient(180deg, rgba(2, 6, 20, .55) 0%, rgba(2, 6, 20, .35) 35%, rgba(2, 6, 20, .6) 75%, rgba(2, 6, 20, .85) 100%),
+    url("/kw/rugs-banner-hd.jpg") center / cover no-repeat, #02050f !important;
 }

@@ -628,7 +628,7 @@ export default function Site() {
                 There&rsquo;s a place for everyone, and <em>every role adds value</em> to the community.
               </p>
               <p className="comm-close comm-end">
-                Whether you are a content creator, a community leader, a social media influencer, or a positive individual who enjoys sharing and educating on their experiences, all these in the spirit of decentralisation.
+                Whether you are a content creator, a community leader, a social media influencer, or a positive individual who enjoys sharing and educating on their experiences, all these in the spirit of decentralization.
                 <strong>KILLERWHALE BULLRUN COMMUNITY IS A MOVEMENT.</strong>
               </p>
             </div>
@@ -787,7 +787,7 @@ export default function Site() {
               <ul className="legend">
                 <li><i style={{ background: "linear-gradient(135deg,#fff3a8,#ffc629,#b8860b)" }} /><b data-count="100" data-suffix="%">0%</b><span>Token supply in the Liquidity Pool</span></li>
                 <li><i style={{ background: "linear-gradient(135deg,#ffd36b,#ff5a00)" }} /><b data-count="1" data-suffix="%">0%</b><span>True Burn on every buy &amp; sell</span></li>
-                <li><i className="hollow" /><b>0%</b><span>Team tokens · Presale · White list</span></li>
+                <li><i className="hollow" /><b>0%</b><span>Team tokens · Presale · Whitelist</span></li>
                 <li><i style={{ background: "#2a5bd7" }} /><b>100Y</b><span>LP locked for 100 years</span></li>
               </ul>
             </div>
@@ -802,7 +802,7 @@ export default function Site() {
             {/* SECURITY ANNOUNCEMENT BANNER */}
             <div className="tok-renounced-bar reveal">
               <span className="tok-shield-ic"><Icon name="shield" size={24} /></span>
-              <p>The Tax Wallet Has Been Blacklisted, And The Contract Has Been Renounced. Preventing anyone From Rescuing the tax wallet From the Blacklist.</p>
+              <p>The Tax Wallet Has Been Blacklisted And The Contract Has Been Renounced, Preventing Anyone From Rescuing The Tax Wallet From The Blacklist.</p>
             </div>
 
             {/* HIGH QUALITY LUXURY CARDS */}
@@ -842,9 +842,9 @@ export default function Site() {
             <SecHead title="SECURITY" sub="SAFE AND SECURE" />
             <div className="stats">
               {[
-                ["lock", "LP LOCKED FOR 100 YEARS", "The Tax Wallet Has Been Blacklisted and locked for 100 years, preventing anyone from rescuing the liquidity tax wallet, making BULLRUN Ecosystem SAFE, AND SECURE"],
+                ["lock", "LP LOCKED FOR 100 YEARS", "The Tax Wallet Has Been Blacklisted and locked for 100 years, preventing anyone from rescuing the liquidity tax wallet, making the BULLRUN Ecosystem SAFE AND SECURE"],
                 ["fire", "1% TRUE BURN", "The True Burn feature burns tokens, with every 1% buy and 1% sell, from the total supply. Burning reduces the supply and increases the Token Value. Scarcity in token supply causes Hyper-Deflation."],
-                ["shield", "CONTRACT RENOUNCED", "Renouncing a smart contract means that the contract creator will no longer have control over it. So no one can mint new tokens, rise taxes, blacklist wallets, or other dangerous contract functions for investors and holders."],
+                ["shield", "CONTRACT RENOUNCED", "Renouncing a smart contract means that the contract creator will no longer have control over it. So no one can mint new tokens, raise taxes, blacklist wallets, or use other dangerous contract functions for investors and holders."],
               ].map(([ic, t, d], i) => (
                 <div className="stat reveal tilt" key={t} style={{ transitionDelay: `${i * 0.12}s` }}>
                   <span className="feat-ic"><Icon name={ic as IconName} size={28} /></span><h3>{t}</h3><span>{d}</span>
