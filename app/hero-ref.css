@@ -1343,7 +1343,7 @@
 .foot {
   background:
     linear-gradient(180deg, rgba(2, 6, 20, .55) 0%, rgba(2, 6, 20, .35) 35%, rgba(2, 6, 20, .6) 75%, rgba(2, 6, 20, .85) 100%),
-    url("/kw/rugs-banner-hd.jpg") center / cover no-repeat, #02050f !important;
+    url("/kw/footer-orca-bg.jpg") center / cover no-repeat, #02050f !important;
 }
 
 /* Footer on mobile: portrait background instead of the wide desktop image */
