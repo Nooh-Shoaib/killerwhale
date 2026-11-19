@@ -1399,7 +1399,7 @@
 #how-to-buy .htb-step:nth-child(4) .htb-card::after { animation-delay: 3.6s; }
 
 /* mobile: vertical line draws top-to-bottom */
-@media (max-width: 760px) {
+@media (max-width: 600px) {
   #how-to-buy .htb::before { transform: scaleY(0); transform-origin: center top; }
   #how-to-buy .htb.in::before { transform: scaleY(1); }
 }
