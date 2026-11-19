@@ -1333,3 +1333,8 @@
   #tokenomics, #ecosystem { background-position: center, center bottom !important; }
   #how-to-buy, #community { background-position: center, center center !important; }
 }
+
+/* How-to-buy banner: hidden on mobile */
+@media (max-width: 700px) {
+  .htb-banner { display: none !important; }
+}

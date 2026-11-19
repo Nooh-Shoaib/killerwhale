@@ -734,7 +734,7 @@ export default function Site() {
         </section>
 
         {/* HOW TO BUY BANNER */}
-        <section className="about-img" aria-label="How to buy KillerWhale">
+        <section className="about-img htb-banner" aria-label="How to buy KillerWhale">
           <Image src="/kw/how-to-buy-banner-2.jpg" alt="How to buy KillerWhale: 1) download MetaMask, 2) fund your wallet with ETH, 3) connect to Uniswap and paste the token address, 4) swap ETH for KillerWhale with 2% slippage" width={1600} height={600} sizes="100vw" />
         </section>
 
