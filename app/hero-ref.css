@@ -840,9 +840,9 @@
   #community { --mbg: url("/kw/social-network-banner-mobile.png"); }
   #security { --mbg: url("/kw/bg-mob-1.png"); }
   #how-to-buy, #whales { --mbg: url("/kw/bg-mob-2.png"); }
-  #rugs { --mbg: url("/kw/rugs-banner-new.jpg"); }
+  #rugs { --mbg: url("/kw/bg-mob-2.png"); }
   #movement { --mbg: url("/kw/bg-mob-3.png"); }
-  #tokenomics { --mbg: url("/kw/tokenomics-bg-new.jpg"); }
+  #tokenomics { --mbg: url("/kw/bg-mob-3.png"); }
   #burn, #ecosystem { --mbg: url("/kw/bg-mob-4.png"); }
 }
 /* Header brand: fit on all phones */
@@ -977,6 +977,7 @@
   color: #fff;
   letter-spacing: .02em;
   margin: 0 0 12px;
+  min-height: 48px;
 }
 .tok-card-desc {
   font-size: 14px;
@@ -1268,4 +1269,67 @@
   #community .comm-close { font-size: 15px; }
   #community .socials { gap: 10px; margin-top: 24px; }
   #community .socials .btn-small { flex: 1 1 calc(50% - 10px); max-width: 180px; text-align: center; justify-content: center; }
+}
+
+/* ===== Security: colorful, eye-catching ===== */
+@media (min-width: 761px) {
+  #security {
+    background:
+      radial-gradient(ellipse 60% 50% at 15% 30%, rgba(0, 200, 255, .22), transparent 70%),
+      radial-gradient(ellipse 50% 45% at 85% 70%, rgba(255, 90, 40, .2), transparent 70%),
+      radial-gradient(ellipse 45% 40% at 50% 15%, rgba(255, 200, 40, .18), transparent 70%),
+      linear-gradient(180deg, rgba(3, 8, 24, .75) 0%, rgba(3, 8, 24, .2) 22%, rgba(3, 8, 24, .25) 78%, rgba(3, 8, 24, .85) 100%),
+      url("/kw/bg-whales-b.png") center / cover no-repeat, #040b1f !important;
+  }
+}
+#security .stat { --acc: #22d3ee; --acc2: #3b82f6; }
+#security .stat:nth-child(2) { --acc: #ff8a1f; --acc2: #ff2d55; }
+#security .stat:nth-child(3) { --acc: #34f5a0; --acc2: #10b981; }
+#security .stat {
+  position: relative; overflow: hidden;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--acc) 18%, rgba(8, 14, 36, .78)), rgba(8, 14, 36, .82) 55%) !important;
+  border: 1px solid color-mix(in srgb, var(--acc) 55%, transparent) !important;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.04) inset, 0 18px 50px -18px color-mix(in srgb, var(--acc) 70%, transparent), 0 0 40px -10px color-mix(in srgb, var(--acc) 35%, transparent) !important;
+  backdrop-filter: blur(10px);
+  transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease;
+}
+#security .stat::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px;
+  background: linear-gradient(90deg, var(--acc), var(--acc2));
+  box-shadow: 0 0 18px var(--acc);
+}
+#security .stat:hover {
+  transform: translateY(-8px);
+  border-color: var(--acc) !important;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.06) inset, 0 28px 70px -18px var(--acc), 0 0 60px -6px color-mix(in srgb, var(--acc) 55%, transparent) !important;
+}
+#security .stat .feat-ic {
+  background: linear-gradient(135deg, var(--acc), var(--acc2)) !important;
+  color: #fff !important;
+  box-shadow: 0 8px 26px -4px var(--acc), 0 0 0 4px color-mix(in srgb, var(--acc) 22%, transparent) !important;
+}
+#security .stat h3 {
+  background: linear-gradient(90deg, #fff, var(--acc));
+  -webkit-background-clip: text; background-clip: text; color: transparent !important;
+}
+#security .stat > span:last-child { color: rgba(225, 235, 255, .88) !important; }
+
+/* Rugs to Riches: mobile portrait background (overrides desktop banner above) */
+@media (max-width: 700px) {
+  #rugs { background: #040b1f !important; }
+}
+
+/* Long portrait mobile bg for these sections (scrolls with the section, fills width) */
+@media (max-width: 700px) {
+  #how-to-buy, #tokenomics, #ecosystem, #community {
+    clip-path: none !important; isolation: auto !important;
+    background: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.3) 30%, rgba(3,8,24,.35) 70%, rgba(3,8,24,.6)), url("/kw/mobile-long-bg.jpg") center top / cover no-repeat, #040b1f !important;
+  }
+  #how-to-buy::after, #tokenomics::after, #ecosystem::after, #community::after { content: none !important; display: none !important; }
+}
+
+/* Tokenomics mobile: anchor long bg to the bottom */
+@media (max-width: 700px) {
+  #tokenomics, #ecosystem { background-position: center, center bottom !important; }
+  #how-to-buy, #community { background-position: center, center center !important; }
 }

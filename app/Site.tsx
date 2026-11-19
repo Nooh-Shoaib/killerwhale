@@ -814,10 +814,10 @@ export default function Site() {
                 <p className="tok-card-desc">Developers received zero free token allocations. There was no private sale or whitelist advantage prior to launch, ensuring complete fairness for every investor from day one.</p>
               </div>
 
-              <div className="tok-fair-card tok-fair-card-highlight reveal tilt" style={{ transitionDelay: ".12s" }}>
+              <div className="tok-fair-card reveal tilt" style={{ transitionDelay: ".12s" }}>
                 <span className="tok-card-ic"><Icon name="drop" size={24} /></span>
-                <b className="tok-big-pct gold-text" data-count="100" data-suffix="%">0%</b>
-                <h4>OF KILLER WHALE TOKENS TO LIQUIDITY POOL</h4>
+                <span className="tok-card-kicker">LIQUIDITY ALLOCATION</span>
+                <h4>100% OF TOKENS TO LIQUIDITY POOL</h4>
                 <p className="tok-card-desc">100% of all tokens were paired directly into the public Liquidity Pool at launch, creating the deepest possible trading floor and empowering holders to exit or enter freely.</p>
               </div>
 
