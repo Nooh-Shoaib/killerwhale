@@ -501,6 +501,20 @@ export default function Site() {
           </div>
         </div>
 
+        {/* INTRO: DECENTRALIZED COMMUNITY TOKEN */}
+        <section className="klw-intro" aria-labelledby="klw-intro-title">
+          <div className="wrap">
+            <div className="klw-intro-card reveal">
+              <h2 id="klw-intro-title" className="klw-intro-title">
+                KILLER WHALE <span className="gold-text">A Decentralized Community Token</span>
+              </h2>
+              <p>
+                <b>KILLER WHALE (KLW)</b> is a groundbreaking cryptocurrency that aims to revolutionize the token landscape on the <b>Ethereum blockchain</b>. It is fully dedicated to creating a community centered around crypto whales, individuals who hold substantial amounts of cryptocurrencies. With <b>zero pre-sale</b> and <b>no allocated team tokens</b>, KLW emphasizes transparency and decentralization, ensuring that the community plays a crucial role in its governance and direction. A significant feature of KILLER WHALE is its deflationary mechanism, which utilizes a <b>1% burning tax</b> on transactions, thereby gradually reducing the total supply while enhancing liquidity.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* JOURNEY */}
         <section className="journey-sec">
           <h2 className="journey-text reveal tilt glow-box">

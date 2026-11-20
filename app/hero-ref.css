@@ -1432,3 +1432,45 @@
   .foot .disc-title::before, .foot .disc-title::after { width: 28px; }
   .foot .disc p { font-size: 14.5px; line-height: 1.7; }
 }
+
+/* ===== Intro: decentralized community token (after hero) ===== */
+.klw-intro {
+  position: relative; padding: clamp(56px, 7vw, 96px) 0;
+  background:
+    radial-gradient(ellipse 60% 70% at 50% 0%, rgba(255, 196, 0, .12), transparent 70%),
+    linear-gradient(180deg, #030a1c, #061536 50%, #030a1c);
+}
+.klw-intro-card {
+  max-width: 980px; margin: 0 auto; text-align: center;
+  padding: clamp(28px, 4vw, 48px) clamp(22px, 4.5vw, 56px); border-radius: 24px;
+  background: linear-gradient(160deg, rgba(255, 211, 77, .07), rgba(6, 14, 38, .85) 45%);
+  border: 1px solid rgba(255, 211, 77, .3);
+  box-shadow: 0 30px 70px -30px rgba(0, 0, 0, .8), 0 0 50px -20px rgba(255, 196, 0, .35);
+}
+.klw-intro-pill {
+  display: inline-block; padding: 7px 18px; border-radius: 999px;
+  font-family: var(--font-head); font-size: 12px; font-weight: 700; letter-spacing: .24em; color: #ffd34d;
+  border: 1px solid rgba(255, 211, 77, .45); background: rgba(255, 211, 77, .08);
+}
+.klw-intro-title {
+  margin: 0 0 22px; font-family: var(--font-display); font-weight: 800; line-height: 1.12;
+  font-size: clamp(26px, 3.6vw, 44px); color: #fff; text-transform: uppercase; letter-spacing: -.01em;
+}
+.klw-intro-title .gold-text { display: block; font-size: .72em; margin-top: 6px; }
+.klw-intro-card p { margin: 0; color: rgba(230, 238, 255, .9); font-size: clamp(15px, 1.25vw, 17.5px); line-height: 1.8; }
+.klw-intro-card p b { color: #ffd34d; font-weight: 700; }
+
+/* Intro section: background banners */
+.klw-intro {
+  background:
+    linear-gradient(180deg, rgba(3, 10, 28, .85) 0%, rgba(3, 10, 28, .45) 25%, rgba(3, 10, 28, .45) 75%, rgba(3, 10, 28, .9) 100%),
+    url("/kw/whales-bg.webp") center / cover no-repeat, #030a1c;
+}
+.klw-intro-card { background: linear-gradient(160deg, rgba(255, 211, 77, .08), rgba(4, 12, 34, .82) 45%); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+@media (max-width: 700px) {
+  .klw-intro {
+    background:
+      linear-gradient(180deg, rgba(3, 10, 28, .8) 0%, rgba(3, 10, 28, .4) 25%, rgba(3, 10, 28, .45) 75%, rgba(3, 10, 28, .9) 100%),
+      url("/kw/bg-mob-4.png") center / cover no-repeat, #030a1c;
+  }
+}
