@@ -735,7 +735,7 @@ export default function Site() {
 
         {/* HOW TO BUY BANNER */}
         <section className="about-img htb-banner" aria-label="How to buy KillerWhale">
-          <Image src="/kw/how-to-buy-banner-3.jpg" alt="How to buy KillerWhale token: 01 get a MetaMask wallet, 02 fund it with ETH, 03 connect to Uniswap, 04 swap ETH for KLW. 1% transaction tax, set slippage to 2%. Always verify the contract address and never share your seed phrase." width={1600} height={898} sizes="100vw" />
+          <Image src="/kw/how-to-buy-banner-4.jpg" alt="How to buy KillerWhale token: 1) get a wallet such as MetaMask, 2) fund it with ETH, 3) connect to Uniswap and paste the KILLERWHALE contract address, 4) swap ETH for KLW with 2% slippage (1% tax). KLW contract address 0x4583cE1d1C832dE46bC89869C16F73B49eF50F82" width={1536} height={1024} sizes="100vw" />
         </section>
 
         {/* BURN */}
@@ -761,7 +761,7 @@ export default function Site() {
         {/* TOKENOMICS INFOGRAPHICS (desktop only) */}
         <section className="about-img tok-info" aria-label="KillerWhale tokenomics and security overview">
           <Image className="img-desk" src="/kw/tokenomics-info-1.png" alt="KillerWhale tokenomics: 44,440,000,000 total supply, 100% of supply in the liquidity pool, 1% true burn on every buy and sell, liquidity locked 100 years, no team tokens, no presale, no whitelist, contract renounced" width={1600} height={900} sizes="100vw" />
-          <Image className="img-mob" src="/kw/tokenomics-info-mobile.png" alt="KillerWhale tokenomics: 44,440,000,000 total supply, 100% of supply in the liquidity pool, 1% true burn on every buy and sell, liquidity locked 100 years, no team tokens, no presale, no whitelist, tax wallet and contract locked and renounced" width={941} height={1672} sizes="100vw" />
+          <Image className="img-mob" src="/kw/tokenomics-info-mobile-2.png" alt="KillerWhale tokenomics: 44,440,000,000 KLW total supply, liquidity locked for 100 years, 100% liquidity-pool allocation, 1% true burn on every buy and sell, 0% team tokens, 0% presale, tax wallet blacklisted, contract renounced, 100% community driven and decentralized" width={1024} height={1536} sizes="100vw" />
         </section>
 
         {/* TOKENOMICS */}
