@@ -701,6 +701,11 @@ export default function Site() {
           </div>
         </section>
 
+        {/* HOW TO BUY BANNER */}
+        <section className="about-img htb-banner" aria-label="How to buy KillerWhale">
+          <Image src="/kw/how-to-buy-banner-4.jpg" alt="How to buy KillerWhale token: 1) get a wallet such as MetaMask, 2) fund it with ETH, 3) connect to Uniswap and paste the KILLERWHALE contract address, 4) swap ETH for KLW with 2% slippage (1% tax). KLW contract address 0x4583cE1d1C832dE46bC89869C16F73B49eF50F82" width={1536} height={1024} sizes="100vw" />
+        </section>
+
         {/* HOW TO BUY */}
         <section id="how-to-buy" className="block alt">
           <div className="wrap">
@@ -731,11 +736,6 @@ export default function Site() {
               <Ext className="btn-buy small" href={BUY_URL}><Icon name="cart" size={28} /><span><b>BUY KILLERWHALE</b></span></Ext>
             </div>
           </div>
-        </section>
-
-        {/* HOW TO BUY BANNER */}
-        <section className="about-img htb-banner" aria-label="How to buy KillerWhale">
-          <Image src="/kw/how-to-buy-banner-4.jpg" alt="How to buy KillerWhale token: 1) get a wallet such as MetaMask, 2) fund it with ETH, 3) connect to Uniswap and paste the KILLERWHALE contract address, 4) swap ETH for KLW with 2% slippage (1% tax). KLW contract address 0x4583cE1d1C832dE46bC89869C16F73B49eF50F82" width={1536} height={1024} sizes="100vw" />
         </section>
 
         {/* BURN */}
