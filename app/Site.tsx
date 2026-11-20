@@ -735,7 +735,7 @@ export default function Site() {
 
         {/* HOW TO BUY BANNER */}
         <section className="about-img htb-banner" aria-label="How to buy KillerWhale">
-          <Image src="/kw/how-to-buy-banner-2.jpg" alt="How to buy KillerWhale: 1) download MetaMask, 2) fund your wallet with ETH, 3) connect to Uniswap and paste the token address, 4) swap ETH for KillerWhale with 2% slippage" width={1600} height={600} sizes="100vw" />
+          <Image src="/kw/how-to-buy-banner-3.jpg" alt="How to buy KillerWhale token: 01 get a MetaMask wallet, 02 fund it with ETH, 03 connect to Uniswap, 04 swap ETH for KLW. 1% transaction tax, set slippage to 2%. Always verify the contract address and never share your seed phrase." width={1600} height={898} sizes="100vw" />
         </section>
 
         {/* BURN */}
@@ -838,11 +838,6 @@ export default function Site() {
           </div>
         </section>
 
-        {/* TOKENOMICS BANNER */}
-        <section className="about-img htb-banner" aria-label="KillerWhale tokenomics">
-          <Image src="/kw/tokenomics-banner.jpg" alt="KillerWhale tokenomics: total supply 44,440,000,000; no team tokens, no presale, no whitelist; 100% of tokens in the liquidity pool; LP locked for 100 years; 1% true burn; contract renounced" width={1600} height={900} sizes="100vw" />
-        </section>
-
         {/* SECURITY */}
         <section id="security" className="block alt">
           <div className="wrap">
@@ -889,6 +884,7 @@ export default function Site() {
             </div>
             <Ext className="btn-buy small" href={BUY_URL}><Icon name="cart" size={28} /><span><b>BUY NOW</b></span></Ext>
             <div className="disc">
+              <h3 className="disc-title">Disclaimer</h3>
               <p>The content provided on the KILLERWHALE.FUN website is intended solely for educational purposes. It is not to be construed as financial or investment advice. We strongly advise all users to conduct their own thorough research and due diligence before making any investment decisions in cryptocurrency projects. The responsibility for any financial actions taken based on the information provided on this website rests entirely with the individual user.</p>
             </div>
             <p className="copy">© {new Date().getFullYear()} KILLERWHALE.FUN</p>
