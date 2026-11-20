@@ -1479,7 +1479,7 @@
 .intro-journey {
   background:
     linear-gradient(180deg, rgba(3, 10, 28, .85) 0%, rgba(3, 10, 28, .4) 18%, rgba(3, 10, 28, .4) 82%, rgba(3, 10, 28, .9) 100%),
-    url("/kw/whales-bg.webp") center / cover no-repeat, #030a1c;
+    url("/kw/intro-orca-anim.gif") center / cover no-repeat, #030a1c;
 }
 .intro-journey .klw-intro, .intro-journey .journey-sec { background: transparent !important; }
 .intro-journey .klw-intro { padding-bottom: clamp(20px, 3vw, 40px); }
@@ -1487,7 +1487,7 @@
   .intro-journey {
     background:
       linear-gradient(180deg, rgba(3, 10, 28, .8) 0%, rgba(3, 10, 28, .4) 18%, rgba(3, 10, 28, .45) 82%, rgba(3, 10, 28, .9) 100%),
-      url("/kw/bg-mob-4.png") center / cover no-repeat, #030a1c;
+      url("/kw/intro-orca-mobile.png") center / cover no-repeat, #030a1c;
   }
 }
 
