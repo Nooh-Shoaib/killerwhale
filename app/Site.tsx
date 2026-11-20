@@ -501,6 +501,8 @@ export default function Site() {
           </div>
         </div>
 
+        {/* INTRO + JOURNEY share one background */}
+        <div className="intro-journey">
         {/* INTRO: DECENTRALIZED COMMUNITY TOKEN */}
         <section className="klw-intro" aria-labelledby="klw-intro-title">
           <div className="wrap">
@@ -524,6 +526,7 @@ export default function Site() {
             <span className="jw"> IN THE CRYPTO SPACE.</span>
           </h2>
         </section>
+        </div>
         <section className="journey-banner" role="img" aria-label="We don't follow the market – we are the market. KLW whales riding jet skis." />
 
         {/* IMPACT LINE */}

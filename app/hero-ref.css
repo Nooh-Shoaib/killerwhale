@@ -1474,3 +1474,27 @@
       url("/kw/bg-mob-4.png") center / cover no-repeat, #030a1c;
   }
 }
+
+/* Intro + Journey: one shared background */
+.intro-journey {
+  background:
+    linear-gradient(180deg, rgba(3, 10, 28, .85) 0%, rgba(3, 10, 28, .4) 18%, rgba(3, 10, 28, .4) 82%, rgba(3, 10, 28, .9) 100%),
+    url("/kw/whales-bg.webp") center / cover no-repeat, #030a1c;
+}
+.intro-journey .klw-intro, .intro-journey .journey-sec { background: transparent !important; }
+.intro-journey .klw-intro { padding-bottom: clamp(20px, 3vw, 40px); }
+@media (max-width: 700px) {
+  .intro-journey {
+    background:
+      linear-gradient(180deg, rgba(3, 10, 28, .8) 0%, rgba(3, 10, 28, .4) 18%, rgba(3, 10, 28, .45) 82%, rgba(3, 10, 28, .9) 100%),
+      url("/kw/bg-mob-4.png") center / cover no-repeat, #030a1c;
+  }
+}
+
+/* Intro card: wider than the Journey box + larger text */
+.klw-intro-card { max-width: 1200px; padding: clamp(32px, 4.5vw, 60px) clamp(22px, 5vw, 72px); }
+.klw-intro-title { font-size: clamp(30px, 4.4vw, 58px); margin-bottom: 26px; }
+.klw-intro-card p { font-size: clamp(16.5px, 1.55vw, 22px); line-height: 1.75; color: #eef3ff; }
+@media (max-width: 700px) {
+  .klw-intro-card p { font-size: 16.5px; line-height: 1.7; }
+}
