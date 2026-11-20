@@ -760,7 +760,6 @@ export default function Site() {
 
         {/* TOKENOMICS INFOGRAPHICS (desktop only) */}
         <section className="about-img tok-info" aria-label="KillerWhale tokenomics and security overview">
-          <Image className="img-desk" src="/kw/tokenomics-info-2.png" alt="KillerWhale security: LP locked for 100 years, tax wallet renounced, blacklisted and locked, 1% true burn on buy and sell, contract renounced, fully decentralized and community driven" width={1600} height={900} sizes="100vw" />
           <Image className="img-desk" src="/kw/tokenomics-info-1.png" alt="KillerWhale tokenomics: 44,440,000,000 total supply, 100% of supply in the liquidity pool, 1% true burn on every buy and sell, liquidity locked 100 years, no team tokens, no presale, no whitelist, contract renounced" width={1600} height={900} sizes="100vw" />
           <Image className="img-mob" src="/kw/tokenomics-info-mobile.png" alt="KillerWhale tokenomics: 44,440,000,000 total supply, 100% of supply in the liquidity pool, 1% true burn on every buy and sell, liquidity locked 100 years, no team tokens, no presale, no whitelist, tax wallet and contract locked and renounced" width={941} height={1672} sizes="100vw" />
         </section>
