@@ -507,12 +507,14 @@ export default function Site() {
               <h2 id="klw-intro-title" className="klw-intro-title">
                 KILLER WHALE <span className="gold-text">A Decentralized Community Token</span>
               </h2>
-              <p>
-                <b>KILLER WHALE (KLW)</b> is a groundbreaking cryptocurrency that aims to revolutionize the token landscape on the <b>Ethereum blockchain</b>. It is fully dedicated to creating a community centered around crypto whales, individuals who hold substantial amounts of cryptocurrencies. With <b>zero pre-sale</b> and <b>no allocated team tokens</b>, KLW emphasizes transparency and decentralization, ensuring that the community plays a crucial role in its governance and direction. A significant feature of KILLER WHALE is its deflationary mechanism, which utilizes a <b>1% burning tax</b> on transactions, thereby gradually reducing the total supply while enhancing liquidity.
-              </p>
-              <p>
-                The token is designed to promote a vibrant ecosystem known as the <b>Bullrun</b>, where community members can thrive together. Liquidity is a key element of this ecosystem, as <b>100% of the KLW token supply</b> is locked in the liquidity pool, providing a stable foundation for trading while allowing participants peace of mind. The liquidity pool is <b>secured for 100 years</b>, ensuring the ecosystem remains robust and self-sufficient, a vital aspect for investors and traders alike. This innovative approach underscores KILLER WHALE&apos;s commitment to fostering a sustainable environment for all community members.
-              </p>
+              <div className="klw-intro-cols">
+                <p>
+                  <b>KILLER WHALE (KLW)</b> is a groundbreaking cryptocurrency that aims to revolutionize the token landscape on the <b>Ethereum blockchain</b>. It is fully dedicated to creating a community centered around crypto whales, individuals who hold substantial amounts of cryptocurrencies. With <b>zero pre-sale</b> and <b>no allocated team tokens</b>, KLW emphasizes transparency and decentralization, ensuring that the community plays a crucial role in its governance and direction. A significant feature of KILLER WHALE is its deflationary mechanism, which utilizes a <b>1% burning tax</b> on transactions, thereby gradually reducing the total supply while enhancing liquidity.
+                </p>
+                <p>
+                  The token is designed to promote a vibrant ecosystem known as the <b>Bullrun</b>, where community members can thrive together. Liquidity is a key element of this ecosystem, as <b>100% of the KLW token supply</b> is locked in the liquidity pool, providing a stable foundation for trading while allowing participants peace of mind. The liquidity pool is <b>secured for 100 years</b>, ensuring the ecosystem remains robust and self-sufficient, a vital aspect for investors and traders alike. This innovative approach underscores KILLER WHALE&apos;s commitment to fostering a sustainable environment for all community members.
+                </p>
+              </div>
             </div>
           </div>
         </section>
@@ -530,9 +532,14 @@ export default function Site() {
               <h2 id="klw-mission-title" className="klw-intro-title">
                 OUR MISSION <span className="gold-text">Uniting the Top 1% of Crypto Investors</span>
               </h2>
-              <p>
-                <b>KILLER WHALE</b> takes pride in its mission to gather the <b>top 1% of crypto investors</b> and create a dedicated collective that influences market trends and drives prices upward. The whales, often regarded as the <b>silent force</b> in the cryptocurrency realm, wield the power to influence market movements, making their collective actions crucial to the stability and growth of the cryptocurrency market. Overall, <b>KILLER WHALE (KLW)</b> represents not just a token but a <b>movement</b> that seeks to unify its holders under the principles of shared responsibility and strategic investment, carving a significant niche within the ever-evolving crypto landscape.
-              </p>
+              <div className="klw-intro-cols">
+                <p>
+                  <b>KILLER WHALE</b> takes pride in its mission to gather the <b>top 1% of crypto investors</b> and create a dedicated collective that influences market trends and drives prices upward. The whales, often regarded as the <b>silent force</b> in the cryptocurrency realm, wield the power to influence market movements, making their collective actions crucial to the stability and growth of the cryptocurrency market.
+                </p>
+                <p>
+                  Overall, <b>KILLER WHALE (KLW)</b> represents not just a token but a <b>movement</b> that seeks to unify its holders under the principles of shared responsibility and strategic investment, carving a significant niche within the ever-evolving crypto landscape.
+                </p>
+              </div>
             </div>
           </div>
         </section>
