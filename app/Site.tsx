@@ -532,14 +532,9 @@ export default function Site() {
               <h2 id="klw-mission-title" className="klw-intro-title">
                 OUR MISSION <span className="gold-text">Uniting the Top 1% of Crypto Investors</span>
               </h2>
-              <div className="klw-intro-cols">
-                <p>
-                  <b>KILLER WHALE</b> takes pride in its mission to gather the <b>top 1% of crypto investors</b> and create a dedicated collective that influences market trends and drives prices upward. The whales, often regarded as the <b>silent force</b> in the cryptocurrency realm, wield the power to influence market movements, making their collective actions crucial to the stability and growth of the cryptocurrency market.
-                </p>
-                <p>
-                  Overall, <b>KILLER WHALE (KLW)</b> represents not just a token but a <b>movement</b> that seeks to unify its holders under the principles of shared responsibility and strategic investment, carving a significant niche within the ever-evolving crypto landscape.
-                </p>
-              </div>
+              <p>
+                <b>KILLER WHALE</b> takes pride in its mission to gather the <b>top 1% of crypto investors</b> and create a dedicated collective that influences market trends and drives prices upward. The whales, often regarded as the <b>silent force</b> in the cryptocurrency realm, wield the power to influence market movements, making their collective actions crucial to the stability and growth of the cryptocurrency market. Overall, <b>KILLER WHALE (KLW)</b> represents not just a token but a <b>movement</b> that seeks to unify its holders under the principles of shared responsibility and strategic investment, carving a significant niche within the ever-evolving crypto landscape.
+              </p>
             </div>
           </div>
         </section>
@@ -763,7 +758,7 @@ export default function Site() {
 
         {/* TOKENOMICS INFOGRAPHICS (desktop only) */}
         <section className="about-img tok-info" aria-label="KillerWhale tokenomics and security overview">
-          <Image className="img-desk" src="/kw/tokenomics-info-1.png" alt="KillerWhale tokenomics: 44,440,000,000 total supply, 100% of supply in the liquidity pool, 1% true burn on every buy and sell, liquidity locked 100 years, no team tokens, no presale, no whitelist, contract renounced" width={1600} height={900} sizes="100vw" />
+          <Image className="img-desk" src="/kw/tokenomics-info-3.jpg" alt="KillerWhale tokenomics: 44,440,000,000 KLW total supply, 100% liquidity-pool allocation, 1% true burn on every buy and sell, liquidity locked for 100 years, 0% team tokens, 0% presale, 0% whitelist, tax wallet blacklisted, smart contract renounced, 100% community driven, decentralized and transparent" width={1600} height={898} sizes="100vw" />
           <Image className="img-mob" src="/kw/tokenomics-info-mobile-2.png" alt="KillerWhale tokenomics: 44,440,000,000 KLW total supply, liquidity locked for 100 years, 100% liquidity-pool allocation, 1% true burn on every buy and sell, 0% team tokens, 0% presale, tax wallet blacklisted, contract renounced, 100% community driven and decentralized" width={1024} height={1536} sizes="100vw" />
         </section>
 

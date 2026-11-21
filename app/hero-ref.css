@@ -1569,3 +1569,5 @@
 @media (max-width: 700px) {
   .klw-intro .wrap { max-width: none !important; padding-left: 14px; padding-right: 14px; }
 }
+.klw-mission .klw-intro-card p { font-size: clamp(19px, 1.75vw, 27px); line-height: 1.7; }
+@media (max-width: 700px) { .klw-mission .klw-intro-card p { font-size: 18.5px; } }
