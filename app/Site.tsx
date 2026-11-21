@@ -529,6 +529,20 @@ export default function Site() {
             <span className="jw"> IN THE CRYPTO SPACE.</span>
           </h2>
         </section>
+
+        {/* MISSION: TOP 1% */}
+        <section className="klw-intro klw-mission" aria-labelledby="klw-mission-title">
+          <div className="wrap">
+            <div className="klw-intro-card reveal">
+              <h2 id="klw-mission-title" className="klw-intro-title">
+                OUR MISSION <span className="gold-text">Uniting the Top 1% of Crypto Investors</span>
+              </h2>
+              <p>
+                <b>KILLER WHALE</b> takes pride in its mission to gather the <b>top 1% of crypto investors</b> and create a dedicated collective that influences market trends and drives prices upward. The whales, often regarded as the <b>silent force</b> in the cryptocurrency realm, wield the power to influence market movements, making their collective actions crucial to the stability and growth of the cryptocurrency market. Overall, <b>KILLER WHALE (KLW)</b> represents not just a token but a <b>movement</b> that seeks to unify its holders under the principles of shared responsibility and strategic investment, carving a significant niche within the ever-evolving crypto landscape.
+              </p>
+            </div>
+          </div>
+        </section>
         </div>
         <section className="journey-banner" role="img" aria-label="We don't follow the market – we are the market. KLW whales riding jet skis." />
 
@@ -621,47 +635,8 @@ export default function Site() {
         </section>
         )}
 
-        {/* COMMUNITY / SOCIAL NETWORK */}
-        <section id="community" className="block alt">
-          <div className="wrap">
-            <SecHead title="SOCIAL NETWORK" sub="COMMUNITY" />
-            <div className="comm reveal">
-              <p className="comm-lead">
-                Being part of the <b>KillerWhale &amp; BullRun community</b> means more than being a silent observer. It&rsquo;s about active participation, sharing insights, asking questions, or leading a subgroup.
-              </p>
-              <div className="comm-roles">
-                {([
-                  ["users", "Contributor", "Share ideas & insights"],
-                  ["shield", "Moderator", "Guide & support"],
-                  ["diamond", "Leader", "Inspire & empower"],
-                  ["rocket", "Content Creator", "Educate & inform"],
-                  ["globe", "Influencer", "Spread the word"],
-                  ["link", "Ambassador", "Build the movement"],
-                ] as const).map(([ic, t, d]) => (
-                  <div className="comm-role" key={t}>
-                    <span className="comm-ic"><Icon name={ic} size={22} /></span>
-                    <b>{t}</b><small>{d}</small>
-                  </div>
-                ))}
-              </div>
-              <p className="comm-close">
-                There&rsquo;s a place for everyone, and <em>every role adds value</em> to the community.
-              </p>
-              <p className="comm-close comm-end">
-                Whether you are a content creator, a community leader, a social media influencer, or a positive individual who enjoys sharing and educating on their experiences, all these in the spirit of decentralization.
-                <strong>KILLERWHALE BULLRUN COMMUNITY IS A MOVEMENT.</strong>
-              </p>
-            </div>
-            <div className="socials reveal">
-              <Ext href={TG_URL} className="btn-small">Telegram</Ext>
-              <Ext href={X_URL} className="btn-small">Twitter / X</Ext>
-              <Ext href={DEX_URL} className="btn-small">DEX TOOLS</Ext>
-            </div>
-          </div>
-        </section>
-
         {/* SOCIAL NETWORK BANNER */}
-        <section className="about-img" aria-label="KillerWhale social network">
+        <section id="community" className="about-img" aria-label="KillerWhale social network">
           <Image src="/kw/social-network-banner.jpg" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador" width={1600} height={900} sizes="100vw" className="img-desk" />
           <Image src="/kw/social-network-banner-mobile.png" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador. KillerWhale Bullrun community is a movement." width={1024} height={1536} sizes="100vw" className="img-mob" />
         </section>

@@ -1499,3 +1499,4 @@
   .klw-intro-card p { font-size: 16.5px; line-height: 1.7; }
 }
 .klw-intro-card p + p { margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(255, 211, 77, .18); }
+.intro-journey .klw-mission { padding-top: clamp(20px, 3vw, 40px); }
