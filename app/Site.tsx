@@ -256,7 +256,6 @@ export default function Site() {
     document.documentElement.classList.toggle("menu-lock", menu);
   }, [menu]);
 
-
   // highlight the nav item for the section in view
   useEffect(() => {
     const ids = NAV.map((n) => n.id);
@@ -520,16 +519,6 @@ export default function Site() {
           </div>
         </section>
 
-        {/* JOURNEY */}
-        <section className="journey-sec">
-          <h2 className="journey-text reveal tilt glow-box">
-            <span className="jw">ENJOY THE JOURNEY ON OUR WAY TO </span><span className="jy">THE TOP</span>
-            <span className="jw">, AS WE MAKE HISTORY OF BUILDING THE </span>
-            <span className="jy">LARGEST WHALE COMMUNITY</span>
-            <span className="jw"> IN THE CRYPTO SPACE.</span>
-          </h2>
-        </section>
-
         {/* MISSION: TOP 1% */}
         <section className="klw-intro klw-mission" aria-labelledby="klw-mission-title">
           <div className="wrap">
@@ -634,6 +623,19 @@ export default function Site() {
           </div>
         </section>
         )}
+
+        {/* COMMUNITY / SOCIAL NETWORK: title + journey text */}
+        <section id="community-head" className="block alt comm-head">
+          <div className="wrap">
+            <SecHead title="SOCIAL NETWORK" sub="COMMUNITY" />
+              <h2 className="journey-text reveal tilt glow-box">
+                <span className="jw">ENJOY THE JOURNEY ON OUR WAY TO </span><span className="jy">THE TOP</span>
+                <span className="jw">, AS WE MAKE HISTORY OF BUILDING THE </span>
+                <span className="jy">LARGEST WHALE COMMUNITY</span>
+                <span className="jw"> IN THE CRYPTO SPACE.</span>
+              </h2>
+          </div>
+        </section>
 
         {/* SOCIAL NETWORK BANNER */}
         <section id="community" className="about-img" aria-label="KillerWhale social network">

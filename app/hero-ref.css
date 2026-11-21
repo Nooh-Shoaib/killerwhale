@@ -455,7 +455,7 @@
 .hb-buy-txt small { font-size: 1em; letter-spacing: inherit; margin-right: 0; }
 
 /* boxed text panel for the journey + impact lines */
-.impact-sec .journey-text, .journey-sec .journey-text {
+.impact-sec .journey-text, .journey-sec .journey-text, .comm-head .journey-text {
   display: inline-block; max-width: 1000px;
   padding: clamp(16px, 2.4vw, 32px) clamp(18px, 3.5vw, 52px);
   background: linear-gradient(180deg, rgba(4, 10, 26, .78), rgba(2, 6, 18, .88));
@@ -1500,3 +1500,21 @@
 }
 .klw-intro-card p + p { margin-top: 18px; padding-top: 18px; border-top: 1px solid rgba(255, 211, 77, .18); }
 .intro-journey .klw-mission { padding-top: clamp(20px, 3vw, 40px); }
+
+/* Community title + journey text */
+.comm-head .journey-text { margin: 10px auto 0; max-width: 1100px; }
+.comm-head {
+  background:
+    linear-gradient(180deg, rgba(2, 10, 28, .8) 0%, rgba(2, 10, 28, .4) 25%, rgba(2, 10, 28, .4) 75%, rgba(2, 10, 28, .85) 100%),
+    url("/kw/journey-text-bg.webp") center / cover no-repeat, #020a1c !important;
+}
+.comm-head .journey-text { text-align: center; }
+@media (max-width: 700px) {
+  .comm-head {
+    background:
+      linear-gradient(180deg, rgba(2, 10, 28, .75) 0%, rgba(2, 10, 28, .4) 25%, rgba(2, 10, 28, .45) 75%, rgba(2, 10, 28, .85) 100%),
+      url("/kw/bg-mob-1.png") center / cover no-repeat, #020a1c !important;
+  }
+}
+#community-head { text-align: center !important; }
+#community-head .journey-text { display: block !important; margin-left: auto !important; margin-right: auto !important; text-align: center !important; }
