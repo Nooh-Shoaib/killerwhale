@@ -513,6 +513,9 @@ export default function Site() {
               <p>
                 <b>KILLER WHALE (KLW)</b> is a groundbreaking cryptocurrency that aims to revolutionize the token landscape on the <b>Ethereum blockchain</b>. It is fully dedicated to creating a community centered around crypto whales, individuals who hold substantial amounts of cryptocurrencies. With <b>zero pre-sale</b> and <b>no allocated team tokens</b>, KLW emphasizes transparency and decentralization, ensuring that the community plays a crucial role in its governance and direction. A significant feature of KILLER WHALE is its deflationary mechanism, which utilizes a <b>1% burning tax</b> on transactions, thereby gradually reducing the total supply while enhancing liquidity.
               </p>
+              <p>
+                The token is designed to promote a vibrant ecosystem known as the <b>Bullrun</b>, where community members can thrive together. Liquidity is a key element of this ecosystem, as <b>100% of the KLW token supply</b> is locked in the liquidity pool, providing a stable foundation for trading while allowing participants peace of mind. The liquidity pool is <b>secured for 100 years</b>, ensuring the ecosystem remains robust and self-sufficient, a vital aspect for investors and traders alike. This innovative approach underscores KILLER WHALE&apos;s commitment to fostering a sustainable environment for all community members.
+              </p>
             </div>
           </div>
         </section>
