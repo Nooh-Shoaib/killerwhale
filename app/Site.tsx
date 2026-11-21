@@ -500,8 +500,6 @@ export default function Site() {
           </div>
         </div>
 
-        {/* INTRO + JOURNEY share one background */}
-        <div className="intro-journey">
         {/* INTRO: DECENTRALIZED COMMUNITY TOKEN */}
         <section className="klw-intro" aria-labelledby="klw-intro-title">
           <div className="wrap">
@@ -519,6 +517,12 @@ export default function Site() {
           </div>
         </section>
 
+        {/* ABOUT BANNER */}
+        <section id="about" className="about-img" aria-label="About KillerWhale">
+          <Image src="/kw/about-banner-v2.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={2048} height={768} sizes="100vw" className="img-desk" />
+          <Image src="/kw/about-banner-mobile.png" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={1024} height={1536} sizes="100vw" className="img-mob" />
+        </section>
+
         {/* MISSION: TOP 1% */}
         <section className="klw-intro klw-mission" aria-labelledby="klw-mission-title">
           <div className="wrap">
@@ -532,7 +536,6 @@ export default function Site() {
             </div>
           </div>
         </section>
-        </div>
         <section className="journey-banner" role="img" aria-label="We don't follow the market – we are the market. KLW whales riding jet skis." />
 
         {/* IMPACT LINE */}
@@ -569,10 +572,6 @@ export default function Site() {
           </div>
         </section>
         */}
-        <section id="about" className="about-img" aria-label="About KillerWhale">
-          <Image src="/kw/about-banner-v2.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={2048} height={768} sizes="100vw" className="img-desk" />
-          <Image src="/kw/about-banner-mobile.png" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={1024} height={1536} sizes="100vw" className="img-mob" />
-        </section>
 
         {/* JOURNEY (kept, hidden)
         <section id="journey" className="journey" aria-label="We are the market">

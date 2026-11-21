@@ -1518,3 +1518,18 @@
 }
 #community-head { text-align: center !important; }
 #community-head .journey-text { display: block !important; margin-left: auto !important; margin-right: auto !important; text-align: center !important; }
+
+/* Intro & Mission: two separate sections, each with its own background */
+.klw-intro {
+  background:
+    linear-gradient(180deg, rgba(3, 10, 28, .85) 0%, rgba(3, 10, 28, .4) 18%, rgba(3, 10, 28, .4) 82%, rgba(3, 10, 28, .9) 100%),
+    url("/kw/intro-whale-treasure.jpg") center / cover no-repeat, #030a1c !important;
+  padding: clamp(56px, 7vw, 96px) 0 !important;
+}
+@media (max-width: 700px) {
+  .klw-intro {
+    background:
+      linear-gradient(180deg, rgba(3, 10, 28, .8) 0%, rgba(3, 10, 28, .4) 18%, rgba(3, 10, 28, .45) 82%, rgba(3, 10, 28, .9) 100%),
+      url("/kw/intro-orca-mobile.png") center / cover no-repeat, #030a1c !important;
+  }
+}
