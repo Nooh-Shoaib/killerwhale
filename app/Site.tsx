@@ -588,7 +588,7 @@ export default function Site() {
             <div className="panel reveal tilt whales-solo">
               <p className="quote">The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
             </div>
-            <Image className="whales-banner reveal" src="/kw/whales-banner-v2.jpg" alt="When they panic sell, we build the floor. Crypto whales celebrating beside a private jet, gold bull statue, mansion and yacht, surrounded by Ethereum, USDC, KLW and USDT coins" width={1600} height={900} sizes="(max-width: 1200px) 100vw, 1200px" />
+            <Image className="whales-banner reveal" src="/kw/whales-banner-v3.jpg" alt="When they panic sell, we build the floor. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold bars and diamonds beside a superyacht and private jet" width={1600} height={900} sizes="(max-width: 1200px) 100vw, 1200px" />
           </div>
         </section>
 
