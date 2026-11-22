@@ -1575,3 +1575,20 @@
 }
 .klw-mission .klw-intro-card p { font-size: clamp(19px, 1.75vw, 27px); line-height: 1.7; }
 @media (max-width: 700px) { .klw-mission .klw-intro-card p { font-size: 18.5px; } }
+
+/* Dark fade at the bottom of full-width banners (blends into the next section).
+   --fade-h = how tall the fade is; raise it for a longer fade. */
+.about-img, .journey-banner { position: relative; --fade-h: 28%; }
+.about-img::after, .journey-banner::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: var(--fade-h);
+  background: linear-gradient(to bottom, rgba(2, 8, 24, 0) 0%, rgba(2, 8, 24, .55) 45%, rgba(2, 8, 24, .95) 100%);
+  pointer-events: none; z-index: 1;
+}
+#whales .whales-banner {
+  -webkit-mask-image: linear-gradient(to bottom, #000 68%, rgba(0, 0, 0, .35) 88%, transparent 100%);
+          mask-image: linear-gradient(to bottom, #000 68%, rgba(0, 0, 0, .35) 88%, transparent 100%);
+}
+@media (max-width: 700px) {
+  /* mobile panic-sell banner is a bordered card, so no fade there */
+  #whales .whales-banner { -webkit-mask-image: none; mask-image: none; }
+}
