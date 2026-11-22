@@ -500,34 +500,14 @@ export default function Site() {
           </div>
         </div>
 
-        {/* INTRO: DECENTRALIZED COMMUNITY TOKEN */}
-        <section className="klw-intro" aria-labelledby="klw-intro-title">
-          <div className="wrap">
-            <div className="klw-intro-card reveal">
-              <h2 id="klw-intro-title" className="klw-intro-title">
-                KILLER WHALE <span className="gold-text">A Decentralized Community Token</span>
-              </h2>
-              <div className="klw-intro-cols">
-                <p>
-                  <b>KILLER WHALE (KLW)</b> is a groundbreaking cryptocurrency that aims to revolutionize the token landscape on the <b>Ethereum blockchain</b>. It is fully dedicated to creating a community centered around crypto whales, individuals who hold substantial amounts of cryptocurrencies. With <b>zero pre-sale</b> and <b>no allocated team tokens</b>, KLW emphasizes transparency and decentralization, ensuring that the community plays a crucial role in its governance and direction. A significant feature of KILLER WHALE is its deflationary mechanism, which utilizes a <b>1% burning tax</b> on transactions, thereby gradually reducing the total supply while enhancing liquidity.
-                </p>
-                <p>
-                  The token is designed to promote a vibrant ecosystem known as the <b>Bullrun</b>, where community members can thrive together. Liquidity is a key element of this ecosystem, as <b>100% of the KLW token supply</b> is locked in the liquidity pool, providing a stable foundation for trading while allowing participants peace of mind. The liquidity pool is <b>secured for 100 years</b>, ensuring the ecosystem remains robust and self-sufficient, a vital aspect for investors and traders alike. This innovative approach underscores KILLER WHALE&apos;s commitment to fostering a sustainable environment for all community members.
-                </p>
-              </div>
-            </div>
-          </div>
+        {/* DISCLAIMER BANNER */}
+        <section className="about-img" aria-label="Disclaimer">
+          <Image src="/kw/disclaimer-banner.webp" alt="Disclaimer: the content provided on the KILLERWHALE.FUN website is intended solely for educational purposes. It is not to be construed as financial or investment advice. We strongly advise all users to conduct their own thorough research and due diligence before making any investment decisions in cryptocurrency projects. The responsibility for any financial actions taken based on the information provided on this website rests entirely with the individual user." width={2400} height={1350} sizes="100vw" />
         </section>
 
         {/* WELCOME BANNER */}
         <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
           <Image src="/kw/welcome-whales-banner.jpg" alt="Welcome to the digital world of KillerWhale whales: a giant whale above a luxury marina with people in tuxedos and evening gowns, a private jet, a superyacht, gold bars, diamonds and KillerWhale gold coins" width={1600} height={639} sizes="100vw" />
-        </section>
-
-        {/* ABOUT BANNER */}
-        <section id="about" className="about-img" aria-label="About KillerWhale">
-          <Image src="/kw/about-banner-v2.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={2048} height={768} sizes="100vw" className="img-desk" />
-          <Image src="/kw/about-banner-mobile.png" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={1024} height={1536} sizes="100vw" className="img-mob" />
         </section>
 
         {/* MISSION: TOP 1% */}
@@ -543,7 +523,12 @@ export default function Site() {
             </div>
           </div>
         </section>
-        <section className="journey-banner" role="img" aria-label="We don't follow the market – we are the market. KLW whales riding jet skis." />
+
+        {/* ABOUT BANNER */}
+        <section id="about" className="about-img" aria-label="About KillerWhale">
+          <Image src="/kw/about-banner-v2.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={2048} height={768} sizes="100vw" className="img-desk" />
+          <Image src="/kw/about-banner-mobile-v2.webp" alt="KillerWhale, the first token ever dedicated to crypto whales: the first fully dedicated token to the crypto whales on the blockchain, a healthy mix of making money while having fun, building the largest whale community in the crypto space, and a movement bringing the top predators of the industry to the Bullrun ecosystem" width={941} height={1672} sizes="100vw" className="img-mob" />
+        </section>
 
         {/* IMPACT LINE */}
         <section className="impact-sec">
@@ -553,6 +538,9 @@ export default function Site() {
             <span className="jw">, RESONATING FAR BEYOND THEIR HOLDINGS.</span>
           </h2>
         </section>
+
+        {/* JOURNEY BANNER */}
+        <section className="journey-banner" role="img" aria-label="We don't follow the market – we are the market. KLW whales riding jet skis." />
 
         {/* ABOUT */}
         {/* OLD ABOUT BANNER (kept, hidden)
@@ -600,7 +588,7 @@ export default function Site() {
             <div className="panel reveal tilt whales-solo">
               <p className="quote">The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
             </div>
-            <Image className="whales-banner reveal" src="/kw/whales-banner-v3.jpg" alt="When they panic sell, we build the floor. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold bars and diamonds beside a superyacht and private jet" width={1600} height={900} sizes="(max-width: 1200px) 100vw, 1200px" />
+            <Image className="whales-banner reveal" src="/kw/whales-banner-v4.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in tuxedos and evening gowns celebrating at sunset with champagne, gold coins and diamonds beside a KillerWhale superyacht and a private jet, with whales leaping from the sea" width={1600} height={900} sizes="(max-width: 1200px) 100vw, 1200px" />
           </div>
         </section>
 
