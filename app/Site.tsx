@@ -246,6 +246,30 @@ function Intro({ done }: { done: boolean }) {
   );
 }
 
+
+// "KILLER WHALE – A Decentralized Community Token" section
+function IntroSection({ className, titleId }: { className: string; titleId: string }) {
+  return (
+    <section className={`klw-intro ${className}`} aria-labelledby={titleId}>
+      <div className="wrap">
+        <div className="klw-intro-card reveal">
+          <h2 id={titleId} className="klw-intro-title">
+            KILLER WHALE <span className="gold-text">A Decentralized Community Token</span>
+          </h2>
+          <div className="klw-intro-cols">
+            <p>
+              <b>KILLER WHALE (KLW)</b> is a groundbreaking cryptocurrency that aims to revolutionize the token landscape on the <b>Ethereum blockchain</b>. It is fully dedicated to creating a community centered around crypto whales, individuals who hold substantial amounts of cryptocurrencies. With <b>zero pre-sale</b> and <b>no allocated team tokens</b>, KLW emphasizes transparency and decentralization, ensuring that the community plays a crucial role in its governance and direction. A significant feature of KILLER WHALE is its deflationary mechanism, which utilizes a <b>1% burning tax</b> on transactions, thereby gradually reducing the total supply while enhancing liquidity.
+            </p>
+            <p>
+              The token is designed to promote a vibrant ecosystem known as the <b>Bullrun</b>, where community members can thrive together. Liquidity is a key element of this ecosystem, as <b>100% of the KLW token supply</b> is locked in the liquidity pool, providing a stable foundation for trading while allowing participants peace of mind. The liquidity pool is <b>secured for 100 years</b>, ensuring the ecosystem remains robust and self-sufficient, a vital aspect for investors and traders alike. This innovative approach underscores KILLER WHALE&apos;s commitment to fostering a sustainable environment for all community members.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 export default function Site() {
   const [introDone, setIntroDone] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -502,13 +526,16 @@ export default function Site() {
 
         {/* DISCLAIMER BANNER */}
         <section className="about-img" aria-label="Disclaimer">
-          <Image src="/kw/disclaimer-banner.webp" alt="Disclaimer: the content provided on the KILLERWHALE.FUN website is intended solely for educational purposes. It is not to be construed as financial or investment advice. We strongly advise all users to conduct their own thorough research and due diligence before making any investment decisions in cryptocurrency projects. The responsibility for any financial actions taken based on the information provided on this website rests entirely with the individual user." width={2400} height={1350} sizes="100vw" />
+          <Image className="img-desk" src="/kw/disclaimer-banner.webp" alt="Disclaimer: the content provided on the KILLERWHALE.FUN website is intended solely for educational purposes. It is not to be construed as financial or investment advice. We strongly advise all users to conduct their own thorough research and due diligence before making any investment decisions in cryptocurrency projects. The responsibility for any financial actions taken based on the information provided on this website rests entirely with the individual user." width={2400} height={1350} sizes="100vw" />
         </section>
 
         {/* WELCOME BANNER */}
         <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
-          <Image src="/kw/welcome-whales-banner.jpg" alt="Welcome to the digital world of KillerWhale whales: a giant whale above a luxury marina with people in tuxedos and evening gowns, a private jet, a superyacht, gold bars, diamonds and KillerWhale gold coins" width={1600} height={639} sizes="100vw" />
+          <Image className="img-desk" src="/kw/welcome-whales-banner.jpg" alt="Welcome to the digital world of KillerWhale whales: a giant whale above a luxury marina with people in tuxedos and evening gowns, a private jet, a superyacht, gold bars, diamonds and KillerWhale gold coins" width={1600} height={639} sizes="100vw" />
         </section>
+
+        {/* INTRO: DECENTRALIZED COMMUNITY TOKEN */}
+        <IntroSection className="" titleId="klw-intro-title" />
 
         {/* MISSION: TOP 1% */}
         <section className="klw-intro klw-mission" aria-labelledby="klw-mission-title">
