@@ -519,6 +519,11 @@ export default function Site() {
           </div>
         </section>
 
+        {/* WELCOME BANNER */}
+        <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
+          <Image src="/kw/welcome-whales-banner.jpg" alt="Welcome to the digital world of KillerWhale whales: a giant whale above a luxury marina with people in tuxedos and evening gowns, a private jet, a superyacht, gold bars, diamonds and KillerWhale gold coins" width={1600} height={639} sizes="100vw" />
+        </section>
+
         {/* ABOUT BANNER */}
         <section id="about" className="about-img" aria-label="About KillerWhale">
           <Image src="/kw/about-banner-v2.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={2048} height={768} sizes="100vw" className="img-desk" />
