@@ -524,6 +524,14 @@ export default function Site() {
           </div>
         </div>
 
+        {/* INTRO: DECENTRALIZED COMMUNITY TOKEN */}
+        <IntroSection className="" titleId="klw-intro-title" />
+
+        {/* WELCOME BANNER */}
+        <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
+          <Image className="img-desk" src="/kw/welcome-whales-banner.jpg" alt="Welcome to the digital world of KillerWhale whales: a giant whale above a luxury marina with people in tuxedos and evening gowns, a private jet, a superyacht, gold bars, diamonds and KillerWhale gold coins" width={1600} height={639} sizes="100vw" />
+        </section>
+
         {/* MISSION: TOP 1% */}
         <section className="klw-intro klw-mission" aria-labelledby="klw-mission-title">
           <div className="wrap">
@@ -536,14 +544,6 @@ export default function Site() {
               </p>
             </div>
           </div>
-        </section>
-
-        {/* INTRO: DECENTRALIZED COMMUNITY TOKEN */}
-        <IntroSection className="" titleId="klw-intro-title" />
-
-        {/* WELCOME BANNER */}
-        <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
-          <Image className="img-desk" src="/kw/welcome-whales-banner.jpg" alt="Welcome to the digital world of KillerWhale whales: a giant whale above a luxury marina with people in tuxedos and evening gowns, a private jet, a superyacht, gold bars, diamonds and KillerWhale gold coins" width={1600} height={639} sizes="100vw" />
         </section>
 
         {/* ABOUT BANNER */}
