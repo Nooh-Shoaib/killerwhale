@@ -612,7 +612,8 @@ export default function Site() {
               <p className="quote">The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
             </div>
           </div>
-          <Image className="whales-banner reveal" src="/kw/whales-banner-v4.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in tuxedos and evening gowns celebrating at sunset with champagne, gold coins and diamonds beside a KillerWhale superyacht and a private jet, with whales leaping from the sea" width={1600} height={900} sizes="100vw" />
+          <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v4.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in tuxedos and evening gowns celebrating at sunset with champagne, gold coins and diamonds beside a KillerWhale superyacht and a private jet, with whales leaping from the sea" width={1600} height={900} sizes="100vw" />
+          <Image className="whales-banner whales-banner-mob reveal img-mob" src="/kw/whales-banner-mobile.png" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in tuxedos and evening gowns celebrating at sunset with champagne, gold coins and diamonds beside a KillerWhale superyacht and a private jet, with whales leaping from the sea" width={941} height={1672} sizes="100vw" />
         </section>
 
         {/* LIQUIDITY — hidden for now. Set SHOW_LIQUIDITY = true (top of file) to bring it back. */}

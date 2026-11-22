@@ -1592,3 +1592,5 @@
   /* mobile panic-sell banner is a bordered card, so no fade there */
   #whales .whales-banner { -webkit-mask-image: none; mask-image: none; }
 }
+
+#whales .whales-banner.whales-banner-mob { aspect-ratio: 941 / 1672; object-fit: cover; }
