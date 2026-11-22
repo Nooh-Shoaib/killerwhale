@@ -611,8 +611,8 @@ export default function Site() {
             <div className="panel reveal tilt whales-solo">
               <p className="quote">The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
             </div>
-            <Image className="whales-banner reveal" src="/kw/whales-banner-v4.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in tuxedos and evening gowns celebrating at sunset with champagne, gold coins and diamonds beside a KillerWhale superyacht and a private jet, with whales leaping from the sea" width={1600} height={900} sizes="(max-width: 1200px) 100vw, 1200px" />
           </div>
+          <Image className="whales-banner reveal" src="/kw/whales-banner-v4.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in tuxedos and evening gowns celebrating at sunset with champagne, gold coins and diamonds beside a KillerWhale superyacht and a private jet, with whales leaping from the sea" width={1600} height={900} sizes="100vw" />
         </section>
 
         {/* LIQUIDITY — hidden for now. Set SHOW_LIQUIDITY = true (top of file) to bring it back. */}
@@ -656,8 +656,8 @@ export default function Site() {
 
         {/* SOCIAL NETWORK BANNER */}
         <section id="community" className="about-img" aria-label="KillerWhale social network">
-          <Image src="/kw/social-network-banner.jpg" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador" width={1600} height={900} sizes="100vw" className="img-desk" />
-          <Image src="/kw/social-network-banner-mobile.png" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador. KillerWhale Bullrun community is a movement." width={1024} height={1536} sizes="100vw" className="img-mob" />
+          <Image src="/kw/social-network-banner-v2.png" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador" width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/social-network-banner-mobile-v2.png" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador. KillerWhale Bullrun community is a movement." width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* ECOSYSTEM */}
@@ -752,29 +752,9 @@ export default function Site() {
           </div>
         </section>
 
-        {/* BURN */}
-        <section id="burn" className="block burn">
-          <div className="embers" aria-hidden>
-            {Array.from({ length: 16 }).map((_, i) => <i key={i} style={{ left: `${(i * 41) % 100}%`, animationDelay: `${(i % 8) * 0.5}s` }} />)}
-          </div>
-          <div className="wrap">
-            <SecHead title="KILLERWHALE TRUE BURN MECHANISM" sub="KILLERWHALE BURNING MECHANISM" />
-            <div className="burn-card reveal tilt">
-              <span className="burn-ic"><Icon name="fire" size={56} /></span>
-              <p>
-                Let&apos;s have fun with it! Our Killer Whale wallet accumulates and burns <strong>1%</strong> KLW Tokens on
-                every buy and sell with the sole mission of amassing the largest wallet and claiming the number one spot on
-                Etherscan
-              </p>
-              <p>This wallet will retain and keep KLW tokens out of the circulating supply, creating scarcity and demand for the KLW tokens.</p>
-              <p className="gold-text big">THIS IS A WIN-WIN FOR EVERYONE.</p>
-            </div>
-          </div>
-        </section>
-
         {/* TOKENOMICS INFOGRAPHICS (desktop only) */}
         <section className="about-img tok-info" aria-label="KillerWhale tokenomics and security overview">
-          <Image className="img-desk" src="/kw/tokenomics-info-3.jpg" alt="KillerWhale tokenomics: 44,440,000,000 KLW total supply, 100% liquidity-pool allocation, 1% true burn on every buy and sell, liquidity locked for 100 years, 0% team tokens, 0% presale, 0% whitelist, tax wallet blacklisted, smart contract renounced, 100% community driven, decentralized and transparent" width={1600} height={898} sizes="100vw" />
+          <Image className="img-desk" src="/kw/tokenomics-info-4.png" alt="KillerWhale tokenomics: 44,440,000,000 KLW total supply, 100% liquidity-pool allocation, 1% true burn on every buy and sell, liquidity locked for 100 years, 0% team tokens, 0% presale, 0% whitelist, tax wallet blacklisted, smart contract renounced, 100% community driven, decentralized and transparent" width={1672} height={941} sizes="100vw" />
           <Image className="img-mob" src="/kw/tokenomics-info-mobile-2.png" alt="KillerWhale tokenomics: 44,440,000,000 KLW total supply, liquidity locked for 100 years, 100% liquidity-pool allocation, 1% true burn on every buy and sell, 0% team tokens, 0% presale, tax wallet blacklisted, contract renounced, 100% community driven and decentralized" width={1024} height={1536} sizes="100vw" />
         </section>
 
@@ -882,11 +862,6 @@ export default function Site() {
               </p>
             </div>
           </div>
-        </section>
-
-        {/* DISCLAIMER BANNER */}
-        <section className="about-img" aria-label="Disclaimer">
-          <Image className="img-desk" src="/kw/disclaimer-banner.webp" alt="Disclaimer: the content provided on the KILLERWHALE.FUN website is intended solely for educational purposes. It is not to be construed as financial or investment advice. We strongly advise all users to conduct their own thorough research and due diligence before making any investment decisions in cryptocurrency projects. The responsibility for any financial actions taken based on the information provided on this website rests entirely with the individual user." width={2400} height={1350} sizes="100vw" />
         </section>
 
         {/* CONTACT / FOOTER */}
