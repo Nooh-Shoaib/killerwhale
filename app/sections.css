@@ -577,3 +577,11 @@ main > section:not(#home), main > footer { content-visibility: auto; contain-int
 
 /* 6. tilt only on real mouse devices */
 @media (hover: none) { .tilt { transform: none !important; } }
+
+/* no fade between the community banner and the ecosystem section */
+#community::after { content: none !important; display: none !important; }
+@media (min-width: 701px) { #ecosystem { background: linear-gradient(180deg, rgba(4, 11, 31, .5) 0%, rgba(4, 11, 31, .5) 80%, rgba(4, 11, 31, .9) 100%), url(/kw/ecosystem-bg-hd.jpg) center / cover no-repeat !important; } }
+.htb-banner::after { content: none !important; display: none !important; }
+#about::after { content: none !important; display: none !important; }
+/* no bottom fade on any full-width banner */
+.about-img::after, .journey-banner::after { content: none !important; display: none !important; }
