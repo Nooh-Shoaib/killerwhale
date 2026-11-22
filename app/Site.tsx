@@ -524,19 +524,6 @@ export default function Site() {
           </div>
         </div>
 
-        {/* DISCLAIMER BANNER */}
-        <section className="about-img" aria-label="Disclaimer">
-          <Image className="img-desk" src="/kw/disclaimer-banner.webp" alt="Disclaimer: the content provided on the KILLERWHALE.FUN website is intended solely for educational purposes. It is not to be construed as financial or investment advice. We strongly advise all users to conduct their own thorough research and due diligence before making any investment decisions in cryptocurrency projects. The responsibility for any financial actions taken based on the information provided on this website rests entirely with the individual user." width={2400} height={1350} sizes="100vw" />
-        </section>
-
-        {/* WELCOME BANNER */}
-        <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
-          <Image className="img-desk" src="/kw/welcome-whales-banner.jpg" alt="Welcome to the digital world of KillerWhale whales: a giant whale above a luxury marina with people in tuxedos and evening gowns, a private jet, a superyacht, gold bars, diamonds and KillerWhale gold coins" width={1600} height={639} sizes="100vw" />
-        </section>
-
-        {/* INTRO: DECENTRALIZED COMMUNITY TOKEN */}
-        <IntroSection className="" titleId="klw-intro-title" />
-
         {/* MISSION: TOP 1% */}
         <section className="klw-intro klw-mission" aria-labelledby="klw-mission-title">
           <div className="wrap">
@@ -549,6 +536,14 @@ export default function Site() {
               </p>
             </div>
           </div>
+        </section>
+
+        {/* INTRO: DECENTRALIZED COMMUNITY TOKEN */}
+        <IntroSection className="" titleId="klw-intro-title" />
+
+        {/* WELCOME BANNER */}
+        <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
+          <Image className="img-desk" src="/kw/welcome-whales-banner.jpg" alt="Welcome to the digital world of KillerWhale whales: a giant whale above a luxury marina with people in tuxedos and evening gowns, a private jet, a superyacht, gold bars, diamonds and KillerWhale gold coins" width={1600} height={639} sizes="100vw" />
         </section>
 
         {/* ABOUT BANNER */}
@@ -886,6 +881,11 @@ export default function Site() {
               </p>
             </div>
           </div>
+        </section>
+
+        {/* DISCLAIMER BANNER */}
+        <section className="about-img" aria-label="Disclaimer">
+          <Image className="img-desk" src="/kw/disclaimer-banner.webp" alt="Disclaimer: the content provided on the KILLERWHALE.FUN website is intended solely for educational purposes. It is not to be construed as financial or investment advice. We strongly advise all users to conduct their own thorough research and due diligence before making any investment decisions in cryptocurrency projects. The responsibility for any financial actions taken based on the information provided on this website rests entirely with the individual user." width={2400} height={1350} sizes="100vw" />
         </section>
 
         {/* CONTACT / FOOTER */}
