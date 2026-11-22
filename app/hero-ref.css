@@ -112,7 +112,7 @@
 #whales.split-bg {
   background:
     linear-gradient(180deg, rgba(4, 11, 31, .92) 0%, rgba(4, 11, 31, .55) 18%, rgba(4, 11, 31, .55) 82%, rgba(4, 11, 31, .95) 100%),
-    url(/kw/whales-bg.webp) center / cover no-repeat !important;
+    url(/kw/impact-whales.gif) center top / contain no-repeat, #020a1c !important;
 }
 #whales .panel { background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015)), rgba(6, 14, 34, .82) !important; }
 #whales .lead { color: #e8ebf3; text-shadow: 0 2px 10px rgba(0,0,0,.8); }
@@ -442,7 +442,7 @@
   padding: clamp(28px, 4vw, 60px) 16px; text-align: center;
   background:
     linear-gradient(180deg, rgba(2, 10, 28, .5), rgba(2, 10, 28, .3) 50%, rgba(2, 10, 28, .55)),
-    url("/kw/impact-bg2.webp") center / cover no-repeat, #020a1c;
+    url("/kw/impact-whales.gif") center / cover no-repeat, #020a1c;
   border-top: 2px solid rgba(255, 215, 0, .55); border-bottom: 2px solid rgba(255, 215, 0, .55);
 }
 
@@ -666,7 +666,7 @@
 @media (max-width: 700px) {
   #whales     { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.55) 20%, rgba(3,8,24,.55) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-2.png") center / cover no-repeat, #040b1f !important; }
   #movement   { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-3.png") center / cover no-repeat, #040b1f !important; }
-  .impact-sec { background: linear-gradient(180deg, rgba(3,8,24,.75), rgba(3,8,24,.6)), url("/kw/bg-mob-1.png") center / cover no-repeat, #040b1f !important; }
+  .impact-sec { background: linear-gradient(180deg, rgba(3,8,24,.75), rgba(3,8,24,.6)), url("/kw/impact-whales.gif") center / cover no-repeat, #040b1f !important; }
   #rugs       { background: linear-gradient(180deg, rgba(3,8,24,.4), rgba(3,8,24,.15) 20%, rgba(3,8,24,.15) 80%, rgba(3,8,24,.55)), url("/kw/rugs-banner-hd.jpg") center / cover no-repeat, #040b1f !important; }
 }
 
