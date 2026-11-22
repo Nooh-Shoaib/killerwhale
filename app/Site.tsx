@@ -530,6 +530,7 @@ export default function Site() {
         {/* WELCOME BANNER */}
         <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
           <Image className="img-desk" src="/kw/welcome-whales-banner.jpg" alt="Welcome to the digital world of KillerWhale whales: a giant whale above a luxury marina with people in tuxedos and evening gowns, a private jet, a superyacht, gold bars, diamonds and KillerWhale gold coins" width={1600} height={639} sizes="100vw" />
+          <Image className="img-mob" src="/kw/welcome-whales-banner-mobile.webp" alt="Welcome to the digital world of KillerWhale whales: a giant whale leaping above a luxury marina with people in tuxedos and evening gowns, a private jet, superyachts, gold bars, diamonds and KillerWhale $KLW gold coins" width={941} height={1671} sizes="100vw" />
         </section>
 
         {/* MISSION: TOP 1% */}
