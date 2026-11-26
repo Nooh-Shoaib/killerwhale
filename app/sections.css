@@ -605,3 +605,7 @@ main > section:not(#home), main > footer { content-visibility: auto; contain-int
   box-shadow: 0 -8px 22px rgba(255, 200, 80, .55);
 }
 @media (max-width: 700px) { #community-head { border-top-width: 4px !important; } }
+/* sea background behind the intro text cards */
+.klw-intro-card {
+  background: linear-gradient(180deg, rgba(2, 20, 48, .72), rgba(2, 14, 36, .82)), url(/kw/significance-bg.webp) center / cover no-repeat !important;
+}
