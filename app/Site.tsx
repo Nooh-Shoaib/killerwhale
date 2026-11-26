@@ -529,7 +529,7 @@ export default function Site() {
 
         {/* WELCOME BANNER */}
         <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
-          <Image className="img-desk" src="/kw/welcome-whales-banner.jpg" alt="Welcome to the digital world of KillerWhale whales: a giant whale above a luxury marina with people in tuxedos and evening gowns, a private jet, a superyacht, gold bars, diamonds and KillerWhale gold coins" width={1600} height={639} sizes="100vw" />
+          <Image className="img-desk" src="/kw/welcome-desktop-v2.jpg" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={1600} height={900} sizes="100vw" />
           <Image className="img-mob" src="/kw/welcome-mobile-v2.png" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={941} height={1672} sizes="100vw" />
         </section>
 
