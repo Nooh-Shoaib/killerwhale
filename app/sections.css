@@ -585,3 +585,23 @@ main > section:not(#home), main > footer { content-visibility: auto; contain-int
 #about::after { content: none !important; display: none !important; }
 /* no bottom fade on any full-width banner */
 .about-img::after, .journey-banner::after { content: none !important; display: none !important; }
+
+/* prominent gold frame on every full-width banner (desktop + mobile) */
+.about-img img, section.journey-banner, #whales .whales-banner, .hero-banner {
+  box-sizing: border-box;
+  border-style: solid !important; border-width: 6px 0 !important;
+  border-image: linear-gradient(90deg, #7a5a12 0%, #ffd76a 18%, #fff8d6 32%, #c8961e 48%, #ffe9a0 62%, #fff8d6 74%, #b8860b 88%, #7a5a12 100%) 1 !important;
+  box-shadow: 0 0 0 2px #2a1d05, 0 0 22px rgba(255, 200, 80, .75), 0 0 48px rgba(255, 170, 30, .35), inset 0 0 18px rgba(0, 0, 0, .55) !important;
+}
+@media (max-width: 700px) {
+  .about-img img, section.journey-banner, #whales .whales-banner, .hero-banner { border-width: 4px 0 !important; }
+}
+/* no frame on the mobile panic-sell banner */
+#whales .whales-banner.whales-banner-mob { border: 1px solid rgba(255, 255, 255, .22) !important; border-image: none !important; border-radius: 18px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .12), 0 6px 20px rgba(0, 0, 0, .45) !important; }
+/* gold border on top of the community section */
+#community-head {
+  border-top: 6px solid !important;
+  border-image: linear-gradient(90deg, #7a5a12 0%, #ffd76a 18%, #fff8d6 32%, #c8961e 48%, #ffe9a0 62%, #fff8d6 74%, #b8860b 88%, #7a5a12 100%) 1 !important;
+  box-shadow: 0 -8px 22px rgba(255, 200, 80, .55);
+}
+@media (max-width: 700px) { #community-head { border-top-width: 4px !important; } }
