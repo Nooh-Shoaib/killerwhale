@@ -624,5 +624,5 @@ main > section:not(#home), main > footer { content-visibility: auto; contain-int
 }
 /* hide the About banner (right after Our Mission) on mobile only */
 @media (max-width: 700px) { section#about.about-img { display: none !important; } }
-/* sea GIF as the main background image of the intro section (replaces the old picture) */
-section.klw-intro:not(.klw-mission) { background: url(/kw/intro-sea.gif) center / cover no-repeat, #000 !important; }
+/* blue bubbles GIF as the main background image of the intro section (replaces the old picture) */
+section.klw-intro:not(.klw-mission) { background: url(/kw/intro-bubbles.gif) center / cover no-repeat, #000 !important; }
