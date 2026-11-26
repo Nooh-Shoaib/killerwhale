@@ -605,11 +605,7 @@ main > section:not(#home), main > footer { content-visibility: auto; contain-int
   box-shadow: 0 -8px 22px rgba(255, 200, 80, .55);
 }
 @media (max-width: 700px) { #community-head { border-top-width: 4px !important; } }
-/* sea video behind the two intro text boxes only */
-.klw-intro-cols p { position: relative; overflow: hidden; isolation: isolate; }
-.klw-col-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; pointer-events: none; }
-.klw-intro-cols p::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: rgba(2, 12, 34, .55); }
-.klw-intro-cols p { font-weight: 700 !important; }
+.klw-intro-cols p { font-weight: 800 !important; text-shadow: 0 1px 2px rgba(0, 0, 0, .6); }
 .klw-intro-cols p b { font-weight: 800 !important; }
 /* intro title: metallic silver "KILLER WHALE" + polished gold subtitle (font unchanged) */
 .klw-intro-title {
@@ -628,3 +624,5 @@ main > section:not(#home), main > footer { content-visibility: auto; contain-int
 }
 /* hide the About banner (right after Our Mission) on mobile only */
 @media (max-width: 700px) { section#about.about-img { display: none !important; } }
+/* sea GIF as the main background image of the intro section (replaces the old picture) */
+section.klw-intro:not(.klw-mission) { background: url(/kw/intro-sea.gif) center / cover no-repeat, #000 !important; }

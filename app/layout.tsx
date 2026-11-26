@@ -13,7 +13,7 @@ const cinzelR = Cinzel({ subsets: ["latin"], weight: ["700", "800", "900"], vari
 const outfit = Outfit({ subsets: ["latin"], weight: ["800", "900"], variable: "--font-outfit" });
 const mono = Space_Mono({ subsets: ["latin"], weight: ["700"], variable: "--font-mono" });
 const cond = Oswald({ subsets: ["latin"], weight: ["600", "700"], variable: "--font-cond" });
-const poppins = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700"], variable: "--font-body" });
+const poppins = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"], variable: "--font-body" });
 
 const SITE = "https://killerwhale.fun";
 const TITLE = "KILLERWHALE.FUN | Home of the Whales";
