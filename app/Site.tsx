@@ -530,7 +530,7 @@ export default function Site() {
         {/* WELCOME BANNER */}
         <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
           <Image className="img-desk" src="/kw/welcome-whales-banner.jpg" alt="Welcome to the digital world of KillerWhale whales: a giant whale above a luxury marina with people in tuxedos and evening gowns, a private jet, a superyacht, gold bars, diamonds and KillerWhale gold coins" width={1600} height={639} sizes="100vw" />
-          <Image className="img-mob" src="/kw/welcome-whales-banner-mobile.webp" alt="Welcome to the digital world of KillerWhale whales: a giant whale leaping above a luxury marina with people in tuxedos and evening gowns, a private jet, superyachts, gold bars, diamonds and KillerWhale $KLW gold coins" width={941} height={1671} sizes="100vw" />
+          <Image className="img-mob" src="/kw/welcome-mobile-v2.png" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={941} height={1672} sizes="100vw" />
         </section>
 
         {/* MISSION: TOP 1% */}
@@ -612,8 +612,10 @@ export default function Site() {
               <p className="quote">The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
             </div>
           </div>
+          <div className="orn-frame">
           <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v4.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in tuxedos and evening gowns celebrating at sunset with champagne, gold coins and diamonds beside a KillerWhale superyacht and a private jet, with whales leaping from the sea" width={1600} height={900} sizes="100vw" />
           <Image className="whales-banner whales-banner-mob reveal img-mob" src="/kw/whales-banner-mobile.png" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in tuxedos and evening gowns celebrating at sunset with champagne, gold coins and diamonds beside a KillerWhale superyacht and a private jet, with whales leaping from the sea" width={941} height={1672} sizes="100vw" />
+          </div>
         </section>
 
         {/* LIQUIDITY — hidden for now. Set SHOW_LIQUIDITY = true (top of file) to bring it back. */}
