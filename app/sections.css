@@ -605,7 +605,26 @@ main > section:not(#home), main > footer { content-visibility: auto; contain-int
   box-shadow: 0 -8px 22px rgba(255, 200, 80, .55);
 }
 @media (max-width: 700px) { #community-head { border-top-width: 4px !important; } }
-/* sea background behind the intro text cards */
-.klw-intro-card {
-  background: linear-gradient(180deg, rgba(2, 20, 48, .72), rgba(2, 14, 36, .82)), url(/kw/significance-bg.webp) center / cover no-repeat !important;
+/* sea video behind the two intro text boxes only */
+.klw-intro-cols p { position: relative; overflow: hidden; isolation: isolate; }
+.klw-col-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; pointer-events: none; }
+.klw-intro-cols p::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; background: rgba(2, 12, 34, .55); }
+.klw-intro-cols p { font-weight: 700 !important; }
+.klw-intro-cols p b { font-weight: 800 !important; }
+/* intro title: metallic silver "KILLER WHALE" + polished gold subtitle (font unchanged) */
+.klw-intro-title {
+  background: linear-gradient(180deg, #ffffff 0%, #f1f4f8 28%, #a9b2bd 50%, #e9edf2 68%, #8e98a4 100%) !important;
+  -webkit-background-clip: text !important; background-clip: text !important;
+  -webkit-text-fill-color: transparent !important; color: transparent !important;
+  filter: drop-shadow(0 2px 0 rgba(0, 0, 0, .55)) drop-shadow(0 0 14px rgba(200, 220, 255, .35));
+  letter-spacing: .02em;
 }
+.klw-intro-title .gold-text {
+  display: block;
+  background: linear-gradient(180deg, #fff6c8 0%, #ffd76a 35%, #c8961e 55%, #ffe38a 75%, #b8860b 100%) !important;
+  -webkit-background-clip: text !important; background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 0 10px rgba(255, 200, 80, .45));
+}
+/* hide the About banner (right after Our Mission) on mobile only */
+@media (max-width: 700px) { section#about.about-img { display: none !important; } }
