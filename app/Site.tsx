@@ -548,9 +548,8 @@ export default function Site() {
         <IntroSection className="" titleId="klw-intro-title" />
 
         {/* WELCOME BANNER */}
-        <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
-          <Image className="img-desk" src="/kw/welcome-desktop-v2.jpg" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={1600} height={900} sizes="100vw" />
-          <Image className="img-mob" src="/kw/welcome-mobile-v2.png" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={941} height={1672} sizes="100vw" />
+        <section className="about-img" aria-label="Our mission: uniting the top 1% of crypto investors">
+          <Image src="/kw/our-mission-banner.png" alt="Our Mission: uniting the top 1% of crypto investors. A golden $KLW Killer Whale coin between two orcas in a deep-sea treasure scene" width={1672} height={941} sizes="100vw" />
         </section>
 
         {/* MISSION: TOP 1% */}
