@@ -711,3 +711,4 @@ html body section#ecosystem {
   --mbg: url(/kw/ecosystem-water-bg.png);
   background: linear-gradient(180deg, rgba(4, 11, 31, .35) 0%, rgba(4, 11, 31, .15) 40%, rgba(4, 11, 31, .55) 100%), url(/kw/ecosystem-water-bg.png) center / cover no-repeat, #040b1f !important;
 }
+.htb-card.tilt { transition: transform .25s ease-out; }

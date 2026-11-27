@@ -272,7 +272,7 @@ function IntroSection({ className, titleId }: { className: string; titleId: stri
     <section className={`klw-intro ${className}`} aria-labelledby={titleId}>
       <RocketLines />
       <div className="wrap">
-        <div className="klw-intro-card reveal">
+        <div className="klw-intro-card reveal tilt">
           <h2 id={titleId} className="klw-intro-title">
             KILLER WHALE <span className="gold-text">A Decentralized Community Token</span>
           </h2>
@@ -557,7 +557,7 @@ export default function Site() {
         <section className="klw-intro klw-mission" aria-labelledby="klw-mission-title">
           <RocketLines />
           <div className="wrap">
-            <div className="klw-intro-card reveal">
+            <div className="klw-intro-card reveal tilt">
               <h2 id="klw-mission-title" className="klw-intro-title">
                 OUR MISSION <span className="gold-text">Uniting the Top 1% of Crypto Investors</span>
               </h2>
@@ -577,7 +577,7 @@ export default function Site() {
         <section className="impact-sec impact-v2">
           <RocketLines />
           <div className="wrap">
-            <div className="impact-grid reveal">
+            <div className="impact-grid reveal tilt">
               <div className="impact-ripple" aria-hidden="true">
                 <span /><span /><span />
                 <svg viewBox="0 0 64 64"><path d="M6 38c8-14 30-20 46-8 3 2 6 1 7-2-1 9-9 14-18 13l-2 7-5-6c-9 1-20-1-28-4Z" fill="currentColor" /></svg>
@@ -636,7 +636,7 @@ export default function Site() {
           <RocketLines />
           <div className="wrap">
             <h2 className="sr-only">Who are the whales</h2>
-            <div className="impact-grid reveal">
+            <div className="impact-grid reveal tilt">
               <div className="impact-ripple" aria-hidden="true">
                 <span /><span /><span />
                 <svg viewBox="0 0 64 64"><path d="M6 38c8-14 30-20 46-8 3 2 6 1 7-2-1 9-9 14-18 13l-2 7-5-6c-9 1-20-1-28-4Z" fill="currentColor" /></svg>
@@ -707,7 +707,7 @@ export default function Site() {
                 <span>Ecosystem</span> <b className="gold-text">Tokens &amp; Projects</b>
               </h2>
             </div>
-            <div className="eco-intro-box reveal">
+            <div className="eco-intro-box reveal tilt">
               <p>
                 There are many challenges, but also opportunities within blockchain technology. Those who will come up with
                 effective and proven solutions will benefit the most and stand strong as market leaders.
@@ -771,7 +771,7 @@ export default function Site() {
               ] as const).map(([ic, t, d, tag, href], i) => (
                 <li className="htb-step" key={t} style={{ transitionDelay: `${i * 0.12}s` }}>
                   <span className="htb-node" aria-hidden>{i + 1}</span>
-                  <div className="htb-card">
+                  <div className="htb-card tilt">
                     <span className="htb-ic"><Icon name={ic} size={24} /></span>
                     <span className="htb-kicker">Step 0{i + 1}</span>
                     <h3>{t}</h3>
