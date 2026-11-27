@@ -577,7 +577,6 @@ export default function Site() {
         <section className="impact-sec impact-v2">
           <RocketLines />
           <div className="wrap">
-            <SecHead title="IMPACT CASCADES" sub="THE RIPPLE EFFECT" />
             <div className="impact-grid reveal">
               <div className="impact-ripple" aria-hidden="true">
                 <span /><span /><span />
@@ -636,20 +635,15 @@ export default function Site() {
         <section id="whales" className="block split-bg">
           <RocketLines />
           <div className="wrap">
-            <SecHead title="WHO ARE THE WHALES" sub="THE SILENT FORCE" />
-            <p className="whales-intro reveal">The whales significantly impact liquidity and price stability within the cryptocurrency realm.</p>
-            <div className="whales-cards">
-              {[
-                ["💧", "Liquidity", "Their substantial holdings give them power over the amount of liquidity available."],
-                ["📈", "Price Stability", "When whales hold, markets steady. Their moves set the tone for everyone else."],
-                ["🐋", "Market Power", "Big wallets move markets. KLW unites them so that power works for the community."],
-              ].map(([ic, t, d]) => (
-                <div key={t} className="whale-card reveal tilt">
-                  <span className="whale-ic" aria-hidden="true">{ic}</span>
-                  <h3>{t}</h3>
-                  <p>{d}</p>
-                </div>
-              ))}
+            <h2 className="sr-only">Who are the whales</h2>
+            <div className="impact-grid reveal">
+              <div className="impact-ripple" aria-hidden="true">
+                <span /><span /><span />
+                <svg viewBox="0 0 64 64"><path d="M6 38c8-14 30-20 46-8 3 2 6 1 7-2-1 9-9 14-18 13l-2 7-5-6c-9 1-20-1-28-4Z" fill="currentColor" /></svg>
+              </div>
+              <p className="impact-statement">
+                The whales significantly impact <em>liquidity</em> and <em>price stability</em> within the cryptocurrency realm. Their <em>substantial holdings</em> give them power over the amount of liquidity available.
+              </p>
             </div>
           </div>
           <div className="orn-frame">

@@ -702,3 +702,4 @@ section#community-head > :not(.rocket-lines), section#rugs > :not(.rocket-lines)
 .whale-card h3 { margin: 0 0 10px; font-family: var(--font-head); font-size: 22px; color: #ffd34d; letter-spacing: .02em; }
 .whale-card p { margin: 0; color: rgba(230, 238, 255, .9); font-size: 16.5px; line-height: 1.65; }
 @media (max-width: 860px) { .whales-cards { grid-template-columns: 1fr; } }
+.impact-sec .impact-statement { text-transform: uppercase; }
