@@ -699,6 +699,7 @@ export default function Site() {
 
         {/* ECOSYSTEM */}
         <section id="ecosystem" className="block eco-section">
+          <RocketLines />
           <div className="wrap">
             <div className="eco-header reveal">
               <span className="eco-pill">BULLRUN ECOSYSTEM</span>

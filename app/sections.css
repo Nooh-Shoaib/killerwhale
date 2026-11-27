@@ -703,3 +703,11 @@ section#community-head > :not(.rocket-lines), section#rugs > :not(.rocket-lines)
 .whale-card p { margin: 0; color: rgba(230, 238, 255, .9); font-size: 16.5px; line-height: 1.65; }
 @media (max-width: 860px) { .whales-cards { grid-template-columns: 1fr; } }
 .impact-sec .impact-statement { text-transform: uppercase; }
+/* same pulsing gold glow as the journey box on every text box */
+.klw-intro-card, .impact-grid, .whale-card { border-color: #e0b032; animation: glowPulse 2.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .klw-intro-card, .impact-grid, .whale-card { animation: none; } }
+/* Ecosystem: blue water background (all screen sizes) */
+html body section#ecosystem {
+  --mbg: url(/kw/ecosystem-water-bg.png);
+  background: linear-gradient(180deg, rgba(4, 11, 31, .35) 0%, rgba(4, 11, 31, .15) 40%, rgba(4, 11, 31, .55) 100%), url(/kw/ecosystem-water-bg.png) center / cover no-repeat, #040b1f !important;
+}
