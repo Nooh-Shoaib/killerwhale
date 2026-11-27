@@ -573,6 +573,11 @@ export default function Site() {
           <Image src="/kw/our-mission-banner.png" alt="Our Mission: uniting the top 1% of crypto investors. A golden $KLW Killer Whale coin between two orcas in a deep-sea treasure scene" width={1672} height={941} sizes="100vw" />
         </section>
 
+        {/* RIDE WITH THE WHALES BANNER */}
+        <section className="about-img" aria-label="Come ride with the whales">
+          <Image src="/kw/ride-whales-banner.jpg" alt="KILLERWHALE.FUN: we do not follow the candles, we create candles. Come ride with the whales. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold coins and diamonds beside a KillerWhale superyacht, a private jet and a leaping whale" width={1600} height={900} sizes="100vw" />
+        </section>
+
         {/* IMPACT LINE */}
         <section className="impact-sec impact-v2">
           <RocketLines />
