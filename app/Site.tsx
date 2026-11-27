@@ -654,7 +654,7 @@ export default function Site() {
             </div>
           </div>
           <div className="orn-frame">
-          <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v5.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={1600} height={900} sizes="100vw" />
+          <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v6.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={1600} height={900} sizes="100vw" />
           <Image className="whales-banner whales-mob-v2 reveal img-mob" src="/kw/whales-banner-mobile-v2.png" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={941} height={1672} sizes="100vw" />
           </div>
         </section>
