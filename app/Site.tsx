@@ -248,23 +248,29 @@ function Intro({ done }: { done: boolean }) {
 
 
 // "KILLER WHALE – A Decentralized Community Token" section
+function RocketLines() {
+  return (
+        <svg className="rocket-lines" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+          {Array.from({ length: 22 }, (_, i) => {
+            const x = 20 + ((i * 457) % 960);
+            const b = ((i * 131) % 260) - 130;
+            return (
+              <path
+                key={i}
+                d={`M${x} 1050 C ${x + b} 720, ${x - b * 0.8} 420, ${x + b * 0.5} -50`}
+                pathLength={100}
+                style={{ animationDelay: `${((i * 0.61) % 5).toFixed(2)}s`, animationDuration: `${(3 + (i % 4) * 0.7).toFixed(1)}s` }}
+              />
+            );
+          })}
+        </svg>
+  );
+}
+
 function IntroSection({ className, titleId }: { className: string; titleId: string }) {
   return (
     <section className={`klw-intro ${className}`} aria-labelledby={titleId}>
-      <svg className="rocket-lines" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
-        {Array.from({ length: 22 }, (_, i) => {
-          const x = 20 + ((i * 457) % 960);
-          const b = ((i * 131) % 260) - 130;
-          return (
-            <path
-              key={i}
-              d={`M${x} 1050 C ${x + b} 720, ${x - b * 0.8} 420, ${x + b * 0.5} -50`}
-              pathLength={100}
-              style={{ animationDelay: `${((i * 0.61) % 5).toFixed(2)}s`, animationDuration: `${(3 + (i % 4) * 0.7).toFixed(1)}s` }}
-            />
-          );
-        })}
-      </svg>
+      <RocketLines />
       <div className="wrap">
         <div className="klw-intro-card reveal">
           <h2 id={titleId} className="klw-intro-title">
@@ -549,6 +555,7 @@ export default function Site() {
 
         {/* MISSION: TOP 1% */}
         <section className="klw-intro klw-mission" aria-labelledby="klw-mission-title">
+          <RocketLines />
           <div className="wrap">
             <div className="klw-intro-card reveal">
               <h2 id="klw-mission-title" className="klw-intro-title">

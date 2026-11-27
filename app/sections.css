@@ -645,3 +645,4 @@ section.klw-intro:not(.klw-mission) { background: url(/kw/intro-water-bg.png) ce
   100% { stroke-dashoffset: -100; opacity: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .rocket-lines { display: none; } }
+section.klw-intro.klw-mission { background: url(/kw/intro-water-bg.png) center / cover no-repeat, #030a1c !important; }
