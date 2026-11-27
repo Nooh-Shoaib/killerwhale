@@ -714,3 +714,12 @@ html body section#ecosystem {
 @media (max-width: 700px) {
   #whales .whales-banner.whales-mob-v2 { width: 100% !important; margin: 0 !important; border-radius: 0 !important; aspect-ratio: 941 / 1672; object-fit: cover; }
 }
+/* mobile: no empty space under the panic-sell banner (banner sits right on the community section) */
+@media (max-width: 700px) {
+  html body section#whales { padding-bottom: 0 !important; }
+  #whales .orn-frame { padding-bottom: 0 !important; }
+  #whales .orn-frame::before {
+    background:
+      url(/kw/divider-gold-top.png) center top / var(--orn-w) auto no-repeat !important;
+  }
+}
