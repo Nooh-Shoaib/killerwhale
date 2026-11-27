@@ -548,8 +548,9 @@ export default function Site() {
         <IntroSection className="" titleId="klw-intro-title" />
 
         {/* WELCOME BANNER */}
-        <section className="about-img" aria-label="Our mission: uniting the top 1% of crypto investors">
-          <Image src="/kw/our-mission-banner.png" alt="Our Mission: uniting the top 1% of crypto investors. A golden $KLW Killer Whale coin between two orcas in a deep-sea treasure scene" width={1672} height={941} sizes="100vw" />
+        <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
+          <Image className="img-desk" src="/kw/welcome-desktop-v2.jpg" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={1600} height={900} sizes="100vw" />
+          <Image className="img-mob" src="/kw/welcome-mobile-v2.png" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={941} height={1672} sizes="100vw" />
         </section>
 
         {/* MISSION: TOP 1% */}
@@ -568,9 +569,8 @@ export default function Site() {
         </section>
 
         {/* ABOUT BANNER */}
-        <section id="about" className="about-img" aria-label="About KillerWhale">
-          <Image src="/kw/about-banner-v2.webp" alt="KillerWhale, the first token dedicated to crypto whales: working hard while having fun, building the largest whale community, 100% of supply in the liquidity pool with a 1% burn tax, and a movement bringing the top predators to the Bullrun ecosystem" width={2048} height={768} sizes="100vw" className="img-desk" />
-          <Image src="/kw/about-banner-mobile-v2.webp" alt="KillerWhale, the first token ever dedicated to crypto whales: the first fully dedicated token to the crypto whales on the blockchain, a healthy mix of making money while having fun, building the largest whale community in the crypto space, and a movement bringing the top predators of the industry to the Bullrun ecosystem" width={941} height={1672} sizes="100vw" className="img-mob" />
+        <section id="about" className="about-img" aria-label="Our mission: uniting the top 1% of crypto investors">
+          <Image src="/kw/our-mission-banner.png" alt="Our Mission: uniting the top 1% of crypto investors. A golden $KLW Killer Whale coin between two orcas in a deep-sea treasure scene" width={1672} height={941} sizes="100vw" />
         </section>
 
         {/* IMPACT LINE */}
