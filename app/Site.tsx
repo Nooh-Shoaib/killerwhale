@@ -251,15 +251,15 @@ function Intro({ done }: { done: boolean }) {
 function RocketLines() {
   return (
         <svg className="rocket-lines" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
-          {Array.from({ length: 22 }, (_, i) => {
-            const x = 20 + ((i * 457) % 960);
-            const b = ((i * 131) % 260) - 130;
+          {Array.from({ length: 7 }, (_, i) => {
+            const x = [120, 380, 640, 880, 250, 510, 770][i];
+            const b = (i % 2 ? -1 : 1) * (160 + (i % 3) * 50);
             return (
               <path
                 key={i}
-                d={`M${x} 1050 C ${x + b} 720, ${x - b * 0.8} 420, ${x + b * 0.5} -50`}
+                d={`M${x} 1050 C ${x} 650, ${x + b * 0.25} 250, ${x + b} -50`}
                 pathLength={100}
-                style={{ animationDelay: `${((i * 0.61) % 5).toFixed(2)}s`, animationDuration: `${(3 + (i % 4) * 0.7).toFixed(1)}s` }}
+                style={{ animationDelay: `${i < 4 ? i * 0.25 : 2.2 + (i - 4) * 0.25}s` }}
               />
             );
           })}
