@@ -575,7 +575,8 @@ export default function Site() {
 
         {/* RIDE WITH THE WHALES BANNER */}
         <section className="about-img" aria-label="Come ride with the whales">
-          <Image src="/kw/ride-whales-banner.jpg" alt="KILLERWHALE.FUN: we do not follow the candles, we create candles. Come ride with the whales. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold coins and diamonds beside a KillerWhale superyacht, a private jet and a leaping whale" width={1600} height={900} sizes="100vw" />
+          <Image src="/kw/ride-whales-banner.jpg" alt="KILLERWHALE.FUN: we do not follow the candles, we create candles. Come ride with the whales. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold coins and diamonds beside a KillerWhale superyacht, a private jet and a leaping whale" width={1600} height={900} sizes="100vw" className="img-desk" />
+          <Image src="/kw/ride-whales-banner-mobile.png" alt="KILLERWHALE.FUN: we do not follow the candles, we create candles. Come ride with the whales. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold coins and diamonds beside a KillerWhale superyacht, a private jet and a leaping whale" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* IMPACT LINE */}
