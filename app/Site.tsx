@@ -576,6 +576,7 @@ export default function Site() {
 
         {/* IMPACT LINE */}
         <section className="impact-sec">
+          <RocketLines />
           <h2 className="journey-text reveal tilt glow-box">
             <span className="jw">AS THESE CRYPTO WHALES NAVIGATE THE </span><span className="jy">CRYPTO SEAS</span>
             <span className="jw">, THEIR ACTIONS CREATE </span><span className="jy">IMPACT CASCADES</span>
@@ -627,10 +628,11 @@ export default function Site() {
 
         {/* WHO ARE WHALES */}
         <section id="whales" className="block split-bg">
+          <RocketLines />
           <div className="wrap">
             <h2 className="sr-only">Who are the whales</h2>
             <div className="panel reveal tilt whales-solo">
-              <p className="quote">The whales significantly impact liquidity and price stability within the cryptocurrency realm. Their substantial holdings give them power over the amount of liquidity available.</p>
+              <p className="quote">The whales significantly impact <b>liquidity</b> and <b>price stability</b> within the cryptocurrency realm. Their <b>substantial holdings</b> give them power over the amount of liquidity available.</p>
             </div>
           </div>
           <div className="orn-frame">
