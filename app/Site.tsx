@@ -570,7 +570,8 @@ export default function Site() {
 
         {/* ABOUT BANNER */}
         <section id="about" className="about-img" aria-label="Our mission: uniting the top 1% of crypto investors">
-          <Image src="/kw/our-mission-banner.png" alt="Our Mission: uniting the top 1% of crypto investors. A golden $KLW Killer Whale coin between two orcas in a deep-sea treasure scene" width={1672} height={941} sizes="100vw" />
+          <Image src="/kw/our-mission-banner.png" alt="Our Mission: uniting the top 1% of crypto investors. A golden $KLW Killer Whale coin between two orcas in a deep-sea treasure scene" width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/our-mission-banner-mobile.png" alt="Our Mission: uniting the top 1% of crypto investors. A golden $KLW Killer Whale coin between two orcas in a deep-sea treasure scene" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* RIDE WITH THE WHALES BANNER */}
