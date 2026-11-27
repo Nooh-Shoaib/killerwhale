@@ -710,3 +710,7 @@ html body section#ecosystem {
   background: linear-gradient(180deg, rgba(4, 11, 31, .35) 0%, rgba(4, 11, 31, .15) 40%, rgba(4, 11, 31, .55) 100%), url(/kw/ecosystem-water-bg.png) center / cover no-repeat, #040b1f !important;
 }
 .htb-card.tilt { transition: transform .25s ease-out; }
+/* mobile panic-sell banner: full width with the same gold frame as the other banners */
+@media (max-width: 700px) {
+  #whales .whales-banner.whales-mob-v2 { width: 100% !important; margin: 0 !important; border-radius: 0 !important; aspect-ratio: 941 / 1672; object-fit: cover; }
+}
