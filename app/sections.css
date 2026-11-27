@@ -655,3 +655,50 @@ section.klw-intro.klw-mission { background: url(/kw/intro-water-bg.png) center /
 #whales .whales-solo .quote { font-family: var(--font-head); font-weight: 700; letter-spacing: .01em; color: #fff; text-shadow: 0 2px 8px rgba(0, 0, 0, .7); }
 #whales .whales-solo .quote b { color: #ffd34d; font-weight: 800; text-shadow: 0 0 12px rgba(255, 196, 0, .45); }
 #whales > .orn-frame { position: relative; z-index: 2; background: #030a1c; }
+
+/* Water bg + rocket lines: Social Network head + Rugs to Riches */
+section#community-head, section#rugs { position: relative; overflow: hidden; clip-path: none !important; background: url(/kw/intro-water-bg.png) center / cover no-repeat, #030a1c !important; }
+section#community-head::after, section#rugs::after { content: none !important; display: none !important; }
+section#community-head > :not(.rocket-lines), section#rugs > :not(.rocket-lines) { position: relative; z-index: 1; }
+
+/* ===== Impact section v2 (full section, not a banner strip) ===== */
+.impact-sec.impact-v2 { padding: clamp(64px, 8vw, 110px) 0 !important; text-align: center; }
+.impact-v2 .sec-head { margin-bottom: clamp(28px, 4vw, 44px); }
+.impact-grid {
+  max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 200px 1fr; align-items: center; gap: clamp(24px, 4vw, 56px);
+  padding: clamp(28px, 4vw, 52px) clamp(22px, 4vw, 56px); text-align: left; border-radius: 24px;
+  background: linear-gradient(160deg, rgba(255, 211, 77, .08), rgba(4, 12, 34, .85) 45%);
+  border: 1px solid rgba(255, 211, 77, .4); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 30px 70px -30px rgba(0, 0, 0, .8), 0 0 50px -20px rgba(255, 196, 0, .4);
+}
+.impact-ripple { position: relative; width: 200px; aspect-ratio: 1; display: grid; place-items: center; color: #ffd34d; }
+.impact-ripple svg { width: 46%; filter: drop-shadow(0 0 12px rgba(255, 196, 0, .7)); position: relative; z-index: 1; }
+.impact-ripple span { position: absolute; inset: 30%; border: 2px solid rgba(255, 211, 77, .7); border-radius: 50%; animation: ripple-out 3s ease-out infinite; }
+.impact-ripple span:nth-child(2) { animation-delay: 1s; }
+.impact-ripple span:nth-child(3) { animation-delay: 2s; }
+@keyframes ripple-out { from { inset: 30%; opacity: 1; } to { inset: -6%; opacity: 0; } }
+.impact-statement {
+  margin: 0; font-family: var(--font-head); font-weight: 700; font-size: clamp(22px, 2.6vw, 38px); line-height: 1.35; color: #fff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, .6);
+}
+.impact-statement em { font-style: normal; color: #ffd34d; text-shadow: 0 0 14px rgba(255, 196, 0, .5); }
+@media (max-width: 760px) {
+  .impact-grid { grid-template-columns: 1fr; text-align: center; justify-items: center; }
+  .impact-ripple { width: 140px; }
+}
+
+/* ===== Who are the whales: heading + 3 cards ===== */
+#whales .wrap { padding-bottom: clamp(36px, 5vw, 64px); }
+.whales-intro { max-width: 820px; margin: -16px auto clamp(28px, 4vw, 44px); text-align: center; color: #eef3ff; font-size: clamp(17px, 1.6vw, 22px); line-height: 1.6; }
+.whales-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2vw, 28px); max-width: 1200px; margin: 0 auto; }
+.whale-card {
+  padding: 32px 26px; border-radius: 20px; text-align: center;
+  background: linear-gradient(160deg, rgba(255, 211, 77, .08), rgba(4, 12, 34, .85) 45%);
+  border: 1px solid rgba(255, 211, 77, .35); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 20px 50px -20px rgba(0, 0, 0, .8);
+}
+.whale-ic { display: inline-grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; font-size: 30px; margin-bottom: 16px;
+  background: radial-gradient(circle, rgba(255, 211, 77, .25), rgba(255, 211, 77, .05)); border: 1px solid rgba(255, 211, 77, .5); box-shadow: 0 0 24px rgba(255, 196, 0, .3); }
+.whale-card h3 { margin: 0 0 10px; font-family: var(--font-head); font-size: 22px; color: #ffd34d; letter-spacing: .02em; }
+.whale-card p { margin: 0; color: rgba(230, 238, 255, .9); font-size: 16.5px; line-height: 1.65; }
+@media (max-width: 860px) { .whales-cards { grid-template-columns: 1fr; } }

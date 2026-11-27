@@ -574,13 +574,20 @@ export default function Site() {
         </section>
 
         {/* IMPACT LINE */}
-        <section className="impact-sec">
+        <section className="impact-sec impact-v2">
           <RocketLines />
-          <h2 className="journey-text reveal tilt glow-box">
-            <span className="jw">AS THESE CRYPTO WHALES NAVIGATE THE </span><span className="jy">CRYPTO SEAS</span>
-            <span className="jw">, THEIR ACTIONS CREATE </span><span className="jy">IMPACT CASCADES</span>
-            <span className="jw">, RESONATING FAR BEYOND THEIR HOLDINGS.</span>
-          </h2>
+          <div className="wrap">
+            <SecHead title="IMPACT CASCADES" sub="THE RIPPLE EFFECT" />
+            <div className="impact-grid reveal">
+              <div className="impact-ripple" aria-hidden="true">
+                <span /><span /><span />
+                <svg viewBox="0 0 64 64"><path d="M6 38c8-14 30-20 46-8 3 2 6 1 7-2-1 9-9 14-18 13l-2 7-5-6c-9 1-20-1-28-4Z" fill="currentColor" /></svg>
+              </div>
+              <h3 className="impact-statement">
+                As these crypto whales navigate the <em>crypto seas</em>, their actions create <em>impact cascades</em>, resonating far beyond their holdings.
+              </h3>
+            </div>
+          </div>
         </section>
 
         {/* JOURNEY BANNER */}
@@ -629,14 +636,24 @@ export default function Site() {
         <section id="whales" className="block split-bg">
           <RocketLines />
           <div className="wrap">
-            <h2 className="sr-only">Who are the whales</h2>
-            <div className="panel reveal tilt whales-solo">
-              <p className="quote">The whales significantly impact <b>liquidity</b> and <b>price stability</b> within the cryptocurrency realm. Their <b>substantial holdings</b> give them power over the amount of liquidity available.</p>
+            <SecHead title="WHO ARE THE WHALES" sub="THE SILENT FORCE" />
+            <p className="whales-intro reveal">The whales significantly impact liquidity and price stability within the cryptocurrency realm.</p>
+            <div className="whales-cards">
+              {[
+                ["💧", "Liquidity", "Their substantial holdings give them power over the amount of liquidity available."],
+                ["📈", "Price Stability", "When whales hold, markets steady. Their moves set the tone for everyone else."],
+                ["🐋", "Market Power", "Big wallets move markets. KLW unites them so that power works for the community."],
+              ].map(([ic, t, d]) => (
+                <div key={t} className="whale-card reveal tilt">
+                  <span className="whale-ic" aria-hidden="true">{ic}</span>
+                  <h3>{t}</h3>
+                  <p>{d}</p>
+                </div>
+              ))}
             </div>
           </div>
           <div className="orn-frame">
-          <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v4.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in tuxedos and evening gowns celebrating at sunset with champagne, gold coins and diamonds beside a KillerWhale superyacht and a private jet, with whales leaping from the sea" width={1600} height={900} sizes="100vw" />
-          <Image className="whales-banner whales-banner-mob reveal img-mob" src="/kw/whales-banner-mobile.png" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in tuxedos and evening gowns celebrating at sunset with champagne, gold coins and diamonds beside a KillerWhale superyacht and a private jet, with whales leaping from the sea" width={941} height={1672} sizes="100vw" />
+          <Image className="whales-banner reveal" src="/kw/whales-banner-v5.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={1600} height={900} sizes="100vw" />
           </div>
         </section>
 
@@ -668,6 +685,7 @@ export default function Site() {
 
         {/* COMMUNITY / SOCIAL NETWORK: title + journey text */}
         <section id="community-head" className="block alt comm-head">
+          <RocketLines />
           <div className="wrap">
             <SecHead title="SOCIAL NETWORK" sub="COMMUNITY" />
               <h2 className="journey-text reveal tilt glow-box">
@@ -876,6 +894,7 @@ export default function Site() {
 
         {/* RUGS TO RICHES */}
         <section id="rugs" className="block riches">
+          <RocketLines />
           <div className="wrap">
             <SecHead title="FROM RUGS TO RICHES" sub="SUCCESS IS ALL WE KNOW" />
             <div className="riches-modern reveal">
