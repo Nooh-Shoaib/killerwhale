@@ -76,7 +76,7 @@ function Logo({ size = 64, className = "" }: { size?: number; className?: string
     // only work while the logo is actually on screen (and not inside the faded-out intro)
     const vio = new IntersectionObserver(([e]) => {
       visible = e.isIntersecting;
-      if (visible) video.play().catch(() => {});
+      if (visible) video.play().catch(() => { });
       else video.pause();
     });
     vio.observe(canvas);
@@ -105,7 +105,7 @@ function Logo({ size = 64, className = "" }: { size?: number; className?: string
         ctx.putImageData(img, 0, 0);
       }
     };
-    video.play().catch(() => {});
+    video.play().catch(() => { });
     raf = requestAnimationFrame(draw);
     return () => {
       cancelAnimationFrame(raf);
@@ -250,20 +250,20 @@ function Intro({ done }: { done: boolean }) {
 // "KILLER WHALE – A Decentralized Community Token" section
 function RocketLines() {
   return (
-        <svg className="rocket-lines" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
-          {Array.from({ length: 7 }, (_, i) => {
-            const x = [120, 380, 640, 880, 250, 510, 770][i];
-            const b = (i % 2 ? -1 : 1) * (160 + (i % 3) * 50);
-            return (
-              <path
-                key={i}
-                d={`M${x} 1050 C ${x} 650, ${x + b * 0.25} 250, ${x + b} -50`}
-                pathLength={100}
-                style={{ animationDelay: `${i < 4 ? i * 0.25 : 2.2 + (i - 4) * 0.25}s` }}
-              />
-            );
-          })}
-        </svg>
+    <svg className="rocket-lines" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+      {Array.from({ length: 7 }, (_, i) => {
+        const x = [120, 380, 640, 880, 250, 510, 770][i];
+        const b = (i % 2 ? -1 : 1) * (160 + (i % 3) * 50);
+        return (
+          <path
+            key={i}
+            d={`M${x} 1050 C ${x} 650, ${x + b * 0.25} 250, ${x + b} -50`}
+            pathLength={100}
+            style={{ animationDelay: `${i < 4 ? i * 0.25 : 2.2 + (i - 4) * 0.25}s` }}
+          />
+        );
+      })}
+    </svg>
   );
 }
 
@@ -468,67 +468,67 @@ export default function Site() {
       <main>
         {/* HERO */}
         {HERO_BANNER ? (
-        <section id="home" className="hero-banner">
-          <Image
-            src="/kw/hero-banner-v4.webp"
-            alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Think big, ride with the whales, build generational wealth."
-            width={1672}
-            height={941}
-            sizes="100vw"
-            className="hb-img-desk"
-            priority
-          />
-          <Image
-            src="/kw/hero-mobile-banner.png"
-            alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Deep liquidity, true burn (1%), strong community, long-term wealth. Think big, ride the whale, build generational wealth."
-            width={941}
-            height={1672}
-            sizes="100vw"
-            className="hb-img-mob"
-          />
-          <Ext className="hb-btn hb-buy" href={BUY_URL}>
-            <span className="hb-buy-txt"><small>BUY</small>KILLERWHALE</span>
-          </Ext>
-          <Ext className="hb-btn hb-chart" href={DEX_URL}>
-            <span>DEXTOOLS</span>
-          </Ext>
-          <HeroCapsule />
-        </section>
+          <section id="home" className="hero-banner">
+            <Image
+              src="/kw/hero-banner-v4.webp"
+              alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Think big, ride with the whales, build generational wealth."
+              width={1672}
+              height={941}
+              sizes="100vw"
+              className="hb-img-desk"
+              priority
+            />
+            <Image
+              src="/kw/hero-mobile-banner.png"
+              alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Deep liquidity, true burn (1%), strong community, long-term wealth. Think big, ride the whale, build generational wealth."
+              width={941}
+              height={1672}
+              sizes="100vw"
+              className="hb-img-mob"
+            />
+            <Ext className="hb-btn hb-buy" href={BUY_URL}>
+              <span className="hb-buy-txt"><small>BUY</small>KILLERWHALE</span>
+            </Ext>
+            <Ext className="hb-btn hb-chart" href={DEX_URL}>
+              <span>DEXTOOLS</span>
+            </Ext>
+            <HeroCapsule />
+          </section>
         ) : (
-        <section id="home" className={`hero ${introDone ? "go" : ""}`}>
-          <div className="hero-bg" />
-          <div className="hero-shade" />
-          <div className="sparkles" aria-hidden>
-            {Array.from({ length: 18 }).map((_, i) => <i key={i} style={{ left: `${(i * 53) % 100}%`, animationDelay: `${(i % 6) * 0.8}s` }} />)}
-          </div>
-          <div className="hero-inner">
-            <h1 className="sr-only">Welcome to KILLERWHALE.FUN – Home of the Whales</h1>
-            <Image className="hero-title" src="/kw/title.webp" alt="Welcome to KILLERWHALE.FUN – Home of the Whales" width={1800} height={563} sizes="(max-width: 960px) 96vw, 920px" preload />
-            <div className="r-bar">
-              <div className="r-side">
-                <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="20" x2="18" y2="10" /><line x1="12" y1="20" x2="12" y2="4" /><line x1="6" y1="20" x2="6" y2="14" /><polyline points="4 8 10 3 16 7 22 2" /></svg></span><span className="r-lbl"><span>DEEP</span><span>LIQUIDITY</span></span></div>
-                <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><polyline points="9 12 11 14 15 10" /></svg></span><span className="r-lbl"><span>TRUE</span><span>BURN (1%)</span></span></div>
-              </div>
-              <div className="r-center">
-                <div className="r-cta">
-                  <Ext className="r-gold" href={BUY_URL}>
-                    <span className="r-lg">BUY</span>
-                  </Ext>
-                  <Ext className="r-dex" href={DEX_URL}>
-                    <span className="r-lg">CHART</span>
-                  </Ext>
-                </div>
-                <CopyCapsule />
-              </div>
-              <div className="r-side">
-                <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg></span><span className="r-lbl"><span>STRONG</span><span>COMMUNITY</span></span></div>
-                <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3h12l4 6-10 13L2 9z" /><path d="M2 9h20M12 22 8 9l4-6 4 6z" /></svg></span><span className="r-lbl"><span>LONG-TERM</span><span>WEALTH</span></span></div>
-              </div>
+          <section id="home" className={`hero ${introDone ? "go" : ""}`}>
+            <div className="hero-bg" />
+            <div className="hero-shade" />
+            <div className="sparkles" aria-hidden>
+              {Array.from({ length: 18 }).map((_, i) => <i key={i} style={{ left: `${(i * 53) % 100}%`, animationDelay: `${(i % 6) * 0.8}s` }} />)}
             </div>
-            <div className="hero-slogan"><span className="shine">THINK BIG. RIDE THE WHALE. BUILD GENERATIONAL WEALTH.</span></div>
-          </div>
-          <a href="#about" className="scroll-cue" aria-label="Scroll down"><span /></a>
-        </section>
+            <div className="hero-inner">
+              <h1 className="sr-only">Welcome to KILLERWHALE.FUN – Home of the Whales</h1>
+              <Image className="hero-title" src="/kw/title.webp" alt="Welcome to KILLERWHALE.FUN – Home of the Whales" width={1800} height={563} sizes="(max-width: 960px) 96vw, 920px" preload />
+              <div className="r-bar">
+                <div className="r-side">
+                  <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><line x1="18" y1="20" x2="18" y2="10" /><line x1="12" y1="20" x2="12" y2="4" /><line x1="6" y1="20" x2="6" y2="14" /><polyline points="4 8 10 3 16 7 22 2" /></svg></span><span className="r-lbl"><span>DEEP</span><span>LIQUIDITY</span></span></div>
+                  <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /><polyline points="9 12 11 14 15 10" /></svg></span><span className="r-lbl"><span>TRUE</span><span>BURN (1%)</span></span></div>
+                </div>
+                <div className="r-center">
+                  <div className="r-cta">
+                    <Ext className="r-gold" href={BUY_URL}>
+                      <span className="r-lg">BUY</span>
+                    </Ext>
+                    <Ext className="r-dex" href={DEX_URL}>
+                      <span className="r-lg">CHART</span>
+                    </Ext>
+                  </div>
+                  <CopyCapsule />
+                </div>
+                <div className="r-side">
+                  <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M23 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg></span><span className="r-lbl"><span>STRONG</span><span>COMMUNITY</span></span></div>
+                  <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3h12l4 6-10 13L2 9z" /><path d="M2 9h20M12 22 8 9l4-6 4 6z" /></svg></span><span className="r-lbl"><span>LONG-TERM</span><span>WEALTH</span></span></div>
+                </div>
+              </div>
+              <div className="hero-slogan"><span className="shine">THINK BIG. RIDE THE WHALE. BUILD GENERATIONAL WEALTH.</span></div>
+            </div>
+            <a href="#about" className="scroll-cue" aria-label="Scroll down"><span /></a>
+          </section>
         )}
 
         {/* TICKER */}
@@ -555,7 +555,11 @@ export default function Site() {
         <IntroSection className="" titleId="klw-intro-title" />
 
         {/* WELCOME BANNER */}
-        <section className="about-img" aria-label="Welcome to the digital world of KillerWhale whales">
+        <section className="about-img banner-titled" aria-labelledby="first-token-title">
+          <div className="banner-title">
+            <h2 id="first-token-title" className="gold-text">KILLERWHALE</h2>
+            <p className="first-token-sub">FIRST TOKEN DEDICATED TO WHALES</p>
+          </div>
           <Image className="img-desk" src="/kw/welcome-desktop-v2.jpg" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={1600} height={900} sizes="100vw" />
           <Image className="img-mob" src="/kw/welcome-mobile-v2.png" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={941} height={1672} sizes="100vw" />
         </section>
@@ -664,35 +668,35 @@ export default function Site() {
             </div>
           </div>
           <div className="orn-frame">
-          <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v6.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={1600} height={900} sizes="100vw" />
-          <Image className="whales-banner whales-mob-v2 reveal img-mob" src="/kw/whales-banner-mobile-v2.png" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={941} height={1672} sizes="100vw" />
+            <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v6.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={1600} height={900} sizes="100vw" />
+            <Image className="whales-banner whales-mob-v2 reveal img-mob" src="/kw/whales-banner-mobile-v2.png" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={941} height={1672} sizes="100vw" />
           </div>
         </section>
 
         {/* LIQUIDITY — hidden for now. Set SHOW_LIQUIDITY = true (top of file) to bring it back. */}
         {SHOW_LIQUIDITY && (
-        <section id="liquidity" className="block liquidity">
-          <div className="wrap">
-            <p className="kicker reveal">WE BRING AWARENESS TO THE IMPORTANCE OF LIQUIDITY AND SUSTAINABLE FUNDAMENTALS.</p>
-            <SecHead title="LIQUIDITY" />
-            <div className="liq-grid">
-              {[
-                "LIQUIDITY is the engine behind any ecosystem and is the element that dictates boom and bust cycles or better known as bull markets or bear markets.",
-                "We have developed an ecosystem that organically retains and sustains liquidity in a way that is scalable and self-sufficient.",
-                "This is our claim to fame that will forever change how the world views crypto again!",
-                "Our mission is to accumulate the deepest liquidity pool for the holders.",
-              ].map((t, i) => (
-                <div className="liq reveal tilt" key={i} style={{ transitionDelay: `${i * 0.1}s` }}>
-                  <span className="num">0{i + 1}</span><p>{t}</p>
-                </div>
-              ))}
+          <section id="liquidity" className="block liquidity">
+            <div className="wrap">
+              <p className="kicker reveal">WE BRING AWARENESS TO THE IMPORTANCE OF LIQUIDITY AND SUSTAINABLE FUNDAMENTALS.</p>
+              <SecHead title="LIQUIDITY" />
+              <div className="liq-grid">
+                {[
+                  "LIQUIDITY is the engine behind any ecosystem and is the element that dictates boom and bust cycles or better known as bull markets or bear markets.",
+                  "We have developed an ecosystem that organically retains and sustains liquidity in a way that is scalable and self-sufficient.",
+                  "This is our claim to fame that will forever change how the world views crypto again!",
+                  "Our mission is to accumulate the deepest liquidity pool for the holders.",
+                ].map((t, i) => (
+                  <div className="liq reveal tilt" key={i} style={{ transitionDelay: `${i * 0.1}s` }}>
+                    <span className="num">0{i + 1}</span><p>{t}</p>
+                  </div>
+                ))}
+              </div>
+              <div className="king reveal">
+                <p><b>BULLRUN ECOSYSTEM</b> - Aims to be the most <b>LIQUID UTILITY TOKENS</b>.</p>
+                <p className="gold-text big">It is time for BULLRUN to reign supreme, as the undisputed LIQUIDITY KING.</p>
+              </div>
             </div>
-            <div className="king reveal">
-              <p><b>BULLRUN ECOSYSTEM</b> - Aims to be the most <b>LIQUID UTILITY TOKENS</b>.</p>
-              <p className="gold-text big">It is time for BULLRUN to reign supreme, as the undisputed LIQUIDITY KING.</p>
-            </div>
-          </div>
-        </section>
+          </section>
         )}
 
         {/* COMMUNITY / SOCIAL NETWORK: title + journey text */}
@@ -700,12 +704,12 @@ export default function Site() {
           <RocketLines />
           <div className="wrap">
             <SecHead title="SOCIAL NETWORK" sub="COMMUNITY" />
-              <h2 className="journey-text reveal tilt glow-box">
-                <span className="jw">ENJOY THE JOURNEY ON OUR WAY TO </span><span className="jy">THE TOP</span>
-                <span className="jw">, AS WE MAKE HISTORY OF BUILDING THE </span>
-                <span className="jy">LARGEST WHALE COMMUNITY</span>
-                <span className="jw"> IN THE CRYPTO SPACE.</span>
-              </h2>
+            <h2 className="journey-text reveal tilt glow-box">
+              <span className="jw">ENJOY THE JOURNEY ON OUR WAY TO </span><span className="jy">THE TOP</span>
+              <span className="jw">, AS WE MAKE HISTORY OF BUILDING THE </span>
+              <span className="jy">LARGEST WHALE COMMUNITY</span>
+              <span className="jw"> IN THE CRYPTO SPACE.</span>
+            </h2>
           </div>
         </section>
 
@@ -713,6 +717,11 @@ export default function Site() {
         <section id="community" className="about-img" aria-label="KillerWhale social network">
           <Image src="/kw/social-network-banner-v2.png" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador" width={1672} height={941} sizes="100vw" className="img-desk" />
           <Image src="/kw/social-network-banner-mobile-v2.png" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador. KillerWhale Bullrun community is a movement." width={941} height={1672} sizes="100vw" className="img-mob" />
+        </section>
+        {/* ECOSYSTEM BANNER: BullRun.life, Survivor.ws, KillerWhale.fun */}
+        <section className="about-img eco-banner" aria-label="BullRun ecosystem: BullRun.life, Survivor.ws and KillerWhale.fun">
+          <Image src="/kw/ecosystem-banner.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/ecosystem-banner-mobile.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* ECOSYSTEM */}
@@ -760,11 +769,11 @@ export default function Site() {
               <span className="eco-media-label">Official Channels</span>
               <div className="eco-media-links">
                 <Ext href="https://youtube.com/@SteveBullRun?si=3gwdJSYpxow7qd-a" className="eco-yt-btn">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" /></svg>
                   <span>Steve BullRun</span>
                 </Ext>
                 <Ext href="https://youtube.com/@BullRunLifeWomen?si=7G-dYjToXF4cdCIG" className="eco-yt-btn">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" /></svg>
                   <span>BullRun Life Women</span>
                 </Ext>
               </div>
@@ -772,11 +781,6 @@ export default function Site() {
           </div>
         </section>
 
-        {/* ECOSYSTEM BANNER: BullRun.life, Survivor.ws, KillerWhale.fun */}
-        <section className="about-img eco-banner" aria-label="BullRun ecosystem: BullRun.life, Survivor.ws and KillerWhale.fun">
-          <Image src="/kw/ecosystem-banner.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={1672} height={941} sizes="100vw" className="img-desk" />
-          <Image src="/kw/ecosystem-banner-mobile.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={941} height={1672} sizes="100vw" className="img-mob" />
-        </section>
 
         {/* HOW TO BUY BANNER */}
         <section className="about-img htb-banner banner-titled" aria-labelledby="simple-methods-title">
@@ -953,6 +957,7 @@ export default function Site() {
               <h3 className="disc-title">Disclaimer</h3>
               <p>The content provided on the KILLERWHALE.FUN website is intended solely for educational purposes. It is not to be construed as financial or investment advice. We strongly advise all users to conduct their own thorough research and due diligence before making any investment decisions in cryptocurrency projects. The responsibility for any financial actions taken based on the information provided on this website rests entirely with the individual user.</p>
             </div>
+            <p className="foot-finale"><span>THINK BIG</span><i>✦</i><span>RIDE WITH THE WHALES</span><i>✦</i><span>BUILD GENERATIONAL WEALTH</span></p>
             <p className="copy">© {new Date().getFullYear()} KILLERWHALE.FUN</p>
           </div>
         </footer>

@@ -723,3 +723,167 @@ html body section#ecosystem {
       url(/kw/divider-gold-top.png) center top / var(--orn-w) auto no-repeat !important;
   }
 }
+
+/* ===== all titles: shiny metallic silver (was gold) ===== */
+html body h1.gold-text, html body h2.gold-text, html body h3.gold-text,
+html body h1 .gold-text, html body h2 .gold-text, html body h3 .gold-text,
+html body .sec-head h2, html body .banner-titled .banner-title h2,
+html body .klw-intro-title .gold-text,
+html body #security .sec-head h2.gold-text {
+  font-weight: 900 !important;
+  background: linear-gradient(180deg, #ffffff 0%, #eef2f7 22%, #b9c2cd 45%, #7d8794 52%, #dfe5ec 70%, #ffffff 84%, #9aa4b1 100%) !important;
+  -webkit-background-clip: text !important; background-clip: text !important;
+  color: transparent !important; -webkit-text-fill-color: transparent !important;
+  text-shadow: none !important;
+  filter: drop-shadow(0 3px 0 #1b2333) drop-shadow(0 0 16px rgba(210, 228, 255, .45)) !important;
+}
+html body .banner-titled .banner-title {
+  background: radial-gradient(ellipse 55% 90% at 50% 100%, rgba(200, 220, 255, .14), transparent 70%), linear-gradient(180deg, #030817, #06112e) !important;
+}
+html body .banner-titled .banner-title::after {
+  background: linear-gradient(90deg, transparent, #dfe6ef, #ffffff, #dfe6ef, transparent) !important;
+  box-shadow: 0 0 14px rgba(220, 235, 255, .8) !important;
+}
+
+/* Security title: bright white-silver so it reads over the gold coin */
+html body #security .sec-head h2.gold-text {
+  background: linear-gradient(180deg, #ffffff 0%, #ffffff 45%, #e6ebf2 70%, #c9d2de 100%) !important;
+  -webkit-background-clip: text !important; background-clip: text !important;
+  color: transparent !important; -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 3px 2px rgba(0, 0, 0, .9)) drop-shadow(0 0 18px rgba(0, 8, 25, .8)) !important;
+}
+
+/* Tokenomics + How to Buy titles: plain bright white */
+html body #tokenomics .sec-head h2.gold-text,
+html body #how-to-buy .sec-head h2.gold-text {
+  background: none !important;
+  color: #fff !important; -webkit-text-fill-color: #fff !important;
+  animation: none !important;
+  filter: drop-shadow(0 3px 2px rgba(0, 0, 0, .6)) drop-shadow(0 0 16px rgba(0, 20, 60, .5)) !important;
+}
+
+/* Intro screen: KILLERWHALE.FUN in bold shiny silver */
+html body .intro .intro-title {
+  font-weight: 900 !important;
+  background: linear-gradient(180deg, #ffffff 0%, #f3f6fa 30%, #c5ced9 50%, #eef2f7 68%, #ffffff 85%, #b7c0cc 100%) !important;
+  -webkit-background-clip: text !important; background-clip: text !important;
+  color: transparent !important; -webkit-text-fill-color: transparent !important;
+  text-shadow: none !important;
+  filter: drop-shadow(0 3px 2px rgba(0, 0, 0, .85)) drop-shadow(0 0 18px rgba(220, 235, 255, .45)) !important;
+}
+/* Intro screen: HOME OF THE WHALES bold, gold, with glowing lines either side */
+html body .intro .intro-sub {
+  display: flex; align-items: center; justify-content: center; gap: 14px;
+  font-weight: 800 !important; letter-spacing: .32em !important;
+  font-size: clamp(14px, 4vw, 24px) !important;
+  color: #ffd34d !important;
+  text-shadow: 0 2px 3px rgba(0, 0, 0, .9), 0 0 14px rgba(255, 196, 0, .65) !important;
+}
+html body .intro .intro-sub::before, html body .intro .intro-sub::after {
+  content: ""; width: clamp(24px, 7vw, 60px); height: 2px; border-radius: 2px;
+  background: linear-gradient(90deg, transparent, #ffd34d); box-shadow: 0 0 8px rgba(255, 196, 0, .8);
+}
+html body .intro .intro-sub::after { background: linear-gradient(90deg, #ffd34d, transparent); }
+
+/* HOME OF THE WHALES: extra bold */
+html body .intro .intro-sub {
+  font-family: var(--font-display) !important; font-weight: 900 !important;
+  -webkit-text-stroke: .6px #ffd34d;
+  font-size: clamp(16px, 4.6vw, 28px) !important;
+}
+
+/* HOME OF THE WHALES: centered, always one line */
+html body .intro .intro-sub {
+  width: 100%; max-width: 100vw; box-sizing: border-box; padding: 0 12px;
+  text-align: center; justify-content: center; white-space: nowrap;
+  letter-spacing: .14em !important;
+  font-size: clamp(13px, 4.2vw, 28px) !important;
+}
+@media (max-width: 480px) {
+  html body .intro .intro-sub { letter-spacing: .08em !important; gap: 8px; }
+  html body .intro .intro-sub::before, html body .intro .intro-sub::after { width: 16px; }
+}
+
+/* Welcome banner title: big silver KILLERWHALE + bold gold tagline */
+html body #first-token-title { font-size: clamp(40px, 8vw, 96px) !important; letter-spacing: .02em; }
+.first-token-sub {
+  display: flex; align-items: center; justify-content: center; gap: 12px; margin: 8px 0 0;
+  font-family: var(--font-display); font-weight: 900; text-transform: uppercase; white-space: nowrap;
+  font-size: clamp(14px, 2.6vw, 32px); letter-spacing: .1em; color: #ffd34d;
+  text-shadow: 0 2px 3px rgba(0, 0, 0, .9), 0 0 16px rgba(255, 196, 0, .6);
+}
+.first-token-sub::before, .first-token-sub::after {
+  content: "★"; font-size: .8em; color: #ffe27a; text-shadow: 0 0 10px rgba(255, 200, 40, .9);
+}
+@media (max-width: 480px) { .first-token-sub { font-size: clamp(12px, 4vw, 18px); letter-spacing: .04em; gap: 6px; } }
+
+/* Contract Security & Transparency: bold, uppercase, stylish */
+html body .tok-sec-title {
+  font-family: var(--font-display) !important; font-weight: 900 !important; text-transform: uppercase !important;
+  letter-spacing: .01em; line-height: 1.1 !important; font-size: clamp(26px, 4.4vw, 58px) !important;
+}
+html body .tok-sec-title > span {
+  color: #fff !important; -webkit-text-fill-color: #fff !important;
+  text-shadow: 0 3px 0 #0a1a3a, 0 0 18px rgba(120, 190, 255, .45);
+}
+/* Tax wallet announcement: bold capitals */
+html body .tok-renounced-bar p {
+  text-transform: uppercase !important; font-weight: 800 !important; letter-spacing: .03em; line-height: 1.45;
+}
+
+/* ===== Footer finale: golden-framed disclaimer + closing tagline ===== */
+html body .foot .disc {
+  position: relative; margin-top: 34px; padding: clamp(26px, 4vw, 44px) clamp(18px, 4vw, 48px);
+  border-radius: 22px; border: 2px solid transparent !important;
+  background:
+    linear-gradient(160deg, rgba(10, 20, 48, .92), rgba(3, 8, 24, .95)) padding-box,
+    linear-gradient(135deg, #7a5a12, #ffd76a 20%, #fff8d6 35%, #c8961e 50%, #ffe9a0 65%, #fff8d6 78%, #b8860b 90%, #7a5a12) border-box !important;
+  box-shadow: 0 0 0 1px #2a1d05, 0 0 26px rgba(255, 200, 80, .45), 0 0 60px rgba(255, 170, 30, .2), inset 0 0 30px rgba(255, 200, 80, .08) !important;
+  animation: glowPulse 2.6s ease-in-out infinite;
+}
+/* golden corner ends */
+html body .foot .disc::before, html body .foot .disc::after {
+  content: ""; position: absolute; width: 34px; height: 34px; pointer-events: none;
+  border: 3px solid #ffd76a; filter: drop-shadow(0 0 6px rgba(255, 200, 60, .9));
+}
+html body .foot .disc::before { top: -8px; left: -8px; border-right: 0; border-bottom: 0; border-radius: 12px 0 0 0; }
+html body .foot .disc::after { bottom: -8px; right: -8px; border-left: 0; border-top: 0; border-radius: 0 0 12px 0; }
+html body .foot .disc-title {
+  font-family: var(--font-display) !important; font-weight: 900 !important; text-transform: uppercase;
+  letter-spacing: .3em; font-size: clamp(22px, 3vw, 32px) !important; margin-bottom: 16px;
+  background: linear-gradient(180deg, #fff6c8, #ffd76a 40%, #c8961e 60%, #ffe38a) !important;
+  -webkit-background-clip: text !important; background-clip: text !important;
+  color: transparent !important; -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 2px 0 #3a2400) drop-shadow(0 0 12px rgba(255, 200, 60, .55));
+}
+html body .foot .disc p {
+  font-weight: 700 !important; color: #eef3ff !important; opacity: 1 !important;
+  line-height: 1.75; font-size: clamp(15px, 1.4vw, 17px); text-shadow: 0 1px 2px rgba(0, 0, 0, .7);
+}
+html body .foot .disc p b, html body .foot .disc p strong { color: #ffd34d; }
+
+/* closing "wow" tagline */
+.foot-finale {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 16px;
+  margin: clamp(36px, 5vw, 56px) auto 10px; max-width: 1000px; padding: 18px 10px;
+  font-family: var(--font-display); font-weight: 900; text-transform: uppercase; letter-spacing: .06em;
+  font-size: clamp(16px, 2.4vw, 28px); line-height: 1.2;
+  border-top: 2px solid; border-bottom: 2px solid;
+  border-image: linear-gradient(90deg, transparent, #ffd76a 20%, #fff8d6 50%, #ffd76a 80%, transparent) 1;
+}
+.foot-finale span {
+  background: linear-gradient(90deg, #ffd76a 0%, #fff8d6 25%, #ffffff 50%, #fff8d6 75%, #ffd76a 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .8)) drop-shadow(0 0 12px rgba(255, 200, 60, .45));
+  animation: finaleShine 4s linear infinite;
+}
+.foot-finale i { font-style: normal; color: #ffd76a; text-shadow: 0 0 12px rgba(255, 200, 40, .9); }
+@keyframes finaleShine { to { background-position: -200% 0; } }
+@media (max-width: 600px) { .foot-finale { flex-direction: column; gap: 6px; } .foot-finale i { font-size: .7em; } }
+@media (prefers-reduced-motion: reduce) { .foot-finale span, html body .foot .disc { animation: none; } }
+
+html body .foot .copy {
+  font-family: var(--font-head); font-weight: 800; letter-spacing: .2em; color: #ffd76a !important; opacity: 1 !important;
+  text-shadow: 0 0 10px rgba(255, 200, 60, .45);
+}
