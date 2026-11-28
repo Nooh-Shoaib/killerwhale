@@ -973,3 +973,10 @@ html body .tok-fair-card .tok-card-desc {
   font-size: clamp(16px, 1.25vw, 19px) !important; line-height: 1.7 !important; font-weight: 600 !important;
   color: #eef3ff !important; opacity: 1 !important; letter-spacing: .005em;
 }
+
+/* Footer: blue whale + KLW coins background (desktop + mobile) */
+html body footer.foot {
+  background:
+    linear-gradient(180deg, rgba(2, 6, 20, .45) 0%, rgba(2, 6, 20, .2) 35%, rgba(2, 6, 20, .35) 75%, rgba(2, 6, 20, .8) 100%),
+    url("/kw/footer-whale-bg.png") center / cover no-repeat, #02050f !important;
+}

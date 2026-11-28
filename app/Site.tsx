@@ -923,19 +923,13 @@ export default function Site() {
         </section>
 
         {/* RUGS TO RICHES */}
-        <section id="rugs" className="block riches">
-          <RocketLines />
-          <div className="wrap">
-            <SecHead title="FROM RUGS TO RICHES" sub="SUCCESS IS ALL WE KNOW" />
-            <div className="riches-modern reveal">
-              <p className="riches-lead">
-                Serving as a symbol of <em>&ldquo;From Rugs to Riches&rdquo;</em>, we follow the journey of our Killer Whale — starting from zero to becoming the top wallet in the community!
-              </p>
-              <p className="riches-sub">
-                The community will benefit from the rise of the killer whale, as these tokens accumulated will forever be taken out from the <strong>CIRCULATING</strong> supply.
-              </p>
-            </div>
+        {/* EDUCATED COMMUNITY BANNER (replaces From Rugs to Riches) */}
+        <section id="educated" className="about-img banner-titled" aria-labelledby="educated-title">
+          <div className="banner-title">
+            <h2 id="educated-title" className="gold-text">AN EDUCATED COMMUNITY IS AN INFORMED COMMUNITY.</h2>
+            <p className="first-token-sub">WE EDUCATE. INFORM. EMPOWER.</p>
           </div>
+          <Image src="/kw/educated-community-banner.png" alt="An educated community is an informed community. We educate, inform, empower. An educated, informed and empowered individual understands that blockchain technology can take full control of their digital assets, verify information independently and build decentralized solutions without relying on middlemen. Financial independence and wealth building: understanding how blockchain networks operate shifts power from traditional institutions back to the individual. Knowledge is power." width={1672} height={941} sizes="100vw" />
         </section>
 
         {/* CONTACT / FOOTER */}
