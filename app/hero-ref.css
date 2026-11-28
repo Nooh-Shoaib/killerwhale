@@ -1382,11 +1382,6 @@
   #how-to-buy, #community { background-position: center, center center !important; }
 }
 
-/* How-to-buy banner: hidden on mobile */
-@media (max-width: 700px) {
-  .htb-banner { display: none !important; }
-}
-
 /* Footer: whale treasure background (gold wave ::before/::after kept) */
 .foot {
   background:

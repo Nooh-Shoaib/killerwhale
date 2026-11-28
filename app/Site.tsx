@@ -776,7 +776,8 @@ export default function Site() {
 
         {/* HOW TO BUY BANNER */}
         <section className="about-img htb-banner" aria-label="How to buy KillerWhale">
-          <Image src="/kw/how-to-buy-banner-6.jpg" alt="How to buy KillerWhale token: 1) get a wallet such as MetaMask, 2) fund it with ETH, 3) connect to Uniswap and buy KILLERWHALE, 4) swap ETH for KLW. 1% transaction tax, set slippage to 2%. Always verify the contract address and slippage before swapping, and never share your seed phrase." width={1675} height={939} sizes="100vw" />
+          <Image src="/kw/how-to-buy-banner-6.jpg" alt="How to buy KillerWhale token: 1) get a wallet such as MetaMask, 2) fund it with ETH, 3) connect to Uniswap and buy KILLERWHALE, 4) swap ETH for KLW. 1% transaction tax, set slippage to 2%. Always verify the contract address and slippage before swapping, and never share your seed phrase." width={1675} height={939} sizes="100vw" className="img-desk" />
+          <Image src="/kw/how-to-buy-banner-mobile.jpg" alt="How to buy KillerWhale token: 1) get a wallet such as MetaMask, 2) fund it with ETH, 3) connect to Uniswap and buy KILLERWHALE, 4) swap ETH for KLW. 1% transaction tax, set slippage to 2%. Always verify the contract address and slippage before swapping, and never share your seed phrase." width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* HOW TO BUY */}
