@@ -743,7 +743,7 @@ export default function Site() {
                 <div className="eco-card reveal tilt" key={e.name} style={{ transitionDelay: `${i * 0.12}s` }}>
                   <div className="eco-coin-showcase">
                     <div className="eco-coin-glow" />
-                    <Image src={e.img} alt={e.name} width={260} height={260} unoptimized loading="lazy" className="eco-coin-img" />
+                    <Image src={e.img} alt={e.name} width={260} height={260} unoptimized loading="lazy" className={`eco-coin-img eco-coin-${e.ticker.toLowerCase()}`} />
                   </div>
                   <div className="eco-card-body">
                     <span className="eco-ticker-badge">{e.ticker}</span>

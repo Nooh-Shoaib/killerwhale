@@ -1135,6 +1135,8 @@
   transition: transform .4s ease;
   filter: drop-shadow(0 10px 24px rgba(0, 0, 0, .6));
 }
+/* Survivor's coin fills more of its image (~355px vs ~292px of 420px), so cap it to match KLW and BRL */
+.eco-coin-img.eco-coin-srv { width: 82% !important; height: 82% !important; }
 .eco-card:hover .eco-coin-img {
   transform: scale(1.08);
 }
