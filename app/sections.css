@@ -899,3 +899,14 @@ html body #ecosystem .eco-heading > span {
 }
 html body #ecosystem .eco-heading > b.gold-text { display: inline-block; }
 html body #ecosystem .eco-pill { font-weight: 800; font-size: 13px; }
+
+/* Tokenomics on mobile: same ocean background as desktop */
+@media (max-width: 700px) {
+  html body section#tokenomics {
+    background:
+      linear-gradient(180deg, rgba(3, 8, 24, .55) 0%, rgba(3, 8, 24, .12) 18%, rgba(3, 8, 24, .2) 80%, rgba(3, 8, 24, .85) 100%),
+      url("/kw/tokenomics-bg-ocean.jpg") center top / cover no-repeat,
+      #040b1f !important;
+  }
+  html body section#tokenomics::after { content: none !important; display: none !important; }
+}
