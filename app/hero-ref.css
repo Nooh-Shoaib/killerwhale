@@ -593,8 +593,8 @@
 }
 #tokenomics {
   background:
-    linear-gradient(180deg, rgba(3, 8, 24, .82) 0%, rgba(3, 8, 24, .42) 20%, rgba(3, 8, 24, .42) 80%, rgba(3, 8, 24, .9) 100%),
-    url("/kw/tokenomics-bg-new.jpg") center / cover no-repeat,
+    linear-gradient(180deg, rgba(3, 8, 24, .55) 0%, rgba(3, 8, 24, .12) 18%, rgba(3, 8, 24, .2) 80%, rgba(3, 8, 24, .85) 100%),
+    url("/kw/tokenomics-bg-ocean.jpg") center top / cover no-repeat,
     #040b1f !important;
 }
 #burn, #security {
@@ -700,7 +700,7 @@
 }
 /* Tokenomics on mobile: plain dark backdrop + 2-column legend cards */
 @media (max-width: 700px) {
-  #tokenomics { background: linear-gradient(180deg, rgba(3,8,24,.82), rgba(3,8,24,.45) 20%, rgba(3,8,24,.45) 80%, rgba(3,8,24,.9)), url("/kw/tokenomics-bg-new.jpg") center / cover no-repeat, #040b1f !important; }
+  #tokenomics { background: linear-gradient(180deg, rgba(3,8,24,.82), rgba(3,8,24,.45) 20%, rgba(3,8,24,.45) 80%, rgba(3,8,24,.9)), url("/kw/tokenomics-bg-ocean.jpg") center top / cover no-repeat, #040b1f !important; }
   #tokenomics .legend { grid-template-columns: 1fr 1fr; gap: 10px; }
   #tokenomics .legend li {
     grid-template-columns: 1fr !important; justify-items: center; text-align: center; row-gap: 6px;
