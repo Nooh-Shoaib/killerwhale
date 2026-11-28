@@ -1340,28 +1340,6 @@
   #how-to-buy, #community { background-position: center, center center !important; }
 }
 
-/* How-to-buy banner: contract address + copy button in the painted empty slot.
-   Slot centre is 86.8% down the image; the img has a 6px top/bottom frame. */
-.htb-ca {
-  position: absolute; left: 50%; top: calc(6px + (100% - 12px) * .868); transform: translate(-50%, -50%);
-  display: flex; align-items: center; gap: 1.3vw; z-index: 2; line-height: 1; white-space: nowrap;
-}
-.htb-ca-addr {
-  font-family: var(--font-mono), monospace; font-weight: 700; font-size: 1.8vw; color: #fff;
-  text-shadow: 0 0 10px rgba(255, 255, 255, .35), 0 2px 4px #000; user-select: all;
-}
-.htb-ca-btn {
-  display: inline-flex; align-items: center; gap: .4vw; flex-shrink: 0; cursor: pointer;
-  padding: .6vw 1.2vw; border-radius: 9999px; border: 1.5px solid #fff5b8;
-  background: linear-gradient(180deg, #fff3a1 0%, #ffc700 50%, #e09b00 100%); color: #000;
-  font-family: var(--font-display), sans-serif; font-weight: 800; font-size: 1.05vw; letter-spacing: .06em; line-height: 1;
-  box-shadow: 0 3px 12px rgba(255, 190, 0, .6); transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
-}
-.htb-ca-btn svg { width: 1.2vw; height: 1.2vw; }
-.htb-ca-btn:hover { transform: scale(1.05); box-shadow: 0 4px 16px rgba(255, 215, 0, .9); }
-.htb-ca-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
-.htb-ca-btn.copied { background: #00e5a3; border-color: #00e5a3; color: #030814; }
-
 /* How-to-buy banner: hidden on mobile */
 @media (max-width: 700px) {
   .htb-banner { display: none !important; }

@@ -186,36 +186,6 @@ function CopyCapsule() {
   );
 }
 
-// Contract address + copy button placed in the empty slot of the how-to-buy banner
-function HtbAddress() {
-  const [copied, setCopied] = useState(false);
-  const copy = async () => {
-    try { await navigator.clipboard.writeText(CONTRACT); } catch {
-      const t = document.createElement("textarea"); t.value = CONTRACT; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove();
-    }
-    setCopied(true);
-    setTimeout(() => setCopied(false), 1800);
-  };
-  return (
-    <div className="htb-ca">
-      <span className="htb-ca-addr">{CONTRACT}</span>
-      <button type="button" className={`htb-ca-btn ${copied ? "copied" : ""}`} onClick={copy} aria-label="Copy KLW contract address">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden>
-          {copied ? (
-            <polyline points="20 6 9 17 4 12" />
-          ) : (
-            <>
-              <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
-              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
-            </>
-          )}
-        </svg>
-        <span>{copied ? "COPIED" : "COPY"}</span>
-      </button>
-    </div>
-  );
-}
-
 // Interactive contract address capsule positioned inside the hero image
 function HeroCapsule() {
   const [copied, setCopied] = useState(false);
@@ -793,8 +763,7 @@ export default function Site() {
 
         {/* HOW TO BUY BANNER */}
         <section className="about-img htb-banner" aria-label="How to buy KillerWhale">
-          <Image src="/kw/how-to-buy-banner-5.jpg" alt="How to buy KillerWhale token: 1) get a wallet such as MetaMask, 2) fund it with ETH, 3) connect to Uniswap and paste the KILLERWHALE contract address, 4) swap ETH for KLW with 2% slippage (1% tax)." width={1536} height={1024} sizes="100vw" />
-          <HtbAddress />
+          <Image src="/kw/how-to-buy-banner-6.jpg" alt="How to buy KillerWhale token: 1) get a wallet such as MetaMask, 2) fund it with ETH, 3) connect to Uniswap and buy KILLERWHALE, 4) swap ETH for KLW. 1% transaction tax, set slippage to 2%. Always verify the contract address and slippage before swapping, and never share your seed phrase." width={1675} height={939} sizes="100vw" />
         </section>
 
         {/* HOW TO BUY */}
