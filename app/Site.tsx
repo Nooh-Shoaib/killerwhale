@@ -719,7 +719,10 @@ export default function Site() {
           <Image src="/kw/social-network-banner-mobile-v2.png" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador. KillerWhale Bullrun community is a movement." width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
         {/* ECOSYSTEM BANNER: BullRun.life, Survivor.ws, KillerWhale.fun */}
-        <section className="about-img eco-banner" aria-label="BullRun ecosystem: BullRun.life, Survivor.ws and KillerWhale.fun">
+        <section className="about-img eco-banner banner-titled" aria-labelledby="eco-banner-title">
+          <div className="banner-title">
+            <h2 id="eco-banner-title" className="gold-text">Ecosystem Tokens &amp; Projects</h2>
+          </div>
           <Image src="/kw/ecosystem-banner.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={1672} height={941} sizes="100vw" className="img-desk" />
           <Image src="/kw/ecosystem-banner-mobile.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
@@ -728,12 +731,6 @@ export default function Site() {
         <section id="ecosystem" className="block eco-section">
           <RocketLines />
           <div className="wrap">
-            <div className="eco-header reveal">
-              <span className="eco-pill">BULLRUN ECOSYSTEM</span>
-              <h2 className="eco-heading">
-                <span>Ecosystem</span> <b className="gold-text">Tokens &amp; Projects</b>
-              </h2>
-            </div>
             <div className="eco-intro-box reveal tilt">
               <p>
                 There are many challenges, but also opportunities within blockchain technology. Those who will come up with
