@@ -587,7 +587,8 @@
 
 /* ===== Underwater coin backgrounds for sections that had no image ===== */
 #how-to-buy {
-  background: linear-gradient(180deg, rgba(3, 8, 24, .92) 0%, rgba(3, 8, 24, .72) 18%, rgba(3, 8, 24, .72) 82%, rgba(3, 8, 24, .95) 100%),
+  background: radial-gradient(ellipse 70% 45% at 50% 58%, rgba(255, 190, 40, .14), transparent 70%),
+    linear-gradient(180deg, rgba(3, 8, 24, .9) 0%, rgba(3, 8, 24, .42) 18%, rgba(3, 8, 24, .5) 82%, rgba(3, 8, 24, .95) 100%),
     url("/kw/bg-whales-a.png") center / cover no-repeat, #040b1f !important;
 }
 #tokenomics {
@@ -783,6 +784,28 @@
 #how-to-buy a.htb-tag:hover { background: #ffd34d; color: #1a0f00; }
 #how-to-buy .htb-card p { margin-bottom: 18px; }
 #how-to-buy .htb-tag { transform: none; }
+
+/* --- brighter, higher-contrast cards --- */
+#how-to-buy .htb::before { height: 3px; background: linear-gradient(90deg, rgba(255,211,77,.2), #ffe27a 15%, #ffc629 50%, #ffe27a 85%, rgba(255,211,77,.2)); box-shadow: 0 0 18px rgba(255, 200, 60, .8); }
+#how-to-buy .htb-node { width: 50px; height: 50px; font-size: 20px; box-shadow: 0 0 0 5px rgba(4, 11, 31, .95), 0 0 0 7px #ffd34d, 0 0 30px rgba(255, 196, 0, .85); }
+#how-to-buy .htb-card {
+  background: linear-gradient(180deg, rgba(20, 40, 96, .94) 0%, rgba(8, 18, 50, .96) 55%, rgba(5, 11, 32, .97) 100%);
+  backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, .55), 0 0 26px rgba(255, 190, 40, .16), inset 0 1px 0 rgba(255, 255, 255, .18);
+}
+#how-to-buy .htb-card::before { padding: 1.5px;
+  background: linear-gradient(170deg, #ffe9a0 0%, #ffc629 30%, rgba(255, 198, 41, .35) 60%, #ffb800 100%); }
+#how-to-buy .htb-step:hover .htb-card { box-shadow: 0 34px 70px rgba(0, 0, 0, .6), 0 0 44px rgba(255, 196, 0, .38), inset 0 1px 0 rgba(255, 255, 255, .2); }
+#how-to-buy .htb-ic { color: #1a0f00; background: linear-gradient(180deg, #fff1a8, #ffc629 55%, #e09b00); border: 1px solid #fff3b8;
+  box-shadow: 0 8px 22px rgba(255, 190, 0, .45), inset 0 1px 0 rgba(255, 255, 255, .6); }
+#how-to-buy .htb-step:hover .htb-ic { background: linear-gradient(180deg, #ffffff, #ffe27a 50%, #ffc629); box-shadow: 0 10px 28px rgba(255, 200, 0, .75); }
+#how-to-buy .htb-kicker { font-size: 12px; font-weight: 800; color: #ffd34d; text-shadow: 0 0 12px rgba(255, 200, 60, .55); }
+#how-to-buy .htb-card h3 { font-size: 23px; color: #fff; text-shadow: 0 2px 12px rgba(0, 0, 0, .6); }
+#how-to-buy .htb-card p { font-size: 15.5px; font-weight: 500; line-height: 1.65; color: #e8eeff; text-shadow: 0 1px 2px rgba(0, 0, 0, .55); }
+#how-to-buy .htb-card p b { font-weight: 700; color: #ffd34d; }
+#how-to-buy .htb-tag { font-size: 13px; font-weight: 800; color: #1a0f00; border: 1px solid #fff3b8;
+  background: linear-gradient(180deg, #fff1a8, #ffc629 55%, #e09b00); box-shadow: 0 6px 18px rgba(255, 190, 0, .45); }
+#how-to-buy a.htb-tag:hover { background: linear-gradient(180deg, #ffffff, #ffe27a); color: #1a0f00; box-shadow: 0 8px 24px rgba(255, 200, 0, .75); }
 
 @media (max-width: 1024px) {
   #how-to-buy .htb { grid-template-columns: 1fr 1fr; row-gap: 30px; }

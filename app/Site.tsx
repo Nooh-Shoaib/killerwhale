@@ -705,6 +705,12 @@ export default function Site() {
           <Image src="/kw/social-network-banner-mobile-v2.png" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador. KillerWhale Bullrun community is a movement." width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
+        {/* ECOSYSTEM BANNER: BullRun.life, Survivor.ws, KillerWhale.fun */}
+        <section className="about-img eco-banner" aria-label="BullRun ecosystem: BullRun.life, Survivor.ws and KillerWhale.fun">
+          <Image src="/kw/ecosystem-banner.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/ecosystem-banner-mobile.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={941} height={1672} sizes="100vw" className="img-mob" />
+        </section>
+
         {/* ECOSYSTEM */}
         <section id="ecosystem" className="block eco-section">
           <RocketLines />
@@ -772,10 +778,10 @@ export default function Site() {
             <SecHead title="HOW TO BUY KILLERWHALE TOKEN" />
             <ol className="htb reveal">
               {([
-                ["wallet", "Get a wallet", "Download MetaMask (or your wallet of choice) free from the App Store or Google Play. On desktop, add the Chrome extension.", "metamask.io", "https://metamask.io/download/"],
-                ["diamond", "Fund it with ETH", "Buy ETH directly in MetaMask, transfer from another wallet, or buy on an exchange and send it to your wallet.", null, null],
-                ["link", "Connect to Uniswap", "Open app.uniswap.org in Chrome or the MetaMask browser, connect your wallet, paste the KILLERWHALE contract address and sign when prompted.", "app.uniswap.org", BUY_URL],
-                ["swap", "Swap for KLW", "Swap ETH for KILLERWHALE. There is a 1% tax, so set your slippage to 2%.", "Slippage 2%", null],
+                ["wallet", "Get a wallet", <>Download <b>MetaMask</b> (or your wallet of choice) free from the App Store or Google Play. On desktop, add the Chrome extension.</>, "metamask.io", "https://metamask.io/download/"],
+                ["diamond", "Fund it with ETH", <>Buy <b>ETH</b> directly in MetaMask, transfer from another wallet, or buy on an exchange and send it to your wallet.</>, null, null],
+                ["link", "Connect to Uniswap", <>Open <b>app.uniswap.org</b> in Chrome or the MetaMask browser, connect your wallet, paste the <b>KILLERWHALE contract address</b> and sign when prompted.</>, "app.uniswap.org", BUY_URL],
+                ["swap", "Swap for KLW", <>Swap ETH for <b>KILLERWHALE</b>. There is a <b>1% tax</b>, so set your slippage to <b>2%</b>.</>, "Slippage 2%", null],
               ] as const).map(([ic, t, d, tag, href], i) => (
                 <li className="htb-step" key={t} style={{ transitionDelay: `${i * 0.12}s` }}>
                   <span className="htb-node" aria-hidden>{i + 1}</span>
