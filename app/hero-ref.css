@@ -1368,7 +1368,7 @@
 
 /* Security: heading in ice-cyan (not gold, so it stands off the gold coin), bold text everywhere */
 #security .sec-head h2.gold-text {
-  background: linear-gradient(180deg, #8ff6ff 0%, #22e1ff 40%, #00b4ff 75%, #1d7bff 100%) !important;
+  background: linear-gradient(180deg, #ffffff 0%, #c9f3ff 40%, #5fdcff 75%, #22b8f0 100%) !important;
   -webkit-background-clip: text !important; background-clip: text !important; color: transparent !important; animation: none !important;
   filter: drop-shadow(0 3px 0 #031327) drop-shadow(0 0 2px #031327) drop-shadow(0 0 26px rgba(34, 211, 238, .75)) !important;
 }
