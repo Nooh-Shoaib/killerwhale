@@ -1698,3 +1698,4 @@
   content: ""; display: block; width: min(240px, 50%); height: 3px; margin: 18px auto 0; border-radius: 3px;
   background: linear-gradient(90deg, transparent, #ffe27a, #ffc629, #ffe27a, transparent); box-shadow: 0 0 14px rgba(255, 200, 60, .8);
 }
+

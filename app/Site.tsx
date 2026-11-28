@@ -735,7 +735,7 @@ export default function Site() {
               {[
                 { name: "KILLER WHALE", ticker: "KLW", img: "/images/wha.webp", site: "https://killerwhale.fun/", tg: TG_URL, x: X_URL, desc: "The premier token dedicated to crypto whales, deep liquidity, and sustainable tokenomics." },
                 { name: "BULLRUN", ticker: "BRL", img: "/images/bull.webp", site: "https://bullrun.life/", tg: "https://t.me/BullrunLife", x: "https://twitter.com/BullrunLife/", desc: "Pioneering the BullRun ecosystem — the undisputed liquidity king of utility tokens." },
-                { name: "SURVIVOR", ticker: "SRV", img: "/images/surv.webp", site: "http://Survivor.ws", tg: "", x: "https://twitter.com/SURVIVOR_ws/", desc: "Empowering resilience and sustainable decentralization across the cryptocurrency realm." },
+                { name: "SURVIVOR", ticker: "SRV", img: "/images/surv.webp", site: "http://Survivor.ws", tg: "", x: "https://twitter.com/SURVIVOR_ws/", yt: "https://www.youtube.com/live/J3DjsYrE1dE?si=BpVLhNgSUcFzRVBi", desc: "Empowering resilience and sustainable decentralization across the cryptocurrency realm." },
               ].map((e, i) => (
                 <div className="eco-card reveal tilt" key={e.name} style={{ transitionDelay: `${i * 0.12}s` }}>
                   <div className="eco-coin-showcase">
@@ -750,6 +750,7 @@ export default function Site() {
                       <Ext href={e.site} className="eco-btn eco-btn-main">Website</Ext>
                       {e.tg && <Ext href={e.tg} className="eco-btn eco-btn-sub">Telegram</Ext>}
                       <Ext href={e.x} className="eco-btn eco-btn-sub">Twitter / X</Ext>
+                      {"yt" in e && e.yt && <Ext href={e.yt} className="eco-btn eco-btn-sub">YouTube</Ext>}
                     </div>
                   </div>
                 </div>
@@ -762,7 +763,7 @@ export default function Site() {
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                   <span>Steve BullRun</span>
                 </Ext>
-                <Ext href="https://www.youtube.com/live/J3DjsYrE1dE?si=BpVLhNgSUcFzRVBi" className="eco-yt-btn">
+                <Ext href="https://youtube.com/@BullRunLifeWomen?si=7G-dYjToXF4cdCIG" className="eco-yt-btn">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                   <span>BullRun Life Women</span>
                 </Ext>
