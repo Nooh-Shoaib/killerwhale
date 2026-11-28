@@ -583,7 +583,7 @@ export default function Site() {
 
         {/* RIDE WITH THE WHALES BANNER */}
         <section className="about-img" aria-label="Come ride with the whales">
-          <Image src="/kw/ride-whales-banner.jpg" alt="KILLERWHALE.FUN: we do not follow the candles, we create candles. Come ride with the whales. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold coins and diamonds beside a KillerWhale superyacht, a private jet and a leaping whale" width={1600} height={900} sizes="100vw" className="img-desk" />
+          <Image src="/kw/ride-whales-banner-v2.jpg" alt="Whales are the silent celebrities of the crypto world. They are not without their own paparazzi, called whale-watchers. We do not follow the market. We are the market. We move the market. Long term holding, strong community. Crypto whales in suits and evening gowns celebrate around KLW coins and champagne beside a yacht, with photographers and the KILLERWHALE.FUN sign behind them." width={1672} height={941} sizes="100vw" className="img-desk" />
           <Image src="/kw/ride-whales-banner-mobile.png" alt="KILLERWHALE.FUN: we do not follow the candles, we create candles. Come ride with the whales. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold coins and diamonds beside a KillerWhale superyacht, a private jet and a leaping whale" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
