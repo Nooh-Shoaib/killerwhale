@@ -581,8 +581,11 @@ export default function Site() {
           <Image src="/kw/our-mission-banner-mobile.png" alt="Our Mission: uniting the top 1% of crypto investors. A golden $KLW Killer Whale coin between two orcas in a deep-sea treasure scene" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
-        {/* RIDE WITH THE WHALES BANNER */}
-        <section className="about-img" aria-label="Come ride with the whales">
+        {/* WHO ARE CRYPTO WHALES BANNER */}
+        <section className="about-img banner-titled" aria-labelledby="crypto-whales-title">
+          <div className="banner-title">
+            <h2 id="crypto-whales-title" className="gold-text">WHO ARE CRYPTO WHALES</h2>
+          </div>
           <Image src="/kw/ride-whales-banner-v2.jpg" alt="Whales are the silent celebrities of the crypto world. They are not without their own paparazzi, called whale-watchers. We do not follow the market. We are the market. We move the market. Long term holding, strong community. Crypto whales in suits and evening gowns celebrate around KLW coins and champagne beside a yacht, with photographers and the KILLERWHALE.FUN sign behind them." width={1672} height={941} sizes="100vw" className="img-desk" />
           <Image src="/kw/ride-whales-banner-mobile.png" alt="KILLERWHALE.FUN: we do not follow the candles, we create candles. Come ride with the whales. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold coins and diamonds beside a KillerWhale superyacht, a private jet and a leaping whale" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
@@ -712,12 +715,6 @@ export default function Site() {
           <Image src="/kw/social-network-banner-mobile-v2.png" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador. KillerWhale Bullrun community is a movement." width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
-        {/* ECOSYSTEM BANNER: BullRun.life, Survivor.ws, KillerWhale.fun */}
-        <section className="about-img eco-banner" aria-label="BullRun ecosystem: BullRun.life, Survivor.ws and KillerWhale.fun">
-          <Image src="/kw/ecosystem-banner.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={1672} height={941} sizes="100vw" className="img-desk" />
-          <Image src="/kw/ecosystem-banner-mobile.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={941} height={1672} sizes="100vw" className="img-mob" />
-        </section>
-
         {/* ECOSYSTEM */}
         <section id="ecosystem" className="block eco-section">
           <RocketLines />
@@ -765,13 +762,19 @@ export default function Site() {
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                   <span>Steve BullRun</span>
                 </Ext>
-                <Ext href="https://youtube.com/@BullRunLifeWomen?si=7G-dYjToXF4cdCIG" className="eco-yt-btn">
+                <Ext href="https://www.youtube.com/live/J3DjsYrE1dE?si=BpVLhNgSUcFzRVBi" className="eco-yt-btn">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                   <span>BullRun Life Women</span>
                 </Ext>
               </div>
             </div>
           </div>
+        </section>
+
+        {/* ECOSYSTEM BANNER: BullRun.life, Survivor.ws, KillerWhale.fun */}
+        <section className="about-img eco-banner" aria-label="BullRun ecosystem: BullRun.life, Survivor.ws and KillerWhale.fun">
+          <Image src="/kw/ecosystem-banner.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/ecosystem-banner-mobile.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* HOW TO BUY BANNER */}
