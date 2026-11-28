@@ -910,3 +910,66 @@ html body #ecosystem .eco-pill { font-weight: 800; font-size: 13px; }
   }
   html body section#tokenomics::after { content: none !important; display: none !important; }
 }
+
+/* ===== From Rugs to Riches box: bigger + premium gold frame ===== */
+html body #rugs .riches-modern {
+  position: relative; max-width: 1150px !important; width: 100%; margin: 10px auto 0 !important;
+  padding: clamp(32px, 5vw, 64px) clamp(22px, 5vw, 72px) !important; text-align: center;
+  border-radius: 26px; border: 2px solid transparent !important;
+  background:
+    linear-gradient(160deg, rgba(12, 26, 64, .9), rgba(3, 8, 26, .94)) padding-box,
+    linear-gradient(135deg, #7a5a12, #ffd76a 20%, #fff8d6 35%, #c8961e 50%, #ffe9a0 65%, #fff8d6 78%, #b8860b 90%, #7a5a12) border-box !important;
+  box-shadow: 0 30px 70px -25px rgba(0, 0, 0, .85), 0 0 30px rgba(255, 200, 80, .4), inset 0 0 40px rgba(255, 200, 80, .07) !important;
+  backdrop-filter: none !important;
+  animation: glowPulse 2.6s ease-in-out infinite;
+}
+/* golden corner ends */
+html body #rugs .riches-modern::before, html body #rugs .riches-modern::after {
+  content: ""; position: absolute; width: 40px; height: 40px; pointer-events: none;
+  border: 3px solid #ffd76a; filter: drop-shadow(0 0 6px rgba(255, 200, 60, .9));
+}
+html body #rugs .riches-modern::before { top: -9px; left: -9px; border-right: 0; border-bottom: 0; border-radius: 14px 0 0 0; }
+html body #rugs .riches-modern::after { bottom: -9px; right: -9px; border-left: 0; border-top: 0; border-radius: 0 0 14px 0; }
+
+html body #rugs .riches-lead {
+  font-family: var(--font-head) !important; font-weight: 800 !important; color: #fff !important;
+  font-size: clamp(20px, 2.4vw, 32px) !important; line-height: 1.45 !important; margin: 0 0 22px !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, .7);
+}
+html body #rugs .riches-lead em {
+  font-style: normal; font-weight: 900; color: #ffd34d !important; text-shadow: 0 0 14px rgba(255, 196, 0, .55);
+}
+html body #rugs .riches-sub {
+  position: relative; margin: 0 !important; padding-top: 22px;
+  font-weight: 700 !important; color: #e8efff !important; opacity: 1 !important;
+  font-size: clamp(16px, 1.6vw, 21px) !important; line-height: 1.65 !important;
+}
+html body #rugs .riches-sub::before {
+  content: ""; position: absolute; top: 0; left: 50%; width: min(320px, 60%); transform: translateX(-50%); height: 2px;
+  background: linear-gradient(90deg, transparent, #ffd76a, #fff8d6, #ffd76a, transparent); box-shadow: 0 0 10px rgba(255, 200, 60, .7);
+}
+html body #rugs .riches-sub strong {
+  font-family: var(--font-display); font-weight: 900; color: #ffd34d; letter-spacing: .04em;
+  text-shadow: 0 0 12px rgba(255, 196, 0, .6);
+}
+@media (prefers-reduced-motion: reduce) { html body #rugs .riches-modern { animation: none; } }
+
+/* ===== Security fair-launch cards: bigger + easier to read ===== */
+html body .tok-fair-grid { max-width: 1320px !important; margin-left: auto; margin-right: auto; gap: clamp(18px, 2vw, 30px) !important; }
+html body .tok-fair-card {
+  padding: clamp(28px, 3vw, 42px) clamp(24px, 2.6vw, 38px) !important;
+  background: linear-gradient(160deg, rgba(14, 28, 66, .94), rgba(4, 10, 30, .96)) !important;
+  border: 1.5px solid rgba(255, 211, 77, .55) !important;
+  box-shadow: 0 24px 60px -24px rgba(0, 0, 0, .85), 0 0 22px rgba(255, 200, 80, .22) !important;
+  backdrop-filter: none !important;
+}
+html body .tok-fair-card .tok-card-ic { width: 56px !important; height: 56px !important; }
+html body .tok-fair-card .tok-card-kicker { font-size: clamp(13px, 1vw, 15px) !important; letter-spacing: .16em; color: #ffd34d !important; }
+html body .tok-fair-card h4 {
+  font-size: clamp(20px, 1.8vw, 26px) !important; line-height: 1.25 !important; color: #fff !important;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, .7);
+}
+html body .tok-fair-card .tok-card-desc {
+  font-size: clamp(16px, 1.25vw, 19px) !important; line-height: 1.7 !important; font-weight: 600 !important;
+  color: #eef3ff !important; opacity: 1 !important; letter-spacing: .005em;
+}
