@@ -579,6 +579,8 @@
 /* Generic desktop/mobile image swap */
 .img-mob { display: none !important; }
 @media (max-width: 700px) { .img-desk { display: none !important; } .img-mob { display: block !important; } }
+/* security banner has no mobile version yet */
+@media (max-width: 700px) { .sec-banner { display: none !important; } }
 
 /* Intro: portrait banner on mobile */
 @media (max-width: 700px) {

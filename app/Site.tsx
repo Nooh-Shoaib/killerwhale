@@ -891,6 +891,11 @@ export default function Site() {
           </div>
         </section>
 
+        {/* SECURITY BANNER (desktop only until a mobile version exists) */}
+        <section className="about-img sec-banner" aria-label="KillerWhale security overview">
+          <Image src="/kw/security-banner.jpg" alt="KillerWhale security: safe and secure; LP locked for 100 years with a time lock; tax wallet renounced, blacklisted and locked in perpetuity (no tax, no blacklist, no freezes); 1% true burn on every buy and sell; smart contract renounced; a fully decentralized platform driven by the community" width={1672} height={941} sizes="100vw" className="img-desk" />
+        </section>
+
         {/* SECURITY */}
         <section id="security" className="block alt">
           <div className="wrap">
