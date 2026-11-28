@@ -719,8 +719,8 @@
   #security .stat:last-child:nth-child(odd) { grid-column: 1 / -1; }
   #security .stat .feat-ic { width: 40px; height: 40px; }
   #security .stat .feat-ic svg { width: 20px; height: 20px; }
-  #security .stat h3 { font-size: 14px !important; line-height: 1.25; margin: 12px 0 6px !important; }
-  #security .stat > span:last-child { font-size: 12.5px !important; line-height: 1.5 !important; }
+  #security .stat h3 { font-size: 15.5px !important; line-height: 1.25; margin: 12px 0 6px !important; }
+  #security .stat > span:last-child { font-size: 13.5px !important; line-height: 1.5 !important; }
 }
 
 /* Mobile section backgrounds: image covers the whole section */
@@ -1365,6 +1365,27 @@
   -webkit-background-clip: text; background-clip: text; color: transparent !important;
 }
 #security .stat > span:last-child { color: rgba(225, 235, 255, .88) !important; }
+
+/* Security: heading in ice-cyan (not gold, so it stands off the gold coin), bold text everywhere */
+#security .sec-head h2.gold-text {
+  background: linear-gradient(180deg, #8ff6ff 0%, #22e1ff 40%, #00b4ff 75%, #1d7bff 100%) !important;
+  -webkit-background-clip: text !important; background-clip: text !important; color: transparent !important; animation: none !important;
+  filter: drop-shadow(0 3px 0 #031327) drop-shadow(0 0 2px #031327) drop-shadow(0 0 26px rgba(34, 211, 238, .75)) !important;
+}
+#security .sec-head .sec-sub { color: #c9f3ff !important; border-color: rgba(95, 220, 255, .55) !important; background: rgba(3, 19, 39, .75) !important; }
+#security .stat h3 { font-weight: 800 !important; }
+#security .stat > span:last-child { font-weight: 600 !important; color: #f1f5ff !important; text-shadow: 0 1px 3px rgba(0, 0, 0, .55); }
+
+/* Security: bigger boxes and text on desktop */
+@media (min-width: 701px) {
+  #security .wrap { width: min(1440px, 94vw) !important; }
+  #security .stats { gap: 30px !important; }
+  #security .stat { padding: 42px 38px 44px !important; border-radius: 24px !important; min-height: 380px; }
+  #security .stat .feat-ic { width: 68px !important; height: 68px !important; border-radius: 18px !important; }
+  #security .stat .feat-ic svg { width: 34px !important; height: 34px !important; }
+  #security .stat h3 { font-size: 27px !important; line-height: 1.2 !important; margin: 22px 0 14px !important; }
+  #security .stat > span:last-child { font-size: 19px !important; line-height: 1.65 !important; }
+}
 
 /* Rugs to Riches: mobile portrait background (overrides desktop banner above) */
 @media (max-width: 700px) {
