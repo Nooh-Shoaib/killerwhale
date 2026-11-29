@@ -673,7 +673,7 @@ export default function Site() {
             <b>HOLD THROUGH STORMS · LONG HORIZONS · DEEP POCKETS</b>
           </h2>
           <div className="orn-frame">
-            <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v6.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={1600} height={900} sizes="100vw" />
+            <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v7.png" alt="KILLERWHALE.FUN – we do not chase the candles; we create candles. We build the floor when they panic sell. Crypto whales in evening wear celebrating among gold bars and diamonds beside a private jet, a superyacht and a leaping whale" width={1672} height={941} sizes="100vw" />
             <Image className="whales-banner whales-mob-v2 reveal img-mob" src="/kw/whales-banner-mobile-v3.png" alt="KILLERWHALE.FUN – we do not follow the candles, we create candles. Come ride with the whales. Panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={941} height={1672} sizes="100vw" />
           </div>
         </section>
