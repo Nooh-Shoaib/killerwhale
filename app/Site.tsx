@@ -591,7 +591,7 @@ export default function Site() {
             <h2 id="crypto-whales-title" className="gold-text">WHO ARE CRYPTO WHALES</h2>
           </div>
           <Image src="/kw/ride-whales-banner-v2.jpg" alt="Whales are the silent celebrities of the crypto world. They are not without their own paparazzi, called whale-watchers. We do not follow the market. We are the market. We move the market. Long term holding, strong community. Crypto whales in suits and evening gowns celebrate around KLW coins and champagne beside a yacht, with photographers and the KILLERWHALE.FUN sign behind them." width={1672} height={941} sizes="100vw" className="img-desk" />
-          <Image src="/kw/ride-whales-banner-mobile.png" alt="KILLERWHALE.FUN: we do not follow the candles, we create candles. Come ride with the whales. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold coins and diamonds beside a KillerWhale superyacht, a private jet and a leaping whale" width={941} height={1672} sizes="100vw" className="img-mob" />
+          <Image src="/kw/ride-whales-banner-mobile-v3.png" alt="KILLERWHALE.FUN: we do not follow the candles, we create candles. Come ride with the whales. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold coins and diamonds beside a KillerWhale superyacht, a private jet and a leaping whale" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* IMPACT LINE */}
@@ -670,7 +670,7 @@ export default function Site() {
           </div>
           <div className="orn-frame">
             <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v6.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={1600} height={900} sizes="100vw" />
-            <Image className="whales-banner whales-mob-v2 reveal img-mob" src="/kw/whales-banner-mobile-v2.png" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={941} height={1672} sizes="100vw" />
+            <Image className="whales-banner whales-mob-v2 reveal img-mob" src="/kw/whales-banner-mobile-v3.png" alt="KILLERWHALE.FUN – we do not follow the candles, we create candles. Come ride with the whales. Panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={941} height={1672} sizes="100vw" />
           </div>
         </section>
 
