@@ -423,7 +423,7 @@
 }
 .journey-banner {
   display: block; width: 100%; aspect-ratio: 1672 / 941;
-  background: url("/kw/journey-banner-v2.png") center top / 100% auto no-repeat, #020a1c;
+  background: url("/kw/journey-banner-v2.webp") center top / 100% auto no-repeat, #020a1c;
 }
 .journey-text {
   position: relative; max-width: 1100px; margin: 0 auto;
@@ -573,7 +573,7 @@
 
 /* Journey banner: portrait version on mobile */
 @media (max-width: 700px) {
-  .journey-banner { aspect-ratio: 941 / 1672; background: url("/kw/journey-banner-mobile-v2.png") center top / 100% auto no-repeat, #020a1c; }
+  .journey-banner { aspect-ratio: 941 / 1672; background: url("/kw/journey-banner-mobile-v2.webp") center top / 100% auto no-repeat, #020a1c; }
 }
 
 /* Generic desktop/mobile image swap */
@@ -584,24 +584,24 @@
 
 /* Intro: portrait banner on mobile */
 @media (max-width: 700px) {
-  .intro { background: linear-gradient(180deg, rgba(2, 5, 15, .35), rgba(2, 5, 15, .25) 50%, rgba(2, 5, 15, .45)), url("/kw/intro-mobile.png") center / cover no-repeat, #02050f !important; }
+  .intro { background: linear-gradient(180deg, rgba(2, 5, 15, .35), rgba(2, 5, 15, .25) 50%, rgba(2, 5, 15, .45)), url("/kw/intro-mobile.webp") center / cover no-repeat, #02050f !important; }
 }
 
 /* ===== Underwater coin backgrounds for sections that had no image ===== */
 #how-to-buy {
   background: radial-gradient(ellipse 70% 45% at 50% 58%, rgba(255, 190, 40, .14), transparent 70%),
     linear-gradient(180deg, rgba(3, 8, 24, .9) 0%, rgba(3, 8, 24, .42) 18%, rgba(3, 8, 24, .5) 82%, rgba(3, 8, 24, .95) 100%),
-    url("/kw/bg-whales-a.png") center / cover no-repeat, #040b1f !important;
+    url("/kw/bg-whales-a.webp") center / cover no-repeat, #040b1f !important;
 }
 #tokenomics {
   background:
     linear-gradient(180deg, rgba(3, 8, 24, .55) 0%, rgba(3, 8, 24, .12) 18%, rgba(3, 8, 24, .2) 80%, rgba(3, 8, 24, .85) 100%),
-    url("/kw/tokenomics-bg-ocean.jpg") center top / cover no-repeat,
+    url("/kw/tokenomics-bg-ocean.webp") center top / cover no-repeat,
     #040b1f !important;
 }
 #burn, #security {
   background: linear-gradient(180deg, rgba(3, 8, 24, .92) 0%, rgba(3, 8, 24, .72) 18%, rgba(3, 8, 24, .72) 82%, rgba(3, 8, 24, .95) 100%),
-    url("/kw/bg-whales-b.png") center / cover no-repeat, #040b1f !important;
+    url("/kw/bg-whales-b.webp") center / cover no-repeat, #040b1f !important;
 }
 
 /* ===== Community: classy redesign ===== */
@@ -609,7 +609,7 @@
   background:
     radial-gradient(60% 45% at 50% 0%, rgba(255, 205, 70, .16), transparent 70%),
     linear-gradient(180deg, rgba(3, 8, 24, .9) 0%, rgba(3, 8, 24, .55) 22%, rgba(3, 8, 24, .55) 78%, rgba(3, 8, 24, .95) 100%),
-    url("/kw/bg-whales-b.png") center / cover no-repeat, #040b1f !important;
+    url("/kw/bg-whales-b.webp") center / cover no-repeat, #040b1f !important;
 }
 #community .comm {
   max-width: 1000px; margin: 0 auto; padding: clamp(26px, 4vw, 52px) clamp(18px, 4vw, 56px); text-align: center;
@@ -663,16 +663,16 @@
   #community, #how-to-buy, #burn, #security {
     background-size: cover !important; background-position: center !important;
   }
-  #community  { background: linear-gradient(180deg, rgba(3,8,24,.75), rgba(3,8,24,.4) 20%, rgba(3,8,24,.4) 80%, rgba(3,8,24,.85)), url("/kw/social-network-banner-mobile.png") center / cover no-repeat, #040b1f !important; }
-  #how-to-buy { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-2.png") center / cover no-repeat, #040b1f !important; }
-  #burn       { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-4.png") center / cover no-repeat, #040b1f !important; }
-  #security   { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-1.png") center / cover no-repeat, #040b1f !important; }
+  #community  { background: linear-gradient(180deg, rgba(3,8,24,.75), rgba(3,8,24,.4) 20%, rgba(3,8,24,.4) 80%, rgba(3,8,24,.85)), url("/kw/social-network-banner-mobile.webp") center / cover no-repeat, #040b1f !important; }
+  #how-to-buy { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-2.webp") center / cover no-repeat, #040b1f !important; }
+  #burn       { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-4.webp") center / cover no-repeat, #040b1f !important; }
+  #security   { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-1.webp") center / cover no-repeat, #040b1f !important; }
 }
 @media (max-width: 700px) {
-  #whales     { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.55) 20%, rgba(3,8,24,.55) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-2.png") center / cover no-repeat, #040b1f !important; }
-  #movement   { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-3.png") center / cover no-repeat, #040b1f !important; }
-  .impact-sec { background: linear-gradient(180deg, rgba(3,8,24,.75), rgba(3,8,24,.6)), url("/kw/bg-mob-1.png") center / cover no-repeat, #040b1f !important; }
-  #rugs       { background: linear-gradient(180deg, rgba(3,8,24,.4), rgba(3,8,24,.15) 20%, rgba(3,8,24,.15) 80%, rgba(3,8,24,.55)), url("/kw/rugs-banner-hd.jpg") center / cover no-repeat, #040b1f !important; }
+  #whales     { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.55) 20%, rgba(3,8,24,.55) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-2.webp") center / cover no-repeat, #040b1f !important; }
+  #movement   { background: linear-gradient(180deg, rgba(3,8,24,.9), rgba(3,8,24,.6) 20%, rgba(3,8,24,.6) 80%, rgba(3,8,24,.95)), url("/kw/bg-mob-3.webp") center / cover no-repeat, #040b1f !important; }
+  .impact-sec { background: linear-gradient(180deg, rgba(3,8,24,.75), rgba(3,8,24,.6)), url("/kw/bg-mob-1.webp") center / cover no-repeat, #040b1f !important; }
+  #rugs       { background: linear-gradient(180deg, rgba(3,8,24,.4), rgba(3,8,24,.15) 20%, rgba(3,8,24,.15) 80%, rgba(3,8,24,.55)), url("/kw/rugs-banner-hd.webp") center / cover no-repeat, #040b1f !important; }
 }
 
 /* Tokenomics legend: keep the number and the label from overlapping */
@@ -691,18 +691,18 @@
     background-position: 0 0, center top, 0 0 !important;
     background-repeat: no-repeat !important;
   }
-  #community  { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/social-network-banner-mobile.png") !important; }
-  #security   { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-1.png") !important; }
-  #how-to-buy { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-2.png") !important; }
-  #whales     { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-2.png") !important; }
-  #rugs       { background-image: linear-gradient(180deg, rgba(3,8,24,.35), rgba(3,8,24,.12) 25%, rgba(3,8,24,.15) 55%, #040b1f 80%), url("/kw/rugs-banner-hd.jpg") !important; }
-  #movement   { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-3.png") !important; }
-  #burn       { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-4.png") !important; }
+  #community  { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/social-network-banner-mobile.webp") !important; }
+  #security   { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-1.webp") !important; }
+  #how-to-buy { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-2.webp") !important; }
+  #whales     { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-2.webp") !important; }
+  #rugs       { background-image: linear-gradient(180deg, rgba(3,8,24,.35), rgba(3,8,24,.12) 25%, rgba(3,8,24,.15) 55%, #040b1f 80%), url("/kw/rugs-banner-hd.webp") !important; }
+  #movement   { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-3.webp") !important; }
+  #burn       { background-image: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 25%, rgba(3,8,24,.55) 55%, #040b1f 80%), url("/kw/bg-mob-4.webp") !important; }
   #community, #how-to-buy, #burn, #security, #whales, #movement, #rugs { background-color: #040b1f !important; }
 }
 /* Tokenomics on mobile: plain dark backdrop + 2-column legend cards */
 @media (max-width: 700px) {
-  #tokenomics { background: linear-gradient(180deg, rgba(3,8,24,.82), rgba(3,8,24,.45) 20%, rgba(3,8,24,.45) 80%, rgba(3,8,24,.9)), url("/kw/tokenomics-bg-ocean.jpg") center top / cover no-repeat, #040b1f !important; }
+  #tokenomics { background: linear-gradient(180deg, rgba(3,8,24,.82), rgba(3,8,24,.45) 20%, rgba(3,8,24,.45) 80%, rgba(3,8,24,.9)), url("/kw/tokenomics-bg-ocean.webp") center top / cover no-repeat, #040b1f !important; }
   #tokenomics .legend { grid-template-columns: 1fr 1fr; gap: 10px; }
   #tokenomics .legend li {
     grid-template-columns: 1fr !important; justify-items: center; text-align: center; row-gap: 6px;
@@ -729,13 +729,13 @@
     background-size: 100% 100%, cover, auto !important;
     background-position: 0 0, center, 0 0 !important;
   }
-  #community  { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/social-network-banner-mobile.png") !important; }
-  #security   { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-1.png") !important; }
-  #how-to-buy { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-2.png") !important; }
-  #whales     { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-2.png") !important; }
-  #rugs       { background-image: linear-gradient(180deg, rgba(3,8,24,.35), rgba(3,8,24,.12) 30%, rgba(3,8,24,.15) 70%, rgba(3,8,24,.5)), url("/kw/rugs-banner-hd.jpg") !important; }
-  #movement   { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-3.png") !important; }
-  #burn       { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-4.png") !important; }
+  #community  { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/social-network-banner-mobile.webp") !important; }
+  #security   { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-1.webp") !important; }
+  #how-to-buy { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-2.webp") !important; }
+  #whales     { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-2.webp") !important; }
+  #rugs       { background-image: linear-gradient(180deg, rgba(3,8,24,.35), rgba(3,8,24,.12) 30%, rgba(3,8,24,.15) 70%, rgba(3,8,24,.5)), url("/kw/rugs-banner-hd.webp") !important; }
+  #movement   { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-3.webp") !important; }
+  #burn       { background-image: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-4.webp") !important; }
 }
 
 /* Buy / Dex buttons: keep label on one line on phones */
@@ -751,7 +751,7 @@
   #rugs {
     background:
       linear-gradient(180deg, rgba(3,8,24,.4) 0%, rgba(3,8,24,.1) 25%, rgba(3,8,24,.1) 75%, rgba(3,8,24,.5) 100%),
-      url("/kw/rugs-banner-hd.jpg") center / cover no-repeat,
+      url("/kw/rugs-banner-hd.webp") center / cover no-repeat,
       #030a1c !important;
   }
 }
@@ -847,7 +847,7 @@
 
 /* Ecosystem on mobile: portrait background (covers section) + 2 cards per row */
 @media (max-width: 700px) {
-  #ecosystem { background: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-4.png") center / cover no-repeat, #040b1f !important; }
+  #ecosystem { background: linear-gradient(180deg, rgba(3,8,24,.6), rgba(3,8,24,.4) 30%, rgba(3,8,24,.4) 70%, rgba(3,8,24,.7)), url("/kw/bg-mob-4.webp") center / cover no-repeat, #040b1f !important; }
   #ecosystem .eco { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
   #ecosystem .eco-item { padding: 10px 10px 14px !important; border-radius: 16px !important; }
   #ecosystem .eco-item:last-child:nth-child(odd) { grid-column: 1 / -1; width: calc(50% - 5px); justify-self: center; }
@@ -883,13 +883,13 @@
     content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
     background: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.35) 40%, rgba(3,8,24,.55)), var(--mbg) center / cover no-repeat;
   }
-  #community { --mbg: url("/kw/social-network-banner-mobile.png"); }
-  #security { --mbg: url("/kw/bg-mob-1.png"); }
-  #how-to-buy, #whales { --mbg: url("/kw/bg-mob-2.png"); }
-  #rugs { --mbg: url("/kw/bg-mob-2.png"); }
-  #movement { --mbg: url("/kw/bg-mob-3.png"); }
-  #tokenomics { --mbg: url("/kw/bg-mob-3.png"); }
-  #burn, #ecosystem { --mbg: url("/kw/bg-mob-4.png"); }
+  #community { --mbg: url("/kw/social-network-banner-mobile.webp"); }
+  #security { --mbg: url("/kw/bg-mob-1.webp"); }
+  #how-to-buy, #whales { --mbg: url("/kw/bg-mob-2.webp"); }
+  #rugs { --mbg: url("/kw/bg-mob-2.webp"); }
+  #movement { --mbg: url("/kw/bg-mob-3.webp"); }
+  #tokenomics { --mbg: url("/kw/bg-mob-3.webp"); }
+  #burn, #ecosystem { --mbg: url("/kw/bg-mob-4.webp"); }
 }
 /* Header brand: fit on all phones */
 @media (max-width: 700px) {
@@ -1267,7 +1267,7 @@
   position: relative;
   background:
     linear-gradient(180deg, rgba(3, 8, 24, .45) 0%, rgba(3, 8, 24, .12) 25%, rgba(3, 8, 24, .12) 75%, rgba(3, 8, 24, .55) 100%),
-    url("/kw/rugs-banner-hd.jpg") center / cover no-repeat,
+    url("/kw/rugs-banner-hd.webp") center / cover no-repeat,
     #030a1c !important;
   padding: clamp(70px, 9vw, 120px) 0;
 }
@@ -1312,7 +1312,7 @@
 /* Community on mobile: plain (non-pinned) background so nothing bleeds through the glass card */
 @media (max-width: 700px) {
   #community { clip-path: none; isolation: auto;
-    background: linear-gradient(180deg, rgba(3,8,24,.75), rgba(3,8,24,.55) 30%, rgba(3,8,24,.6) 70%, rgba(3,8,24,.85)), url("/kw/bg-mob-1.png") center / cover no-repeat, #040b1f !important; }
+    background: linear-gradient(180deg, rgba(3,8,24,.75), rgba(3,8,24,.55) 30%, rgba(3,8,24,.6) 70%, rgba(3,8,24,.85)), url("/kw/bg-mob-1.webp") center / cover no-repeat, #040b1f !important; }
   #community::after { content: none !important; display: none !important; }
   #community .comm { background: rgba(4, 10, 28, .82); backdrop-filter: none; -webkit-backdrop-filter: none; padding: 22px 14px; border-radius: 20px; }
   #community .comm-lead { font-size: 15.5px; }
@@ -1331,7 +1331,7 @@
       radial-gradient(ellipse 50% 45% at 85% 70%, rgba(255, 90, 40, .2), transparent 70%),
       radial-gradient(ellipse 45% 40% at 50% 15%, rgba(255, 200, 40, .18), transparent 70%),
       linear-gradient(180deg, rgba(3, 8, 24, .75) 0%, rgba(3, 8, 24, .2) 22%, rgba(3, 8, 24, .25) 78%, rgba(3, 8, 24, .85) 100%),
-      url("/kw/bg-whales-b.png") center / cover no-repeat, #040b1f !important;
+      url("/kw/bg-whales-b.webp") center / cover no-repeat, #040b1f !important;
   }
 }
 #security .stat { --acc: #22d3ee; --acc2: #3b82f6; }
@@ -1396,7 +1396,7 @@
 @media (max-width: 700px) {
   #how-to-buy, #tokenomics, #ecosystem, #community {
     clip-path: none !important; isolation: auto !important;
-    background: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.3) 30%, rgba(3,8,24,.35) 70%, rgba(3,8,24,.6)), url("/kw/mobile-long-bg.jpg") center top / cover no-repeat, #040b1f !important;
+    background: linear-gradient(180deg, rgba(3,8,24,.55), rgba(3,8,24,.3) 30%, rgba(3,8,24,.35) 70%, rgba(3,8,24,.6)), url("/kw/mobile-long-bg.webp") center top / cover no-repeat, #040b1f !important;
   }
   #how-to-buy::after, #tokenomics::after, #ecosystem::after, #community::after { content: none !important; display: none !important; }
 }
@@ -1411,7 +1411,7 @@
 .foot {
   background:
     linear-gradient(180deg, rgba(2, 6, 20, .55) 0%, rgba(2, 6, 20, .35) 35%, rgba(2, 6, 20, .6) 75%, rgba(2, 6, 20, .85) 100%),
-    url("/kw/footer-orca-bg.jpg") center / cover no-repeat, #02050f !important;
+    url("/kw/footer-orca-bg.webp") center / cover no-repeat, #02050f !important;
 }
 
 /* Footer on mobile: portrait background instead of the wide desktop image */
@@ -1419,7 +1419,7 @@
   .foot {
     background:
       linear-gradient(180deg, rgba(2, 6, 20, .6) 0%, rgba(2, 6, 20, .4) 35%, rgba(2, 6, 20, .6) 75%, rgba(2, 6, 20, .85) 100%),
-      url("/kw/mobile-long-bg.jpg") center bottom / cover no-repeat, #02050f !important;
+      url("/kw/mobile-long-bg.webp") center bottom / cover no-repeat, #02050f !important;
   }
 }
 
@@ -1548,7 +1548,7 @@
   .klw-intro {
     background:
       linear-gradient(180deg, rgba(3, 10, 28, .8) 0%, rgba(3, 10, 28, .4) 25%, rgba(3, 10, 28, .45) 75%, rgba(3, 10, 28, .9) 100%),
-      url("/kw/bg-mob-4.png") center / cover no-repeat, #030a1c;
+      url("/kw/bg-mob-4.webp") center / cover no-repeat, #030a1c;
   }
 }
 
@@ -1556,7 +1556,7 @@
 .intro-journey {
   background:
     linear-gradient(180deg, rgba(3, 10, 28, .85) 0%, rgba(3, 10, 28, .4) 18%, rgba(3, 10, 28, .4) 82%, rgba(3, 10, 28, .9) 100%),
-    url("/kw/intro-whale-treasure.jpg") center / cover no-repeat, #030a1c;
+    url("/kw/intro-whale-treasure.webp") center / cover no-repeat, #030a1c;
 }
 .intro-journey .klw-intro, .intro-journey .journey-sec { background: transparent !important; }
 .intro-journey .klw-intro { padding-bottom: clamp(20px, 3vw, 40px); }
@@ -1564,7 +1564,7 @@
   .intro-journey {
     background:
       linear-gradient(180deg, rgba(3, 10, 28, .8) 0%, rgba(3, 10, 28, .4) 18%, rgba(3, 10, 28, .45) 82%, rgba(3, 10, 28, .9) 100%),
-      url("/kw/intro-orca-mobile.png") center / cover no-repeat, #030a1c;
+      url("/kw/intro-orca-mobile.webp") center / cover no-repeat, #030a1c;
   }
 }
 
@@ -1590,7 +1590,7 @@
   .comm-head {
     background:
       linear-gradient(180deg, rgba(2, 10, 28, .75) 0%, rgba(2, 10, 28, .4) 25%, rgba(2, 10, 28, .45) 75%, rgba(2, 10, 28, .85) 100%),
-      url("/kw/bg-mob-1.png") center / cover no-repeat, #020a1c !important;
+      url("/kw/bg-mob-1.webp") center / cover no-repeat, #020a1c !important;
   }
 }
 #community-head { text-align: center !important; }
@@ -1600,14 +1600,14 @@
 .klw-intro {
   background:
     linear-gradient(180deg, rgba(3, 10, 28, .85) 0%, rgba(3, 10, 28, .4) 18%, rgba(3, 10, 28, .4) 82%, rgba(3, 10, 28, .9) 100%),
-    url("/kw/intro-whale-treasure.jpg") center / cover no-repeat, #030a1c !important;
+    url("/kw/intro-whale-treasure.webp") center / cover no-repeat, #030a1c !important;
   padding: clamp(56px, 7vw, 96px) 0 !important;
 }
 @media (max-width: 700px) {
   .klw-intro {
     background:
       linear-gradient(180deg, rgba(3, 10, 28, .8) 0%, rgba(3, 10, 28, .4) 18%, rgba(3, 10, 28, .45) 82%, rgba(3, 10, 28, .9) 100%),
-      url("/kw/intro-orca-mobile.png") center / cover no-repeat, #030a1c !important;
+      url("/kw/intro-orca-mobile.webp") center / cover no-repeat, #030a1c !important;
   }
 }
 

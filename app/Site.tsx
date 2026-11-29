@@ -479,7 +479,7 @@ export default function Site() {
               priority
             />
             <Image
-              src="/kw/hero-mobile-banner-v2.png"
+              src="/kw/hero-mobile-banner-v2.webp"
               alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Deep liquidity, true burn (1%), strong community, long-term wealth. Think big, ride the whale, build generational wealth."
               width={941}
               height={1672}
@@ -560,8 +560,8 @@ export default function Site() {
             <h2 id="first-token-title" className="gold-text">KILLERWHALE</h2>
             <p className="first-token-sub">FIRST TOKEN DEDICATED TO CRYPTO WHALES</p>
           </div>
-          <Image className="img-desk" src="/kw/welcome-desktop-v2.jpg" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={1600} height={900} sizes="100vw" />
-          <Image className="img-mob" src="/kw/welcome-mobile-v2.png" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={941} height={1672} sizes="100vw" />
+          <Image className="img-desk" src="/kw/welcome-desktop-v2.webp" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={1600} height={900} sizes="100vw" />
+          <Image className="img-mob" src="/kw/welcome-mobile-v2.webp" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={941} height={1672} sizes="100vw" />
         </section>
 
         {/* MISSION: TOP 1% */}
@@ -581,8 +581,8 @@ export default function Site() {
 
         {/* ABOUT BANNER */}
         <section id="about" className="about-img" aria-label="Our mission: uniting the top 1% of crypto investors">
-          <Image src="/kw/our-mission-banner.png" alt="Our Mission: uniting the top 1% of crypto investors. A golden $KLW Killer Whale coin between two orcas in a deep-sea treasure scene" width={1672} height={941} sizes="100vw" className="img-desk" />
-          <Image src="/kw/our-mission-banner-mobile.png" alt="Our Mission: uniting the top 1% of crypto investors. A golden $KLW Killer Whale coin between two orcas in a deep-sea treasure scene" width={941} height={1672} sizes="100vw" className="img-mob" />
+          <Image src="/kw/our-mission-banner.webp" alt="Our Mission: uniting the top 1% of crypto investors. A golden $KLW Killer Whale coin between two orcas in a deep-sea treasure scene" width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/our-mission-banner-mobile.webp" alt="Our Mission: uniting the top 1% of crypto investors. A golden $KLW Killer Whale coin between two orcas in a deep-sea treasure scene" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* WHO ARE CRYPTO WHALES BANNER */}
@@ -590,8 +590,8 @@ export default function Site() {
           <div className="banner-title">
             <h2 id="crypto-whales-title" className="gold-text">WHO ARE CRYPTO WHALES</h2>
           </div>
-          <Image src="/kw/ride-whales-banner-v2.jpg" alt="Whales are the silent celebrities of the crypto world. They are not without their own paparazzi, called whale-watchers. We do not follow the market. We are the market. We move the market. Long term holding, strong community. Crypto whales in suits and evening gowns celebrate around KLW coins and champagne beside a yacht, with photographers and the KILLERWHALE.FUN sign behind them." width={1672} height={941} sizes="100vw" className="img-desk" />
-          <Image src="/kw/ride-whales-banner-mobile-v3.png" alt="KILLERWHALE.FUN: we do not follow the candles, we create candles. Come ride with the whales. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold coins and diamonds beside a KillerWhale superyacht, a private jet and a leaping whale" width={941} height={1672} sizes="100vw" className="img-mob" />
+          <Image src="/kw/ride-whales-banner-v2.webp" alt="Whales are the silent celebrities of the crypto world. They are not without their own paparazzi, called whale-watchers. We do not follow the market. We are the market. We move the market. Long term holding, strong community. Crypto whales in suits and evening gowns celebrate around KLW coins and champagne beside a yacht, with photographers and the KILLERWHALE.FUN sign behind them." width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/ride-whales-banner-mobile-v3.webp" alt="KILLERWHALE.FUN: we do not follow the candles, we create candles. Come ride with the whales. Crypto whales in tuxedos and evening gowns celebrating with champagne, gold coins and diamonds beside a KillerWhale superyacht, a private jet and a leaping whale" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* IMPACT LINE */}
@@ -673,8 +673,8 @@ export default function Site() {
             <b>HOLD THROUGH STORMS · LONG HORIZONS · DEEP POCKETS</b>
           </h2>
           <div className="orn-frame">
-            <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v7.png" alt="KILLERWHALE.FUN – we do not chase the candles; we create candles. We build the floor when they panic sell. Crypto whales in evening wear celebrating among gold bars and diamonds beside a private jet, a superyacht and a leaping whale" width={1672} height={941} sizes="100vw" />
-            <Image className="whales-banner whales-mob-v2 reveal img-mob" src="/kw/whales-banner-mobile-v5.png" alt="We do not chase the candles; we create candles. We build the floor when they panic sell. Crypto whales in evening wear celebrating among gold bars and diamonds beside a private jet, a superyacht and a leaping whale" width={941} height={1672} sizes="100vw" />
+            <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v7.webp" alt="KILLERWHALE.FUN – we do not chase the candles; we create candles. We build the floor when they panic sell. Crypto whales in evening wear celebrating among gold bars and diamonds beside a private jet, a superyacht and a leaping whale" width={1672} height={941} sizes="100vw" />
+            <Image className="whales-banner whales-mob-v2 reveal img-mob" src="/kw/whales-banner-mobile-v5.webp" alt="We do not chase the candles; we create candles. We build the floor when they panic sell. Crypto whales in evening wear celebrating among gold bars and diamonds beside a private jet, a superyacht and a leaping whale" width={941} height={1672} sizes="100vw" />
           </div>
         </section>
 
@@ -720,16 +720,16 @@ export default function Site() {
 
         {/* SOCIAL NETWORK BANNER */}
         <section id="community" className="about-img" aria-label="KillerWhale social network">
-          <Image src="/kw/social-network-banner-v2.png" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador" width={1672} height={941} sizes="100vw" className="img-desk" />
-          <Image src="/kw/social-network-banner-mobile-v2.png" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador. KillerWhale Bullrun community is a movement." width={941} height={1672} sizes="100vw" className="img-mob" />
+          <Image src="/kw/social-network-banner-v2.webp" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador" width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/social-network-banner-mobile-v2.webp" alt="KillerWhale Network Mission: KillerWhale social network, roles and participation in the community: contributor, moderator, leader, content creator, social media influencer and community ambassador. KillerWhale Bullrun community is a movement." width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
         {/* ECOSYSTEM BANNER: BullRun.life, Survivor.ws, KillerWhale.fun */}
         <section className="about-img eco-banner banner-titled" aria-labelledby="eco-banner-title">
           <div className="banner-title">
             <h2 id="eco-banner-title" className="gold-text">BULLRUN ECOSYSTEM TOKENS &amp; PROJECTS</h2>
           </div>
-          <Image src="/kw/ecosystem-banner.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={1672} height={941} sizes="100vw" className="img-desk" />
-          <Image src="/kw/ecosystem-banner-mobile.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={941} height={1672} sizes="100vw" className="img-mob" />
+          <Image src="/kw/ecosystem-banner.webp" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/ecosystem-banner-mobile.webp" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* ECOSYSTEM */}
@@ -789,8 +789,8 @@ export default function Site() {
           <div className="banner-title">
             <h2 id="simple-methods-title" className="gold-text">SIMPLE METHODS TO BUY KILLERWHALE</h2>
           </div>
-          <Image src="/kw/how-to-buy-banner-6.jpg" alt="How to buy KillerWhale token: 1) get a wallet such as MetaMask, 2) fund it with ETH, 3) connect to Uniswap and buy KILLERWHALE, 4) swap ETH for KLW. 1% transaction tax, set slippage to 2%. Always verify the contract address and slippage before swapping, and never share your seed phrase." width={1675} height={939} sizes="100vw" className="img-desk" />
-          <Image src="/kw/how-to-buy-banner-mobile.jpg" alt="How to buy KillerWhale token: 1) get a wallet such as MetaMask, 2) fund it with ETH, 3) connect to Uniswap and buy KILLERWHALE, 4) swap ETH for KLW. 1% transaction tax, set slippage to 2%. Always verify the contract address and slippage before swapping, and never share your seed phrase." width={941} height={1672} sizes="100vw" className="img-mob" />
+          <Image src="/kw/how-to-buy-banner-6.webp" alt="How to buy KillerWhale token: 1) get a wallet such as MetaMask, 2) fund it with ETH, 3) connect to Uniswap and buy KILLERWHALE, 4) swap ETH for KLW. 1% transaction tax, set slippage to 2%. Always verify the contract address and slippage before swapping, and never share your seed phrase." width={1675} height={939} sizes="100vw" className="img-desk" />
+          <Image src="/kw/how-to-buy-banner-mobile.webp" alt="How to buy KillerWhale token: 1) get a wallet such as MetaMask, 2) fund it with ETH, 3) connect to Uniswap and buy KILLERWHALE, 4) swap ETH for KLW. 1% transaction tax, set slippage to 2%. Always verify the contract address and slippage before swapping, and never share your seed phrase." width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* HOW TO BUY */}
@@ -827,8 +827,8 @@ export default function Site() {
 
         {/* TOKENOMICS INFOGRAPHICS (desktop only) */}
         <section className="about-img tok-info" aria-label="KillerWhale tokenomics and security overview">
-          <Image className="img-desk" src="/kw/tokenomics-info-6.png" alt="KILLERWHALE.FUN tokenomics: total supply 44,440,000,000. The tax wallet has been blacklisted and the contract renounced. No team tokens, no presale, no whitelist, 100% of tokens went to the liquidity pool, 100% community driven, decentralized and transparent, LP locked for 100 years, 1% true burn on every buy and sell, contract renounced" width={1672} height={941} sizes="100vw" />
-          <Image className="img-mob" src="/kw/tokenomics-info-mobile-2.png" alt="KillerWhale tokenomics: 44,440,000,000 KLW total supply, liquidity locked for 100 years, 100% liquidity-pool allocation, 1% true burn on every buy and sell, 0% team tokens, 0% presale, tax wallet blacklisted, contract renounced, 100% community driven and decentralized" width={1024} height={1536} sizes="100vw" />
+          <Image className="img-desk" src="/kw/tokenomics-info-6.webp" alt="KILLERWHALE.FUN tokenomics: total supply 44,440,000,000. The tax wallet has been blacklisted and the contract renounced. No team tokens, no presale, no whitelist, 100% of tokens went to the liquidity pool, 100% community driven, decentralized and transparent, LP locked for 100 years, 1% true burn on every buy and sell, contract renounced" width={1672} height={941} sizes="100vw" />
+          <Image className="img-mob" src="/kw/tokenomics-info-mobile-2.webp" alt="KillerWhale tokenomics: 44,440,000,000 KLW total supply, liquidity locked for 100 years, 100% liquidity-pool allocation, 1% true burn on every buy and sell, 0% team tokens, 0% presale, tax wallet blacklisted, contract renounced, 100% community driven and decentralized" width={1024} height={1536} sizes="100vw" />
         </section>
 
         {/* TOKENOMICS */}
@@ -906,7 +906,7 @@ export default function Site() {
 
         {/* SECURITY BANNER (desktop only until a mobile version exists) */}
         <section className="about-img sec-banner" aria-label="KillerWhale security overview">
-          <Image src="/kw/security-banner.jpg" alt="KillerWhale security: safe and secure; LP locked for 100 years with a time lock; tax wallet renounced, blacklisted and locked in perpetuity (no tax, no blacklist, no freezes); 1% true burn on every buy and sell; smart contract renounced; a fully decentralized platform driven by the community" width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/security-banner.webp" alt="KillerWhale security: safe and secure; LP locked for 100 years with a time lock; tax wallet renounced, blacklisted and locked in perpetuity (no tax, no blacklist, no freezes); 1% true burn on every buy and sell; smart contract renounced; a fully decentralized platform driven by the community" width={1672} height={941} sizes="100vw" className="img-desk" />
         </section>
 
         {/* SECURITY */}
@@ -934,8 +934,8 @@ export default function Site() {
             <h2 id="educated-title" className="gold-text">AN EDUCATED COMMUNITY IS AN INFORMED COMMUNITY</h2>
             <p className="first-token-sub">WE EDUCATE. INFORM. EMPOWER</p>
           </div>
-          <Image src="/kw/educated-community-banner.png" alt="An educated community is an informed community. We educate, inform, empower. An educated, informed and empowered individual understands that blockchain technology can take full control of their digital assets, verify information independently and build decentralized solutions without relying on middlemen. Financial independence and wealth building: understanding how blockchain networks operate shifts power from traditional institutions back to the individual. Knowledge is power." width={1672} height={941} sizes="100vw" className="img-desk" />
-          <Image src="/kw/educated-community-banner-mobile.png" alt="An educated community is an informed community. We educate, inform, empower. Knowledge is power." width={941} height={1672} sizes="100vw" className="img-mob" />
+          <Image src="/kw/educated-community-banner.webp" alt="An educated community is an informed community. We educate, inform, empower. An educated, informed and empowered individual understands that blockchain technology can take full control of their digital assets, verify information independently and build decentralized solutions without relying on middlemen. Financial independence and wealth building: understanding how blockchain networks operate shifts power from traditional institutions back to the individual. Knowledge is power." width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/educated-community-banner-mobile.webp" alt="An educated community is an informed community. We educate, inform, empower. Knowledge is power." width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* CONTACT / FOOTER */}
@@ -945,8 +945,8 @@ export default function Site() {
         </h2>
         {/* "THE DEEP HAS POWER" banner (between the quote strip and the footer) */}
         <section className="about-img deep-power" aria-label="The deep has power">
-          <Image src="/kw/deep-has-power-v2.png" alt="The deep has power – a muscular killer whale bursting from a stormy sea holding a gold KillerWhale coin" width={1672} height={941} sizes="100vw" className="img-desk" />
-          <Image src="/kw/deep-has-power-mobile-v2.png" alt="The deep has power – a muscular killer whale bursting from a stormy sea holding a gold KillerWhale coin" width={941} height={1672} sizes="100vw" className="img-mob" />
+          <Image src="/kw/deep-has-power-v2.webp" alt="The deep has power – a muscular killer whale bursting from a stormy sea holding a gold KillerWhale coin" width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/deep-has-power-mobile-v2.webp" alt="The deep has power – a muscular killer whale bursting from a stormy sea holding a gold KillerWhale coin" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
         <h2 className="foot-quote">
           <span>THINK BIG · RIDE WITH THE WHALES</span>

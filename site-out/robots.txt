@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://killerwhale.fun/sitemap.xml

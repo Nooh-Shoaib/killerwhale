@@ -74,7 +74,7 @@
 }
 .eco-item:hover { box-shadow: 0 0 36px rgba(255, 198, 41, .4); }
 .eco-img { aspect-ratio: 1; border-radius: 16px; overflow: hidden; margin-bottom: 16px; background: #000; }
-#ecosystem { position: relative; background: linear-gradient(180deg, rgba(4, 11, 31, .9) 0%, rgba(4, 11, 31, .5) 20%, rgba(4, 11, 31, .5) 80%, rgba(4, 11, 31, .9) 100%), url(/kw/ecosystem-bg-hd.jpg) center / cover no-repeat !important; }
+#ecosystem { position: relative; background: linear-gradient(180deg, rgba(4, 11, 31, .9) 0%, rgba(4, 11, 31, .5) 20%, rgba(4, 11, 31, .5) 80%, rgba(4, 11, 31, .9) 100%), url(/kw/ecosystem-bg-hd.webp) center / cover no-repeat !important; }
 .eco-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
 .eco-item:hover .eco-img img { transform: scale(1.08); }
 .eco-name { display: block; font-family: var(--font-display); font-weight: 900; font-size: 30px; }
@@ -580,7 +580,7 @@ main > section:not(#home), main > footer { content-visibility: auto; contain-int
 
 /* no fade between the community banner and the ecosystem section */
 #community::after { content: none !important; display: none !important; }
-@media (min-width: 701px) { #ecosystem { background: linear-gradient(180deg, rgba(4, 11, 31, .5) 0%, rgba(4, 11, 31, .5) 80%, rgba(4, 11, 31, .9) 100%), url(/kw/ecosystem-bg-hd.jpg) center / cover no-repeat !important; } }
+@media (min-width: 701px) { #ecosystem { background: linear-gradient(180deg, rgba(4, 11, 31, .5) 0%, rgba(4, 11, 31, .5) 80%, rgba(4, 11, 31, .9) 100%), url(/kw/ecosystem-bg-hd.webp) center / cover no-repeat !important; } }
 .htb-banner::after { content: none !important; display: none !important; }
 #about::after { content: none !important; display: none !important; }
 /* no bottom fade on any full-width banner */
@@ -623,7 +623,7 @@ main > section:not(#home), main > footer { content-visibility: auto; contain-int
   filter: drop-shadow(0 0 10px rgba(255, 200, 80, .45));
 }
 /* blue bubbles GIF as the main background image of the intro section (replaces the old picture) */
-section.klw-intro:not(.klw-mission) { background: url(/kw/intro-water-bg.png) center / cover no-repeat, #030a1c !important; }
+section.klw-intro:not(.klw-mission) { background: url(/kw/intro-water-bg.webp) center / cover no-repeat, #030a1c !important; }
 
 /* Intro: rising gold "rocket" lines */
 .klw-intro { overflow: hidden; }
@@ -643,7 +643,7 @@ section.klw-intro:not(.klw-mission) { background: url(/kw/intro-water-bg.png) ce
   100% { stroke-dashoffset: -100; opacity: 0; }
 }
 @media (prefers-reduced-motion: reduce) { .rocket-lines { display: none; } }
-section.klw-intro.klw-mission { background: url(/kw/intro-water-bg.png) center / cover no-repeat, #030a1c !important; }
+section.klw-intro.klw-mission { background: url(/kw/intro-water-bg.webp) center / cover no-repeat, #030a1c !important; }
 .impact-sec, #whales { position: relative; overflow: hidden; }
 .impact-sec > :not(.rocket-lines), #whales > .wrap { position: relative; z-index: 1; }
 
@@ -655,7 +655,7 @@ section.klw-intro.klw-mission { background: url(/kw/intro-water-bg.png) center /
 #whales > .orn-frame { position: relative; z-index: 2; background: #030a1c; }
 
 /* Water bg + rocket lines: Social Network head + Rugs to Riches */
-section#community-head, section#rugs { position: relative; overflow: hidden; clip-path: none !important; background: url(/kw/intro-water-bg.png) center / cover no-repeat, #030a1c !important; }
+section#community-head, section#rugs { position: relative; overflow: hidden; clip-path: none !important; background: url(/kw/intro-water-bg.webp) center / cover no-repeat, #030a1c !important; }
 section#community-head::after, section#rugs::after { content: none !important; display: none !important; }
 section#community-head > :not(.rocket-lines), section#rugs > :not(.rocket-lines) { position: relative; z-index: 1; }
 
@@ -706,8 +706,8 @@ section#community-head > :not(.rocket-lines), section#rugs > :not(.rocket-lines)
 @media (prefers-reduced-motion: reduce) { .klw-intro-card, .impact-grid, .whale-card { animation: none; } }
 /* Ecosystem: blue water background (all screen sizes) */
 html body section#ecosystem {
-  --mbg: url(/kw/ecosystem-water-bg.png);
-  background: linear-gradient(180deg, rgba(4, 11, 31, .35) 0%, rgba(4, 11, 31, .15) 40%, rgba(4, 11, 31, .55) 100%), url(/kw/ecosystem-water-bg.png) center / cover no-repeat, #040b1f !important;
+  --mbg: url(/kw/ecosystem-water-bg.webp);
+  background: linear-gradient(180deg, rgba(4, 11, 31, .35) 0%, rgba(4, 11, 31, .15) 40%, rgba(4, 11, 31, .55) 100%), url(/kw/ecosystem-water-bg.webp) center / cover no-repeat, #040b1f !important;
 }
 .htb-card.tilt { transition: transform .25s ease-out; }
 /* mobile panic-sell banner: full width with the same gold frame as the other banners */
@@ -906,7 +906,7 @@ html body #ecosystem .eco-pill { font-weight: 800; font-size: 13px; }
   html body section#tokenomics {
     background:
       linear-gradient(180deg, rgba(3, 8, 24, .55) 0%, rgba(3, 8, 24, .12) 18%, rgba(3, 8, 24, .2) 80%, rgba(3, 8, 24, .85) 100%),
-      url("/kw/tokenomics-bg-ocean.jpg") center top / cover no-repeat,
+      url("/kw/tokenomics-bg-ocean.webp") center top / cover no-repeat,
       #040b1f !important;
   }
   html body section#tokenomics::after { content: none !important; display: none !important; }
@@ -979,7 +979,7 @@ html body .tok-fair-card .tok-card-desc {
 html body footer.foot {
   background:
     linear-gradient(180deg, rgba(2, 6, 20, .45) 0%, rgba(2, 6, 20, .2) 35%, rgba(2, 6, 20, .35) 75%, rgba(2, 6, 20, .8) 100%),
-    url("/kw/footer-whale-bg.png") center / cover no-repeat, #02050f !important;
+    url("/kw/footer-whale-bg.webp") center / cover no-repeat, #02050f !important;
 }
 
 /* Educated Community title on mobile: compact, 2 lines, tagline fits */
@@ -997,7 +997,7 @@ html body footer.foot {
   html body footer.foot {
     background:
       linear-gradient(180deg, rgba(2, 6, 20, .4) 0%, rgba(2, 6, 20, .2) 35%, rgba(2, 6, 20, .35) 75%, rgba(2, 6, 20, .8) 100%),
-      url("/kw/footer-whale-bg-mobile.png") center top / cover no-repeat, #02050f !important;
+      url("/kw/footer-whale-bg-mobile.webp") center top / cover no-repeat, #02050f !important;
   }
 }
 
@@ -1194,7 +1194,7 @@ html body h2.foot-quote {
 html body section#security {
   background:
     linear-gradient(180deg, rgba(3, 8, 24, .45) 0%, rgba(3, 8, 24, .12) 18%, rgba(3, 8, 24, .2) 80%, rgba(3, 8, 24, .75) 100%),
-    url("/kw/tokenomics-bg-ocean.jpg") center bottom / cover no-repeat,
+    url("/kw/tokenomics-bg-ocean.webp") center bottom / cover no-repeat,
     #040b1f !important;
 }
 html body section#security::before, html body section#security::after { content: none !important; display: none !important; }
@@ -1320,7 +1320,7 @@ html body .foot .foot-logo { display: block !important; margin: 0 auto 6px !impo
     top: calc(-1 * clamp(36px, 5vw, 64px)); bottom: -200px; left: 50%; width: 100vw; transform: translateX(-50%);
     background:
       linear-gradient(180deg, rgba(4, 11, 31, .75) 0%, rgba(4, 11, 31, .3) 18%, rgba(4, 11, 31, .3) 80%, rgba(4, 11, 31, .9) 100%),
-      url(/kw/whales-impact-bg-wide.png) center / cover no-repeat;
+      url(/kw/whales-impact-bg-wide.webp) center / cover no-repeat;
   }
 }
 
@@ -1355,4 +1355,23 @@ html body .foot-finale span:nth-of-type(1), html body .foot-finale span:nth-of-t
   background: linear-gradient(90deg, #c8961e 0%, #ffd76a 25%, #fff3c4 50%, #ffd76a 75%, #c8961e 100%) 0 0 / 200% 100% !important;
   -webkit-background-clip: text !important; background-clip: text !important;
   color: transparent !important; -webkit-text-fill-color: transparent !important;
+}
+
+/* Mobile header: keep logo + name + BUY + menu inside the screen width */
+@media (max-width: 760px) {
+  html body .hdr { max-width: 100vw; box-sizing: border-box; padding: 0 10px !important; gap: 6px !important; }
+  html body .hdr .hdr-right { flex: none; gap: 6px; margin-left: 0 !important; }
+  html body .hdr .mburger { flex: none; margin-left: 2px !important; }
+}
+@media (max-width: 420px) {
+  html body .hdr .brand { gap: 5px; }
+  html body .hdr .brand .logo-vid { width: 40px !important; height: 40px !important; }
+  html body .hdr .brand b { font-size: clamp(10.5px, 3.3vw, 14px) !important; }
+  html body .hdr .hdr-buy { height: 36px; padding: 0 10px !important; font-size: 12px !important; gap: 0; }
+  html body .hdr .hdr-buy svg { display: none; }
+  html body .hdr .mburger { width: 36px !important; height: 36px !important; }
+}
+@media (max-width: 350px) {
+  html body .hdr .brand small { display: none !important; }
+  html body .hdr .hdr-buy { padding: 0 8px !important; font-size: 11px !important; }
 }
