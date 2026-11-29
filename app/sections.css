@@ -1349,3 +1349,4 @@ html body #whales > .rocket-lines { display: none !important; }
 /* Whales quote: full-width strip between the whales content and the panic-sell banner (like other titles) */
 html body h2.foot-quote.whales-quote { position: relative; z-index: 2; margin: clamp(28px, 3.5vw, 44px) 0 0 !important; }
 html body h2.foot-quote b { max-width: none; white-space: nowrap; font-size: clamp(9px, 1.7vw, 24px); }
+html body #whales .whales-banner { -webkit-mask-image: none !important; mask-image: none !important; }
