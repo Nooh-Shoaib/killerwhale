@@ -937,6 +937,10 @@ export default function Site() {
         {/* CONTACT / FOOTER */}
         <footer id="contact" className="foot">
           <div className="wrap">
+            <h2 className="foot-quote">
+              <span>WHEN WHALES SHIFT, CHARTS FOLLOW.</span>
+              <b>WHALES MOVE THE TIDE, NOT THE NOISE.</b>
+            </h2>
             <Logo size={110} />
             <div className="socials">
               <Ext href={TG_URL} className="btn-small">Telegram</Ext>
