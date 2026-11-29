@@ -929,7 +929,8 @@ export default function Site() {
             <h2 id="educated-title" className="gold-text">AN EDUCATED COMMUNITY IS AN INFORMED COMMUNITY.</h2>
             <p className="first-token-sub">WE EDUCATE. INFORM. EMPOWER.</p>
           </div>
-          <Image src="/kw/educated-community-banner.png" alt="An educated community is an informed community. We educate, inform, empower. An educated, informed and empowered individual understands that blockchain technology can take full control of their digital assets, verify information independently and build decentralized solutions without relying on middlemen. Financial independence and wealth building: understanding how blockchain networks operate shifts power from traditional institutions back to the individual. Knowledge is power." width={1672} height={941} sizes="100vw" />
+          <Image src="/kw/educated-community-banner.png" alt="An educated community is an informed community. We educate, inform, empower. An educated, informed and empowered individual understands that blockchain technology can take full control of their digital assets, verify information independently and build decentralized solutions without relying on middlemen. Financial independence and wealth building: understanding how blockchain networks operate shifts power from traditional institutions back to the individual. Knowledge is power." width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/educated-community-banner-mobile.png" alt="An educated community is an informed community. We educate, inform, empower. Knowledge is power." width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
 
         {/* CONTACT / FOOTER */}
