@@ -980,3 +980,53 @@ html body footer.foot {
     linear-gradient(180deg, rgba(2, 6, 20, .45) 0%, rgba(2, 6, 20, .2) 35%, rgba(2, 6, 20, .35) 75%, rgba(2, 6, 20, .8) 100%),
     url("/kw/footer-whale-bg.png") center / cover no-repeat, #02050f !important;
 }
+
+/* Educated Community title on mobile: compact, 2 lines, tagline fits */
+@media (max-width: 700px) {
+  html body #educated .banner-title { padding: 22px 14px 16px !important; }
+  html body #educated .banner-title h2 {
+    font-size: clamp(19px, 5.6vw, 26px) !important; line-height: 1.2 !important; max-width: 22ch;
+  }
+  html body #educated .banner-title::after { margin-top: 12px; }
+  html body #educated .first-token-sub { font-size: clamp(11px, 3.4vw, 15px) !important; letter-spacing: .04em; gap: 6px; margin-top: 8px; }
+}
+
+/* Footer on mobile: tall whale + coins background */
+@media (max-width: 700px) {
+  html body footer.foot {
+    background:
+      linear-gradient(180deg, rgba(2, 6, 20, .4) 0%, rgba(2, 6, 20, .2) 35%, rgba(2, 6, 20, .35) 75%, rgba(2, 6, 20, .8) 100%),
+      url("/kw/footer-whale-bg-mobile.png") center top / cover no-repeat, #02050f !important;
+  }
+}
+
+/* Footer disclaimer: fit the screen on mobile */
+html body .foot .disc { box-sizing: border-box; max-width: 100%; margin-left: auto !important; margin-right: auto !important; }
+@media (max-width: 700px) {
+  html body .foot .wrap { padding-left: 16px !important; padding-right: 16px !important; box-sizing: border-box; }
+  html body .foot .disc { width: 100% !important; padding: 26px 18px !important; }
+  html body .foot .disc::before { top: -5px; left: -5px; width: 26px; height: 26px; }
+  html body .foot .disc::after { bottom: -5px; right: -5px; width: 26px; height: 26px; }
+  html body .foot .disc-title { letter-spacing: .18em; font-size: 22px !important; }
+  html body .foot .disc p { font-size: 15px; }
+}
+
+/* Mobile header: full KILLERWHALE.FUN name, never cut off */
+@media (max-width: 760px) {
+  html body .hdr .brand { flex: 1 1 auto; min-width: 0; gap: 6px; }
+  html body .hdr .brand > span {
+    display: flex !important; flex-direction: column; align-items: center; justify-content: center;
+    min-width: 0; overflow: visible !important; line-height: 1;
+  }
+  html body .hdr .brand b {
+    font-size: clamp(11px, 3.4vw, 17px) !important; letter-spacing: 0 !important;
+    white-space: nowrap; overflow: visible !important; text-overflow: clip !important; padding: 0 2px;
+  }
+  html body .hdr .brand small {
+    display: flex !important; align-items: center; gap: 4px; margin-top: 3px;
+    font-size: clamp(6.5px, 1.9vw, 9px) !important; letter-spacing: .08em; white-space: nowrap;
+  }
+  html body .hdr .brand small::before, html body .hdr .brand small::after { width: 8px; }
+  html body .hdr .brand .logo-vid { width: 46px !important; height: 46px !important; margin: 0 !important; flex: none; }
+  html body .hdr .hdr-buy { padding: 9px 12px !important; font-size: 14px !important; white-space: nowrap; flex: none; }
+}
