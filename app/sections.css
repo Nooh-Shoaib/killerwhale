@@ -1322,13 +1322,13 @@ html body .whales-quote b { font-size: clamp(11px, 1.4vw, 19px); }
 /* Whales: bg covers only the visible part (title + card + quote), centred there; the banner below hides the rest */
 @media (min-width: 701px) {
   html body #whales.split-bg { background: #020a1c !important; isolation: isolate; }
-  html body #whales > .wrap { position: relative; }
+  html body #whales > .wrap { position: relative; z-index: auto; }
   html body #whales > .wrap::before {
     content: ""; position: absolute; z-index: -1; pointer-events: none;
     top: calc(-1 * clamp(36px, 5vw, 64px)); bottom: -200px; left: 50%; width: 100vw; transform: translateX(-50%);
     background:
-      linear-gradient(180deg, rgba(4, 11, 31, .9) 0%, rgba(4, 11, 31, .5) 18%, rgba(4, 11, 31, .5) 80%, rgba(4, 11, 31, .95) 100%),
-      url(/kw/impact-whales.gif) center / cover no-repeat;
+      linear-gradient(180deg, rgba(4, 11, 31, .75) 0%, rgba(4, 11, 31, .3) 18%, rgba(4, 11, 31, .3) 80%, rgba(4, 11, 31, .9) 100%),
+      url(/kw/whales-impact-bg.png) center / cover no-repeat;
   }
 }
 
@@ -1361,3 +1361,4 @@ html body h2.foot-quote.whales-quote {
 }
 html body h2.foot-quote.whales-quote::after { display: none; }
 html body h2.foot-quote.whales-quote b { text-shadow: 0 2px 6px rgba(0, 0, 0, .85); }
+html body #whales > .rocket-lines { display: none !important; }
