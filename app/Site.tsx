@@ -525,7 +525,7 @@ export default function Site() {
                   <div className="r-badge"><span className="r-disc"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffd700" strokeWidth="2.3" strokeLinecap="round" strokeLinejoin="round"><path d="M6 3h12l4 6-10 13L2 9z" /><path d="M2 9h20M12 22 8 9l4-6 4 6z" /></svg></span><span className="r-lbl"><span>LONG-TERM</span><span>WEALTH</span></span></div>
                 </div>
               </div>
-              <div className="hero-slogan"><span className="shine">THINK BIG. RIDE THE WHALE. BUILD GENERATIONAL WEALTH.</span></div>
+              <div className="hero-slogan"><span className="shine">THINK BIG. RIDE THE WHALE. BUILD GENERATIONAL WEALTH</span></div>
             </div>
             <a href="#about" className="scroll-cue" aria-label="Scroll down"><span /></a>
           </section>
@@ -682,7 +682,7 @@ export default function Site() {
         {SHOW_LIQUIDITY && (
           <section id="liquidity" className="block liquidity">
             <div className="wrap">
-              <p className="kicker reveal">WE BRING AWARENESS TO THE IMPORTANCE OF LIQUIDITY AND SUSTAINABLE FUNDAMENTALS.</p>
+              <p className="kicker reveal">WE BRING AWARENESS TO THE IMPORTANCE OF LIQUIDITY AND SUSTAINABLE FUNDAMENTALS</p>
               <SecHead title="LIQUIDITY" />
               <div className="liq-grid">
                 {[
@@ -713,7 +713,7 @@ export default function Site() {
               <span className="jw">ENJOY THE JOURNEY ON OUR WAY TO </span><span className="jy">THE TOP</span>
               <span className="jw">, AS WE MAKE HISTORY OF BUILDING THE </span>
               <span className="jy">LARGEST WHALE COMMUNITY</span>
-              <span className="jw"> IN THE CRYPTO SPACE.</span>
+              <span className="jw"> IN THE CRYPTO SPACE</span>
             </h2>
           </div>
         </section>
@@ -931,8 +931,8 @@ export default function Site() {
         {/* EDUCATED COMMUNITY BANNER (replaces From Rugs to Riches) */}
         <section id="educated" className="about-img banner-titled" aria-labelledby="educated-title">
           <div className="banner-title">
-            <h2 id="educated-title" className="gold-text">AN EDUCATED COMMUNITY IS AN INFORMED COMMUNITY.</h2>
-            <p className="first-token-sub">WE EDUCATE. INFORM. EMPOWER.</p>
+            <h2 id="educated-title" className="gold-text">AN EDUCATED COMMUNITY IS AN INFORMED COMMUNITY</h2>
+            <p className="first-token-sub">WE EDUCATE. INFORM. EMPOWER</p>
           </div>
           <Image src="/kw/educated-community-banner.png" alt="An educated community is an informed community. We educate, inform, empower. An educated, informed and empowered individual understands that blockchain technology can take full control of their digital assets, verify information independently and build decentralized solutions without relying on middlemen. Financial independence and wealth building: understanding how blockchain networks operate shifts power from traditional institutions back to the individual. Knowledge is power." width={1672} height={941} sizes="100vw" className="img-desk" />
           <Image src="/kw/educated-community-banner-mobile.png" alt="An educated community is an informed community. We educate, inform, empower. Knowledge is power." width={941} height={1672} sizes="100vw" className="img-mob" />
@@ -940,14 +940,18 @@ export default function Site() {
 
         {/* CONTACT / FOOTER */}
         <h2 className="foot-quote">
-          <span>WHEN WHALES SHIFT, CHARTS FOLLOW.</span>
-          <b>WHALES MOVE THE TIDE, NOT THE NOISE.</b>
+          <span>WHEN WHALES SHIFT, CHARTS FOLLOW</span>
+          <b>WHALES MOVE THE TIDE, NOT THE NOISE</b>
         </h2>
         {/* "THE DEEP HAS POWER" banner (between the quote strip and the footer) */}
         <section className="about-img deep-power" aria-label="The deep has power">
           <Image src="/kw/deep-has-power.png" alt="The deep has power – a muscular killer whale bursting from a stormy sea holding a gold KillerWhale coin" width={1672} height={941} sizes="100vw" className="img-desk" />
           <Image src="/kw/deep-has-power-mobile.png" alt="The deep has power – a muscular killer whale bursting from a stormy sea holding a gold KillerWhale coin" width={941} height={1672} sizes="100vw" className="img-mob" />
         </section>
+        <h2 className="foot-quote">
+          <span>THINK BIG · RIDE WITH THE WHALES</span>
+          <b>BUILD GENERATIONAL WEALTH</b>
+        </h2>
         <footer id="contact" className="foot">
           <div className="wrap">
             <Logo size={150} className="foot-logo" />
