@@ -943,6 +943,11 @@ export default function Site() {
           <span>WHEN WHALES SHIFT, CHARTS FOLLOW.</span>
           <b>WHALES MOVE THE TIDE, NOT THE NOISE.</b>
         </h2>
+        {/* "THE DEEP HAS POWER" banner (between the quote strip and the footer) */}
+        <section className="about-img deep-power" aria-label="The deep has power">
+          <Image src="/kw/deep-has-power.png" alt="The deep has power – a muscular killer whale bursting from a stormy sea holding a gold KillerWhale coin" width={1672} height={941} sizes="100vw" className="img-desk" />
+          <Image src="/kw/deep-has-power-mobile.png" alt="The deep has power – a muscular killer whale bursting from a stormy sea holding a gold KillerWhale coin" width={941} height={1672} sizes="100vw" className="img-mob" />
+        </section>
         <footer id="contact" className="foot">
           <div className="wrap">
             <Logo size={150} className="foot-logo" />
