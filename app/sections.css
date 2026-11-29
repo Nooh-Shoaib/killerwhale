@@ -1297,3 +1297,17 @@ html body .whales-quote { margin: clamp(30px, 4.5vw, 56px) 0 0 calc(50% - 50vw) 
     box-shadow: 0 4px 14px rgba(255, 180, 0, .35), inset 0 1px 0 rgba(255, 255, 255, .6);
   }
 }
+/* address: modern mono + gold-to-white gradient text */
+@media (min-width: 701px) {
+  html body .hb-caddr {
+    font-family: var(--font-code), ui-monospace, monospace !important; font-weight: 600; letter-spacing: .02em;
+    background: linear-gradient(90deg, #ffffff 0%, #e8eeff 55%, #ffe39a 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+  }
+  html body .hb-capsule:hover .hb-caddr { -webkit-text-fill-color: #fff; }
+}
+@media (min-width: 701px) {
+  html body .hb-caddr { font-weight: 800 !important; }
+  html body .hb-clabel { font-weight: 700 !important; }
+  html body .hb-ccopy { font-weight: 800 !important; }
+}
