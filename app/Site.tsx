@@ -938,8 +938,6 @@ export default function Site() {
         <footer id="contact" className="foot">
           <div className="wrap">
             <Logo size={110} />
-            <h2 className="gold-text">KILLERWHALE.FUN</h2>
-            <p className="sec-sub">HOME OF THE WHALES</p>
             <div className="socials">
               <Ext href={TG_URL} className="btn-small">Telegram</Ext>
               <Ext href={X_URL} className="btn-small">Twitter / X</Ext>
