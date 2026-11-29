@@ -731,11 +731,12 @@ html body .sec-head h2, html body .banner-titled .banner-title h2,
 html body .klw-intro-title .gold-text,
 html body #security .sec-head h2.gold-text {
   font-weight: 900 !important;
-  background: linear-gradient(180deg, #ffffff 0%, #eef2f7 22%, #b9c2cd 45%, #7d8794 52%, #dfe5ec 70%, #ffffff 84%, #9aa4b1 100%) !important;
+  background: linear-gradient(110deg, #ffffff 0%, #e6f4ff 18%, #ffffff 30%, #bfe3ff 40%, #ffffff 47%, #ffffff 50%, #d9f0ff 53%, #ffffff 62%, #cde9ff 75%, #ffffff 88%, #e6f4ff 100%) 0 0 / 250% 100% !important;
   -webkit-background-clip: text !important; background-clip: text !important;
   color: transparent !important; -webkit-text-fill-color: transparent !important;
   text-shadow: none !important;
-  filter: drop-shadow(0 3px 0 #1b2333) drop-shadow(0 0 16px rgba(210, 228, 255, .45)) !important;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .6)) drop-shadow(0 0 10px rgba(180, 225, 255, .7)) drop-shadow(0 0 22px rgba(120, 190, 255, .35)) !important;
+  animation: diamondShine 4.5s linear infinite;
 }
 html body .banner-titled .banner-title {
   background: radial-gradient(ellipse 55% 90% at 50% 100%, rgba(200, 220, 255, .14), transparent 70%), linear-gradient(180deg, #030817, #06112e) !important;
@@ -1336,3 +1337,17 @@ html body .banner-titled .banner-title { padding: clamp(14px, 1.8vw, 26px) 16px 
 html body .banner-titled .banner-title::after { margin-top: 10px !important; }
 html body h2.foot-quote { padding: clamp(14px, 1.8vw, 26px) 16px clamp(12px, 1.4vw, 20px) !important; gap: 6px; }
 html body .foot-quote::after { margin-top: 2px; }
+
+/* Quote headlines: shiny diamond (no dark band) with a moving sparkle */
+html body .foot-quote span {
+  background: linear-gradient(110deg,
+    #ffffff 0%, #e6f4ff 18%, #ffffff 30%, #bfe3ff 40%,
+    #ffffff 47%, #ffffff 50%, #d9f0ff 53%,
+    #ffffff 62%, #cde9ff 75%, #ffffff 88%, #e6f4ff 100%) 0 0 / 250% 100% !important;
+  -webkit-background-clip: text !important; background-clip: text !important;
+  color: transparent !important; -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .6)) drop-shadow(0 0 10px rgba(180, 225, 255, .7)) drop-shadow(0 0 22px rgba(120, 190, 255, .35)) !important;
+  animation: diamondShine 4.5s linear infinite;
+}
+@keyframes diamondShine { from { background-position: 100% 0; } to { background-position: -150% 0; } }
+@media (prefers-reduced-motion: reduce) { html body .foot-quote span { animation: none; } }
