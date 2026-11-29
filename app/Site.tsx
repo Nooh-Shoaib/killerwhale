@@ -667,11 +667,11 @@ export default function Site() {
                 The whales significantly impact <em>liquidity</em> and <em>price stability</em> within the cryptocurrency realm. Their <em>substantial holdings</em> give them power over the amount of liquidity available.
               </p>
             </div>
-            <h2 className="foot-quote whales-quote reveal">
-              <span>WHALES ACCUMULATE IN SILENCE</span>
-              <b>HOLD THROUGH STORMS · LONG HORIZONS · DEEP POCKETS</b>
-            </h2>
           </div>
+          <h2 className="foot-quote whales-quote">
+            <span>WHALES ACCUMULATE IN SILENCE</span>
+            <b>HOLD THROUGH STORMS · LONG HORIZONS · DEEP POCKETS</b>
+          </h2>
           <div className="orn-frame">
             <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v6.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={1600} height={900} sizes="100vw" />
             <Image className="whales-banner whales-mob-v2 reveal img-mob" src="/kw/whales-banner-mobile-v3.png" alt="KILLERWHALE.FUN – we do not follow the candles, we create candles. Come ride with the whales. Panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={941} height={1672} sizes="100vw" />

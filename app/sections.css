@@ -1228,14 +1228,6 @@ html body .foot .foot-logo { display: block !important; margin: 0 auto 6px !impo
   html body .hb-ccopy { margin-left: 1.2%; }
 }
 
-/* Title under the whales liquidity box */
-html body h2.foot-quote.whales-quote {
-  margin: clamp(28px, 3.5vw, 44px) auto 0 !important; width: 100% !important; max-width: 1100px !important;
-  padding: clamp(18px, 2.4vw, 34px) 20px clamp(16px, 2vw, 28px) !important;
-  border: 1px solid rgba(255, 215, 106, .55) !important; border-radius: 22px !important; overflow: hidden;
-}
-html body .whales-quote span { font-size: clamp(16px, 2.2vw, 32px); }
-html body .whales-quote b { font-size: clamp(11px, 1.4vw, 19px); }
 
 
 /* ===== Scroll motion: titles + text animate in as you scroll (down or up) ===== */
@@ -1352,13 +1344,8 @@ html body .foot-quote span {
 @keyframes diamondShine { from { background-position: 100% 0; } to { background-position: -150% 0; } }
 @media (prefers-reduced-motion: reduce) { html body .foot-quote span { animation: none; } }
 
-/* Whales quote: open style like the footer finale (no box, see-through, thin glowing lines top + bottom) */
-html body h2.foot-quote.whales-quote {
-  background: none !important; border-radius: 0 !important; overflow: visible;
-  border: 0 !important; border-top: 2px solid !important; border-bottom: 2px solid !important;
-  border-image: linear-gradient(90deg, transparent, #ffd76a 20%, #fff8d6 50%, #ffd76a 80%, transparent) 1 !important;
-  padding: clamp(14px, 1.8vw, 24px) 10px !important;
-}
-html body h2.foot-quote.whales-quote::after { display: none; }
-html body h2.foot-quote.whales-quote b { text-shadow: 0 2px 6px rgba(0, 0, 0, .85); }
 html body #whales > .rocket-lines { display: none !important; }
+
+/* Whales quote: full-width strip between the whales content and the panic-sell banner (like other titles) */
+html body h2.foot-quote.whales-quote { position: relative; z-index: 2; margin: clamp(28px, 3.5vw, 44px) 0 0 !important; }
+html body h2.foot-quote b { max-width: none; white-space: nowrap; font-size: clamp(9px, 1.7vw, 24px); }
