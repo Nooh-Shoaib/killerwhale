@@ -1328,7 +1328,7 @@ html body .whales-quote b { font-size: clamp(11px, 1.4vw, 19px); }
     top: calc(-1 * clamp(36px, 5vw, 64px)); bottom: -200px; left: 50%; width: 100vw; transform: translateX(-50%);
     background:
       linear-gradient(180deg, rgba(4, 11, 31, .75) 0%, rgba(4, 11, 31, .3) 18%, rgba(4, 11, 31, .3) 80%, rgba(4, 11, 31, .9) 100%),
-      url(/kw/whales-impact-bg.png) center / cover no-repeat;
+      url(/kw/whales-impact-bg-wide.png) center / cover no-repeat;
   }
 }
 
