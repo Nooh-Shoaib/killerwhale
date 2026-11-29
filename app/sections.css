@@ -1350,3 +1350,9 @@ html body #whales > .rocket-lines { display: none !important; }
 html body h2.foot-quote.whales-quote { position: relative; z-index: 2; margin: clamp(28px, 3.5vw, 44px) 0 0 !important; }
 html body h2.foot-quote b { max-width: none; white-space: nowrap; font-size: clamp(9px, 1.7vw, 24px); }
 html body #whales .whales-banner { -webkit-mask-image: none !important; mask-image: none !important; }
+/* Footer finale: first two phrases in gold */
+html body .foot-finale span:nth-of-type(1), html body .foot-finale span:nth-of-type(2) {
+  background: linear-gradient(90deg, #c8961e 0%, #ffd76a 25%, #fff3c4 50%, #ffd76a 75%, #c8961e 100%) 0 0 / 200% 100% !important;
+  -webkit-background-clip: text !important; background-clip: text !important;
+  color: transparent !important; -webkit-text-fill-color: transparent !important;
+}
