@@ -1157,24 +1157,33 @@ html body .eco-ticker-badge {
   text-shadow: 0 1px 2px rgba(0, 0, 0, .8), 0 0 10px rgba(255, 196, 0, .4);
 }
 
-/* Footer top quote */
+/* Footer top quote: same look as the banner titles (silver headline + gold tagline + glowing line) */
 .foot-quote {
-  display: flex; flex-direction: column; align-items: center; gap: clamp(6px, 1vw, 12px);
-  margin: 0 auto clamp(18px, 3vw, 34px); max-width: 1100px; text-align: center; text-transform: uppercase;
-  font-family: var(--font-display); font-weight: 900; line-height: 1.12; letter-spacing: .01em;
+  display: flex; flex-direction: column; align-items: center; gap: clamp(8px, 1.2vw, 14px);
+  margin: 0 auto clamp(20px, 3vw, 36px); max-width: 1100px; text-align: center; text-transform: uppercase;
+  padding: clamp(22px, 3.4vw, 44px) clamp(14px, 3vw, 40px) clamp(18px, 2.6vw, 32px);
+  border-radius: 20px; border: 1px solid rgba(200, 220, 255, .18);
+  background: radial-gradient(ellipse 55% 90% at 50% 100%, rgba(200, 220, 255, .14), transparent 70%), linear-gradient(180deg, rgba(3, 8, 23, .92), rgba(6, 17, 46, .92));
+  box-shadow: 0 20px 50px -20px rgba(0, 0, 0, .8);
+  font-family: var(--font-display); font-weight: 900; line-height: 1.15;
 }
 .foot-quote span {
-  font-size: clamp(22px, 4.2vw, 56px); color: #fff;
-  text-shadow: 0 3px 0 #0a1a3a, 0 0 22px rgba(120, 190, 255, .55);
+  display: block; font-size: clamp(22px, 4.4vw, 60px); letter-spacing: .01em; padding: .06em 0;
+  background: linear-gradient(180deg, #ffffff 0%, #eef2f7 22%, #b9c2cd 45%, #7d8794 52%, #dfe5ec 70%, #ffffff 84%, #9aa4b1 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 3px 0 #1b2333) drop-shadow(0 0 16px rgba(210, 228, 255, .45));
 }
 .foot-quote b {
-  font-size: clamp(17px, 3.2vw, 42px); font-weight: 900;
-  background: linear-gradient(90deg, #ffd76a 0%, #fff8d6 25%, #ffffff 50%, #fff8d6 75%, #ffd76a 100%); background-size: 200% 100%;
-  -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
-  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .85)) drop-shadow(0 0 14px rgba(255, 200, 60, .5));
-  animation: finaleShine 4s linear infinite;
+  display: flex; align-items: center; justify-content: center; gap: clamp(6px, 1vw, 12px);
+  font-size: clamp(13px, 2.3vw, 30px); font-weight: 900; letter-spacing: .08em; line-height: 1.3; padding: .1em 0;
+  color: #ffd34d; text-shadow: 0 2px 3px rgba(0, 0, 0, .9), 0 0 16px rgba(255, 196, 0, .55);
 }
-@media (prefers-reduced-motion: reduce) { .foot-quote b { animation: none; } }
+.foot-quote b::before, .foot-quote b::after { content: "★"; font-size: .75em; color: #ffe27a; text-shadow: 0 0 10px rgba(255, 200, 40, .9); }
+.foot-quote::after {
+  content: ""; display: block; width: min(240px, 50%); height: 3px; margin-top: 6px; border-radius: 3px;
+  background: linear-gradient(90deg, transparent, #dfe6ef, #ffffff, #dfe6ef, transparent); box-shadow: 0 0 14px rgba(220, 235, 255, .8);
+}
+@media (max-width: 600px) { .foot-quote b { letter-spacing: .03em; } }
 
 /* Security section: plain sea background (same ocean as Tokenomics), desktop + mobile */
 html body section#security {

@@ -470,7 +470,7 @@ export default function Site() {
         {HERO_BANNER ? (
           <section id="home" className="hero-banner">
             <Image
-              src="/kw/hero-banner-v4.webp"
+              src="/kw/hero-banner-v5.webp"
               alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Think big, ride with the whales, build generational wealth."
               width={1672}
               height={941}
@@ -558,7 +558,7 @@ export default function Site() {
         <section className="about-img banner-titled" aria-labelledby="first-token-title">
           <div className="banner-title">
             <h2 id="first-token-title" className="gold-text">KILLERWHALE</h2>
-            <p className="first-token-sub">FIRST TOKEN DEDICATED TO WHALES</p>
+            <p className="first-token-sub">FIRST TOKEN DEDICATED TO CRYPTO WHALES</p>
           </div>
           <Image className="img-desk" src="/kw/welcome-desktop-v2.jpg" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={1600} height={900} sizes="100vw" />
           <Image className="img-mob" src="/kw/welcome-mobile-v2.png" alt="KillerWhale, the first token ever dedicated to crypto whales: a healthy mix of making money while having fun, and a movement to bring the top predators of the industry to the Bullrun ecosystem" width={941} height={1672} sizes="100vw" />
