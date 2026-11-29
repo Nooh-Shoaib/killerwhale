@@ -1033,3 +1033,40 @@ html body .foot .disc { box-sizing: border-box; max-width: 100%; margin-left: au
 
 /* Ecosystem quote box now sits under the cards */
 html body #ecosystem .eco-intro-box { margin: clamp(28px, 4vw, 44px) auto clamp(20px, 3vw, 34px) !important; }
+
+/* ===== Ecosystem quote box: premium gold frame + bold readable text ===== */
+html body #ecosystem .eco-intro-box {
+  position: relative; max-width: 1000px !important; box-sizing: border-box;
+  padding: clamp(28px, 4vw, 48px) clamp(20px, 4vw, 60px) !important;
+  border-radius: 24px; border: 2px solid transparent !important;
+  background:
+    linear-gradient(160deg, rgba(12, 26, 64, .94), rgba(3, 8, 26, .96)) padding-box,
+    linear-gradient(135deg, #7a5a12, #ffd76a 20%, #fff8d6 35%, #c8961e 50%, #ffe9a0 65%, #fff8d6 78%, #b8860b 90%, #7a5a12) border-box !important;
+  box-shadow: 0 26px 60px -24px rgba(0, 0, 0, .85), 0 0 26px rgba(255, 200, 80, .35) !important;
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  animation: glowPulse 2.6s ease-in-out infinite;
+}
+html body #ecosystem .eco-intro-box::before {
+  content: "“"; position: absolute; top: -26px; left: 50%; transform: translateX(-50%);
+  width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center;
+  font-family: Georgia, serif; font-size: 44px; line-height: 1; padding-top: 14px; box-sizing: border-box;
+  color: #1a1000; background: linear-gradient(180deg, #fff1a6, #ffc629 55%, #e09a00);
+  box-shadow: 0 0 0 3px #0a1633, 0 0 18px rgba(255, 200, 60, .8);
+}
+html body #ecosystem .eco-intro-box p {
+  margin: 0; font-family: var(--font-head) !important; font-weight: 800 !important;
+  font-size: clamp(17px, 1.9vw, 25px) !important; line-height: 1.6 !important;
+  color: #ffffff !important; opacity: 1 !important; text-shadow: 0 2px 4px rgba(0, 0, 0, .7);
+}
+@media (prefers-reduced-motion: reduce) { html body #ecosystem .eco-intro-box { animation: none; } }
+
+/* Educated Community title strip: smaller + tighter */
+html body #educated .banner-title { padding: clamp(16px, 2.4vw, 32px) 14px clamp(12px, 1.6vw, 22px) !important; }
+html body #educated .banner-title h2 { font-size: clamp(18px, 3vw, 42px) !important; line-height: 1.15 !important; max-width: 30ch; }
+html body #educated .banner-title::after { margin-top: 10px !important; }
+html body #educated .first-token-sub { font-size: clamp(11px, 1.6vw, 20px) !important; margin-top: 6px !important; }
+@media (max-width: 700px) {
+  html body #educated .banner-title { padding: 14px 12px 10px !important; }
+  html body #educated .banner-title h2 { font-size: clamp(16px, 4.6vw, 22px) !important; }
+  html body #educated .first-token-sub { font-size: clamp(10px, 3vw, 13px) !important; }
+}
