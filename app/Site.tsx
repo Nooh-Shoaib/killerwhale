@@ -213,7 +213,7 @@ function HeroCapsule() {
       aria-label="Copy contract address"
     >
       <div className="hb-cinfo">
-        <span className="hb-clabel">KILLERWHALE BUY CONTRACT ADDRESS:</span>
+        <span className="hb-clabel">$KLW Contract Address</span>
         <span className="hb-caddr hb-caddr-full">{CONTRACT}</span>
         <span className="hb-caddr hb-caddr-short">{CONTRACT.slice(0, 6)}...{CONTRACT.slice(-4)}</span>
       </div>
