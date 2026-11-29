@@ -668,8 +668,8 @@ export default function Site() {
               </p>
             </div>
             <h2 className="foot-quote whales-quote reveal">
-              <span>WHALES ACCUMULATE IN SILENCE.</span>
-              <b>HOLD THROUGH STORMS. LONG HORIZONS. DEEP POCKETS.</b>
+              <span>WHALES ACCUMULATE IN SILENCE</span>
+              <b>HOLD THROUGH STORMS · LONG HORIZONS · DEEP POCKETS</b>
             </h2>
           </div>
           <div className="orn-frame">
