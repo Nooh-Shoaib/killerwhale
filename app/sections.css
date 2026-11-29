@@ -979,7 +979,7 @@ html body .tok-fair-card .tok-card-desc {
 html body footer.foot {
   background:
     linear-gradient(180deg, rgba(2, 6, 20, .45) 0%, rgba(2, 6, 20, .2) 35%, rgba(2, 6, 20, .35) 75%, rgba(2, 6, 20, .8) 100%),
-    url("/kw/footer-whale-bg-2.png") center / cover no-repeat, #02050f !important;
+    url("/kw/footer-whale-bg.png") center / cover no-repeat, #02050f !important;
 }
 
 /* Educated Community title on mobile: compact, 2 lines, tagline fits */
