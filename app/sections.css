@@ -1148,3 +1148,11 @@ html body #whales .sec-head h2.gold-text {
   animation: none !important;
   filter: drop-shadow(0 3px 2px rgba(0, 0, 0, .7)) drop-shadow(0 0 16px rgba(0, 20, 60, .5)) !important;
 }
+
+/* Ecosystem card tickers (BRL / SRV / KLW): bigger + bold */
+html body .eco-ticker-badge {
+  font-size: clamp(15px, 1.4vw, 19px) !important; font-weight: 900 !important; letter-spacing: .18em !important;
+  padding: 7px 20px !important; color: #ffd34d !important;
+  background: rgba(4, 12, 34, .85) !important; border: 1.5px solid rgba(255, 211, 77, .65) !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, .8), 0 0 10px rgba(255, 196, 0, .4);
+}
