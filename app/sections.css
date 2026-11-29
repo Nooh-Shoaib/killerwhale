@@ -979,7 +979,7 @@ html body .tok-fair-card .tok-card-desc {
 html body footer.foot {
   background:
     linear-gradient(180deg, rgba(2, 6, 20, .45) 0%, rgba(2, 6, 20, .2) 35%, rgba(2, 6, 20, .35) 75%, rgba(2, 6, 20, .8) 100%),
-    url("/kw/footer-whale-bg.png") center / cover no-repeat, #02050f !important;
+    url("/kw/footer-whale-bg-2.png") center / cover no-repeat, #02050f !important;
 }
 
 /* Educated Community title on mobile: compact, 2 lines, tagline fits */
@@ -1128,3 +1128,14 @@ html body footer.foot .socials .btn-small {
 html body footer.foot .socials .btn-small + .btn-small { border-left: 1px solid rgba(255, 215, 106, .45) !important; }
 html body footer.foot .socials .btn-small:hover { background: linear-gradient(180deg, #fff1a6, #ffc629 55%, #e09a00) !important; color: #1a1000 !important; }
 @media (max-width: 420px) { html body footer.foot .socials .btn-small { padding: 13px 14px !important; font-size: 13.5px; } }
+
+/* Bigger "TOTAL SUPPLY" label and "100% FAIR & VERIFIED" pill */
+html body #tokenomics .donut-center span {
+  font-size: clamp(15px, 2.4vw, 22px) !important; letter-spacing: .16em !important; font-weight: 900 !important; margin-top: 8px;
+}
+html body .tok-sec-pill {
+  font-size: clamp(14px, 1.5vw, 19px) !important; font-weight: 900 !important; letter-spacing: .2em !important;
+  padding: 10px clamp(20px, 2.6vw, 32px) !important;
+  color: #ffd34d !important; text-shadow: 0 1px 2px rgba(0, 0, 0, .8), 0 0 10px rgba(255, 196, 0, .4);
+  background: rgba(4, 12, 34, .85) !important; border: 1.5px solid rgba(255, 211, 77, .65) !important;
+}
