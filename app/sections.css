@@ -1030,3 +1030,6 @@ html body .foot .disc { box-sizing: border-box; max-width: 100%; margin-left: au
   html body .hdr .brand .logo-vid { width: 46px !important; height: 46px !important; margin: 0 !important; flex: none; }
   html body .hdr .hdr-buy { padding: 9px 12px !important; font-size: 14px !important; white-space: nowrap; flex: none; }
 }
+
+/* Ecosystem quote box now sits under the cards */
+html body #ecosystem .eco-intro-box { margin: clamp(28px, 4vw, 44px) auto clamp(20px, 3vw, 34px) !important; }

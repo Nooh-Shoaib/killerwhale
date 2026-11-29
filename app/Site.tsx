@@ -731,17 +731,11 @@ export default function Site() {
         <section id="ecosystem" className="block eco-section">
           <RocketLines />
           <div className="wrap">
-            <div className="eco-intro-box reveal tilt">
-              <p>
-                There are many challenges, but also opportunities within blockchain technology. Those who will come up with
-                effective and proven solutions will benefit the most and stand strong as market leaders.
-              </p>
-            </div>
             <div className="eco-grid">
               {[
-                { name: "KILLER WHALE", ticker: "KLW", img: "/images/wha.webp", site: "https://killerwhale.fun/", tg: TG_URL, x: X_URL, desc: "The premier token dedicated to crypto whales, deep liquidity, and sustainable tokenomics." },
                 { name: "BULLRUN", ticker: "BRL", img: "/images/bull.webp", site: "https://bullrun.life/", tg: "https://t.me/BullrunLife", x: "https://twitter.com/BullrunLife/", desc: "Pioneering the BullRun ecosystem — the undisputed liquidity king of utility tokens." },
                 { name: "SURVIVOR", ticker: "SRV", img: "/images/surv.webp", site: "http://Survivor.ws", tg: "", x: "https://twitter.com/SURVIVOR_ws/", yt: "https://www.youtube.com/live/J3DjsYrE1dE?si=BpVLhNgSUcFzRVBi", desc: "Empowering resilience and sustainable decentralization across the cryptocurrency realm." },
+                { name: "KILLER WHALE", ticker: "KLW", img: "/images/wha.webp", site: "https://killerwhale.fun/", tg: TG_URL, x: X_URL, desc: "The premier token dedicated to crypto whales, deep liquidity, and sustainable tokenomics." },
               ].map((e, i) => (
                 <div className="eco-card reveal tilt" key={e.name} style={{ transitionDelay: `${i * 0.12}s` }}>
                   <div className="eco-coin-showcase">
@@ -761,6 +755,12 @@ export default function Site() {
                   </div>
                 </div>
               ))}
+            </div>
+            <div className="eco-intro-box reveal tilt">
+              <p>
+                There are many challenges, but also opportunities within blockchain technology. Those who will come up with
+                effective and proven solutions will benefit the most and stand strong as market leaders.
+              </p>
             </div>
             <div className="eco-media reveal">
               <span className="eco-media-label">Official Channels</span>
