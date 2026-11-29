@@ -667,6 +667,10 @@ export default function Site() {
                 The whales significantly impact <em>liquidity</em> and <em>price stability</em> within the cryptocurrency realm. Their <em>substantial holdings</em> give them power over the amount of liquidity available.
               </p>
             </div>
+            <h2 className="foot-quote whales-quote reveal">
+              <span>WHALES ACCUMULATE IN SILENCE.</span>
+              <b>HOLD THROUGH STORMS. LONG HORIZONS. DEEP POCKETS.</b>
+            </h2>
           </div>
           <div className="orn-frame">
             <Image className="whales-banner reveal img-desk" src="/kw/whales-banner-v6.jpg" alt="KILLERWHALE.FUN – we build the floor when they panic sell. Crypto whales in evening wear celebrating among gold coins and diamonds beside a private jet and a KillerWhale.fun superyacht, with a whale leaping from the sea" width={1600} height={900} sizes="100vw" />
@@ -935,13 +939,13 @@ export default function Site() {
         </section>
 
         {/* CONTACT / FOOTER */}
+        <h2 className="foot-quote">
+          <span>WHEN WHALES SHIFT, CHARTS FOLLOW.</span>
+          <b>WHALES MOVE THE TIDE, NOT THE NOISE.</b>
+        </h2>
         <footer id="contact" className="foot">
           <div className="wrap">
-            <h2 className="foot-quote">
-              <span>WHEN WHALES SHIFT, CHARTS FOLLOW.</span>
-              <b>WHALES MOVE THE TIDE, NOT THE NOISE.</b>
-            </h2>
-            <Logo size={110} />
+            <Logo size={150} className="foot-logo" />
             <div className="socials">
               <Ext href={TG_URL} className="btn-small">Telegram</Ext>
               <Ext href={X_URL} className="btn-small">Twitter / X</Ext>

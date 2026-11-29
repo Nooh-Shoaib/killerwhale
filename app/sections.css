@@ -759,7 +759,6 @@ html body #tokenomics .sec-head h2.gold-text,
 html body #how-to-buy .sec-head h2.gold-text {
   background: none !important;
   color: #fff !important; -webkit-text-fill-color: #fff !important;
-  animation: none !important;
   filter: drop-shadow(0 3px 2px rgba(0, 0, 0, .6)) drop-shadow(0 0 16px rgba(0, 20, 60, .5)) !important;
 }
 
@@ -1093,7 +1092,6 @@ html body #how-to-buy .btn-buy b, html body #how-to-buy .btn-buy svg { color: #0
 html body #tokenomics .donut-center b.gold-text {
   background: none !important;
   color: #fff !important; -webkit-text-fill-color: #fff !important;
-  animation: none !important;
   filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .75)) drop-shadow(0 0 14px rgba(0, 20, 60, .6)) !important;
 }
 html body #tokenomics .donut-center span {
@@ -1145,7 +1143,6 @@ html body .impact-sec.impact-v2 .sec-head h2.gold-text,
 html body #whales .sec-head h2.gold-text {
   background: none !important;
   color: #fff !important; -webkit-text-fill-color: #fff !important;
-  animation: none !important;
   filter: drop-shadow(0 3px 2px rgba(0, 0, 0, .7)) drop-shadow(0 0 16px rgba(0, 20, 60, .5)) !important;
 }
 
@@ -1160,25 +1157,32 @@ html body .eco-ticker-badge {
 /* Footer top quote: same look as the banner titles (silver headline + gold tagline + glowing line) */
 .foot-quote {
   display: flex; flex-direction: column; align-items: center; gap: clamp(8px, 1.2vw, 14px);
-  margin: 0 auto clamp(20px, 3vw, 36px); max-width: 1100px; text-align: center; text-transform: uppercase;
-  padding: clamp(22px, 3.4vw, 44px) clamp(14px, 3vw, 40px) clamp(18px, 2.6vw, 32px);
-  border-radius: 20px; border: 1px solid rgba(200, 220, 255, .18);
-  background: radial-gradient(ellipse 55% 90% at 50% 100%, rgba(200, 220, 255, .14), transparent 70%), linear-gradient(180deg, rgba(3, 8, 23, .92), rgba(6, 17, 46, .92));
-  box-shadow: 0 20px 50px -20px rgba(0, 0, 0, .8);
+  /* full-width strip like the banner titles (no rounded box) */
+  width: 100vw; max-width: 100vw; box-sizing: border-box; margin: 0 0 clamp(20px, 3vw, 36px) calc(50% - 50vw);
+  text-align: center; text-transform: uppercase;
+  padding: clamp(26px, 4vw, 60px) 16px clamp(22px, 3vw, 40px);
+  border: 0; border-radius: 0;
+  background: radial-gradient(ellipse 55% 90% at 50% 100%, rgba(200, 220, 255, .14), transparent 70%), linear-gradient(180deg, #030817, #06112e);
+  border-top: 2px solid rgba(255, 215, 106, .55); border-bottom: 2px solid rgba(255, 215, 106, .55);
   font-family: var(--font-display); font-weight: 900; line-height: 1.15;
 }
+/* strip sits on its own above the footer (outside the footer background) */
+html body h2.foot-quote {
+  width: 100% !important; max-width: none !important; margin: 0 !important;
+  position: relative; z-index: 2;
+}
 .foot-quote span {
-  display: block; font-size: clamp(22px, 4.4vw, 60px); letter-spacing: .01em; padding: .06em 0;
+  display: block; max-width: 1100px; font-size: clamp(20px, 3.6vw, 50px); letter-spacing: .01em; padding: .06em 0;
   background: linear-gradient(180deg, #ffffff 0%, #eef2f7 22%, #b9c2cd 45%, #7d8794 52%, #dfe5ec 70%, #ffffff 84%, #9aa4b1 100%);
   -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
   filter: drop-shadow(0 3px 0 #1b2333) drop-shadow(0 0 16px rgba(210, 228, 255, .45));
 }
 .foot-quote b {
-  display: flex; align-items: center; justify-content: center; gap: clamp(6px, 1vw, 12px);
+  display: block; max-width: 1000px;
   font-size: clamp(13px, 2.3vw, 30px); font-weight: 900; letter-spacing: .08em; line-height: 1.3; padding: .1em 0;
   color: #ffd34d; text-shadow: 0 2px 3px rgba(0, 0, 0, .9), 0 0 16px rgba(255, 196, 0, .55);
 }
-.foot-quote b::before, .foot-quote b::after { content: "★"; font-size: .75em; color: #ffe27a; text-shadow: 0 0 10px rgba(255, 200, 40, .9); }
+.foot-quote b::before, .foot-quote b::after { content: "★"; display: inline-block; margin: 0 .5em; font-size: .75em; color: #ffe27a; text-shadow: 0 0 10px rgba(255, 200, 40, .9); }
 .foot-quote::after {
   content: ""; display: block; width: min(240px, 50%); height: 3px; margin-top: 6px; border-radius: 3px;
   background: linear-gradient(90deg, transparent, #dfe6ef, #ffffff, #dfe6ef, transparent); box-shadow: 0 0 14px rgba(220, 235, 255, .8);
@@ -1206,4 +1210,57 @@ html body .foot-finale span {
 html body .foot-finale i { color: #e6ebf2 !important; text-shadow: 0 0 12px rgba(210, 228, 255, .9) !important; }
 html body .foot .copy {
   color: #e8edf3 !important; text-shadow: 0 1px 2px rgba(0, 0, 0, .85), 0 0 10px rgba(210, 228, 255, .45) !important;
+}
+
+/* Footer rotating logo: bigger, centred, soft glow so it never looks lost */
+html body .foot .foot-logo { display: block !important; margin: 0 auto 6px !important; filter: drop-shadow(0 0 18px rgba(255, 200, 60, .55)); }
+
+/* Desktop hero (new banner): buttons + contract bar sit in the empty water, clear of the "THINK BIG" strip */
+@media (min-width: 701px) {
+  html body .hb-buy, html body .hb-chart { top: 71.2%; height: 8.2%; }
+  html body .hb-capsule { top: 80.4%; height: 7.4%; }
+}
+@media (min-width: 701px) {
+  html body .hb-cinfo { min-width: 0; flex: 1 1 auto; overflow: hidden; }
+  html body .hb-caddr { font-size: clamp(8px, 1.18vw, 22px) !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; letter-spacing: 0; }
+  html body .hb-clabel { font-size: clamp(7px, .85vw, 14px) !important; }
+  html body .hb-ccopy { margin-left: 1.2%; }
+}
+
+/* Title under the whales liquidity box */
+html body .whales-quote { margin: clamp(30px, 4.5vw, 56px) 0 0 calc(50% - 50vw) !important; }
+
+
+/* ===== Scroll motion: titles + text animate in as you scroll (down or up) ===== */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    @keyframes scrollTitle { from { opacity: 0; transform: translateY(48px) scale(.95); } to { opacity: 1; transform: none; } }
+    @keyframes scrollText  { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
+    @keyframes scrollPill  { from { opacity: 0; transform: scale(.82); } to { opacity: 1; transform: none; } }
+    @keyframes scrollLeft  { from { opacity: 0; transform: translateX(-90px); } to { opacity: 1; transform: none; } }
+    @keyframes scrollRight { from { opacity: 0; transform: translateX(90px); } to { opacity: 1; transform: none; } }
+
+    /* titles */
+    html body main h2:not(.sr-only):not(.foot-quote),
+    html body main .tok-sec-title,
+    html body main .klw-intro-title,
+    html body #security .sec-head h2.gold-text {
+      animation: scrollTitle linear both !important; animation-timeline: view() !important; animation-range: entry 0% entry 55% !important;
+    }
+    /* small pills / taglines */
+    html body main .sec-sub, html body main .eco-pill, html body main .tok-sec-pill, html body main .first-token-sub {
+      animation: scrollPill linear both; animation-timeline: view(); animation-range: entry 0% entry 55%;
+    }
+    /* body text */
+    html body main .impact-statement, html body main .eco-intro-box p, html body main .klw-intro-cols p,
+    html body main .tok-card-desc, html body main .tok-renounced-bar p, html body main .disc p,
+    html body main .whales-intro, html body main .riches-lead, html body main .riches-sub {
+      animation: scrollText linear both; animation-timeline: view(); animation-range: entry 0% entry 60%;
+    }
+    /* footer / whales quote: headline slides in from the left, gold line from the right */
+    html body main .foot-quote span { animation: scrollLeft linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+    html body main .foot-quote b { animation: scrollRight linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }
+    html body main .foot-finale span:nth-of-type(odd) { animation: scrollLeft linear both; animation-timeline: view(); animation-range: entry 0% entry 80%; }
+    html body main .foot-finale span:nth-of-type(even) { animation: scrollRight linear both; animation-timeline: view(); animation-range: entry 0% entry 80%; }
+  }
 }
