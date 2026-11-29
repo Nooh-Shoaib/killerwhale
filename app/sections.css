@@ -1088,3 +1088,14 @@ html body #how-to-buy .btn-buy {
   box-shadow: 0 0 0 2px #5d6876, 0 6px 22px rgba(200, 220, 255, .45), inset 0 1px 0 #fff !important;
 }
 html body #how-to-buy .btn-buy b, html body #how-to-buy .btn-buy svg { color: #0b1426 !important; }
+
+/* Tokenomics donut centre: white supply number + label */
+html body #tokenomics .donut-center b.gold-text {
+  background: none !important;
+  color: #fff !important; -webkit-text-fill-color: #fff !important;
+  animation: none !important;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .75)) drop-shadow(0 0 14px rgba(0, 20, 60, .6)) !important;
+}
+html body #tokenomics .donut-center span {
+  color: #fff !important; font-weight: 800; text-shadow: 0 2px 3px rgba(0, 0, 0, .8);
+}
