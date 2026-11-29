@@ -1139,3 +1139,12 @@ html body .tok-sec-pill {
   color: #ffd34d !important; text-shadow: 0 1px 2px rgba(0, 0, 0, .8), 0 0 10px rgba(255, 196, 0, .4);
   background: rgba(4, 12, 34, .85) !important; border: 1.5px solid rgba(255, 211, 77, .65) !important;
 }
+
+/* Whales Navigate the Sea + Whales Impact Liquidity: plain white */
+html body .impact-sec.impact-v2 .sec-head h2.gold-text,
+html body #whales .sec-head h2.gold-text {
+  background: none !important;
+  color: #fff !important; -webkit-text-fill-color: #fff !important;
+  animation: none !important;
+  filter: drop-shadow(0 3px 2px rgba(0, 0, 0, .7)) drop-shadow(0 0 16px rgba(0, 20, 60, .5)) !important;
+}
