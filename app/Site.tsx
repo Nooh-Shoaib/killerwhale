@@ -479,7 +479,7 @@ export default function Site() {
               priority
             />
             <Image
-              src="/kw/hero-mobile-banner.png"
+              src="/kw/hero-mobile-banner-v2.png"
               alt="Welcome to KILLERWHALE.FUN – Home of the Whales. Deep liquidity, true burn (1%), strong community, long-term wealth. Think big, ride the whale, build generational wealth."
               width={941}
               height={1672}

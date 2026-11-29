@@ -566,8 +566,8 @@
   .hero-banner .hb-img-mob { display: block; }
   /* buttons sit exactly over the painted gold + blue pills */
   .hb-buy, .hb-chart { left: 17%; width: 66.5%; font-size: clamp(16px, 5vw, 26px); }
-  .hb-buy { top: 72.2%; height: 3.9%; }
-  .hb-chart { top: 79%; height: 4.2%; }
+  .hb-buy { top: 70.2%; height: 6.2%; }
+  .hb-chart { top: 77.2%; height: 6.2%; }
   .hb-capsule { display: none; }
 }
 
