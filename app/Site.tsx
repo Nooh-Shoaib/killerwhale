@@ -598,6 +598,7 @@ export default function Site() {
         <section className="impact-sec impact-v2">
           <RocketLines />
           <div className="wrap">
+            <SecHead title="WHALES NAVIGATE THE SEA" />
             <div className="impact-grid reveal tilt">
               <div className="impact-ripple" aria-hidden="true">
                 <span /><span /><span />
@@ -656,7 +657,7 @@ export default function Site() {
         <section id="whales" className="block split-bg">
           <RocketLines />
           <div className="wrap">
-            <h2 className="sr-only">Who are the whales</h2>
+            <SecHead title="WHALES IMPACT LIQUIDITY" />
             <div className="impact-grid reveal tilt">
               <div className="impact-ripple" aria-hidden="true">
                 <span /><span /><span />
