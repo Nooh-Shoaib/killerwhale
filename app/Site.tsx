@@ -722,7 +722,7 @@ export default function Site() {
         {/* ECOSYSTEM BANNER: BullRun.life, Survivor.ws, KillerWhale.fun */}
         <section className="about-img eco-banner banner-titled" aria-labelledby="eco-banner-title">
           <div className="banner-title">
-            <h2 id="eco-banner-title" className="gold-text">Ecosystem Tokens &amp; Projects</h2>
+            <h2 id="eco-banner-title" className="gold-text">BULLRUN ECOSYSTEM TOKENS &amp; PROJECTS</h2>
           </div>
           <Image src="/kw/ecosystem-banner.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={1672} height={941} sizes="100vw" className="img-desk" />
           <Image src="/kw/ecosystem-banner-mobile.jpg" alt="The BullRun ecosystem: a golden bull, a crowned queen and a killer whale surrounded by KLW coins, with the sites BULLRUN.LIFE, SURVIVOR.WS and KILLERWHALE.FUN" width={941} height={1672} sizes="100vw" className="img-mob" />

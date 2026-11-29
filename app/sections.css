@@ -1079,3 +1079,12 @@ html body #whales .sec-head h2 { font-size: clamp(22px, 3vw, 38px) !important; }
 /* Small title above the "navigate the sea" box */
 html body .impact-sec.impact-v2 .sec-head { margin-bottom: clamp(18px, 2.6vw, 30px) !important; }
 html body .impact-sec.impact-v2 .sec-head h2 { font-size: clamp(22px, 3vw, 38px) !important; max-width: none !important; }
+
+/* How to Buy: BUY KILLERWHALE button in shiny silver */
+html body #how-to-buy .btn-buy {
+  background: linear-gradient(180deg, #ffffff 0%, #eef2f7 25%, #c3ccd7 50%, #e6ebf1 72%, #a9b3bf 100%) !important;
+  color: #0b1426 !important;
+  border-color: #f4f7fb !important;
+  box-shadow: 0 0 0 2px #5d6876, 0 6px 22px rgba(200, 220, 255, .45), inset 0 1px 0 #fff !important;
+}
+html body #how-to-buy .btn-buy b, html body #how-to-buy .btn-buy svg { color: #0b1426 !important; }
