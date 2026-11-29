@@ -1175,3 +1175,26 @@ html body .eco-ticker-badge {
   animation: finaleShine 4s linear infinite;
 }
 @media (prefers-reduced-motion: reduce) { .foot-quote b { animation: none; } }
+
+/* Security section: plain sea background (same ocean as Tokenomics), desktop + mobile */
+html body section#security {
+  background:
+    linear-gradient(180deg, rgba(3, 8, 24, .45) 0%, rgba(3, 8, 24, .12) 18%, rgba(3, 8, 24, .2) 80%, rgba(3, 8, 24, .75) 100%),
+    url("/kw/tokenomics-bg-ocean.jpg") center bottom / cover no-repeat,
+    #040b1f !important;
+}
+html body section#security::before, html body section#security::after { content: none !important; display: none !important; }
+
+/* Footer closing tagline + copyright: shiny silver */
+html body .foot-finale { border-image: linear-gradient(90deg, transparent, #dfe6ef 20%, #ffffff 50%, #dfe6ef 80%, transparent) 1; }
+html body .foot-finale span {
+  background: linear-gradient(90deg, #aab4c0 0%, #f4f7fb 25%, #ffffff 50%, #f4f7fb 75%, #aab4c0 100%) !important;
+  background-size: 200% 100% !important;
+  -webkit-background-clip: text !important; background-clip: text !important;
+  color: transparent !important; -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .85)) drop-shadow(0 0 12px rgba(210, 228, 255, .45)) !important;
+}
+html body .foot-finale i { color: #e6ebf2 !important; text-shadow: 0 0 12px rgba(210, 228, 255, .9) !important; }
+html body .foot .copy {
+  color: #e8edf3 !important; text-shadow: 0 1px 2px rgba(0, 0, 0, .85), 0 0 10px rgba(210, 228, 255, .45) !important;
+}
