@@ -1228,7 +1228,13 @@ html body .foot .foot-logo { display: block !important; margin: 0 auto 6px !impo
 }
 
 /* Title under the whales liquidity box */
-html body .whales-quote { margin: clamp(30px, 4.5vw, 56px) 0 0 calc(50% - 50vw) !important; }
+html body h2.foot-quote.whales-quote {
+  margin: clamp(28px, 3.5vw, 44px) auto 0 !important; width: 100% !important; max-width: 1100px !important;
+  padding: clamp(18px, 2.4vw, 34px) 20px clamp(16px, 2vw, 28px) !important;
+  border: 1px solid rgba(255, 215, 106, .55) !important; border-radius: 22px !important; overflow: hidden;
+}
+html body .whales-quote span { font-size: clamp(16px, 2.2vw, 32px); }
+html body .whales-quote b { font-size: clamp(11px, 1.4vw, 19px); }
 
 
 /* ===== Scroll motion: titles + text animate in as you scroll (down or up) ===== */
@@ -1311,3 +1317,22 @@ html body .whales-quote { margin: clamp(30px, 4.5vw, 56px) 0 0 calc(50% - 50vw) 
   html body .hb-clabel { font-weight: 700 !important; }
   html body .hb-ccopy { font-weight: 800 !important; }
 }
+
+/* Whales: bg covers only the visible part (title + card + quote), centred there; the banner below hides the rest */
+@media (min-width: 701px) {
+  html body #whales.split-bg { background: #020a1c !important; isolation: isolate; }
+  html body #whales > .wrap { position: relative; }
+  html body #whales > .wrap::before {
+    content: ""; position: absolute; z-index: -1; pointer-events: none;
+    top: calc(-1 * clamp(36px, 5vw, 64px)); bottom: -200px; left: 50%; width: 100vw; transform: translateX(-50%);
+    background:
+      linear-gradient(180deg, rgba(4, 11, 31, .9) 0%, rgba(4, 11, 31, .5) 18%, rgba(4, 11, 31, .5) 80%, rgba(4, 11, 31, .95) 100%),
+      url(/kw/impact-whales.gif) center / cover no-repeat;
+  }
+}
+
+/* All title strips: tighter top/bottom spacing */
+html body .banner-titled .banner-title { padding: clamp(14px, 1.8vw, 26px) 16px clamp(12px, 1.4vw, 20px) !important; }
+html body .banner-titled .banner-title::after { margin-top: 10px !important; }
+html body h2.foot-quote { padding: clamp(14px, 1.8vw, 26px) 16px clamp(12px, 1.4vw, 20px) !important; gap: 6px; }
+html body .foot-quote::after { margin-top: 2px; }

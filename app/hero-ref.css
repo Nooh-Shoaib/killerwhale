@@ -112,7 +112,7 @@
 #whales.split-bg {
   background:
     linear-gradient(180deg, rgba(4, 11, 31, .92) 0%, rgba(4, 11, 31, .55) 18%, rgba(4, 11, 31, .55) 82%, rgba(4, 11, 31, .95) 100%),
-    url(/kw/impact-whales.gif) center top / contain no-repeat, #020a1c !important;
+    url(/kw/impact-whales.gif) center / auto 100% no-repeat, #020a1c !important;
 }
 #whales .panel { background: linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.015)), rgba(6, 14, 34, .82) !important; }
 #whales .lead { color: #e8ebf3; text-shadow: 0 2px 10px rgba(0,0,0,.8); }
